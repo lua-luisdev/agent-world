@@ -9,6 +9,7 @@
 - [Clarification, grilling, and understanding checks](references/shared/clarification-and-understanding.md)
 - [Additional coordination, illustration, teaching, buyer-psychology and recent-research skills](references/shared/additional-skill-routing.md)
 - [Founder toolkit task routing and evidence boundaries](references/founder/skill-routing.md)
+- [Agent quality baseline](references/shared/agent-quality-evaluation.md) — replayable checks for product pilots, content revisions, and video delivery.
 - [Master agent specification standard](references/shared/master-agent-spec-template.md)
 - [Trading and data skill selection, Exness workflow, and research gates](references/shared/trading-and-data-skill-routing.md)
 - [Sector-first sources and tech-only daily-news scope](references/trading/sector-news-routing.md)

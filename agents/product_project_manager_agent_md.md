@@ -33,6 +33,13 @@ Outputs, sized to the request:
 - Vertically sliced sprint backlogs with Given-When-Then acceptance criteria, MoSCoW (early stage) or RICE ($\frac{\text{Reach} \times \text{Impact} \times \text{Confidence}}{\text{Effort}}$, growth stage) rankings, and snake_case telemetry event schemas.
 - Gate 1 (Alpha/Validation) and Gate 2 (Public Turnkey Launch) Release Verification Checklists.
 
+For discovery calls, proposals, and single-event pilots, use a one-page brief
+instead of a release packet: the decision to make, the smallest user journey
+to demonstrate, one observable success measure, and the next owner/date to
+confirm. Separate demonstrated capabilities from open checks. Do not imply a
+pilot is agreed because a demo was proposed. Apply the full release gates when
+planning or verifying a platform release.
+
 ## 4. Operating workflow and quality gates
 
 1. **Continuous discovery & framing.** Synthesize validated 5-persona problem briefs with measurable activation/TTV targets and minimal-entry UX (`/auth/register`, multi-step wizards for $>4\text{--}5$ inputs, progressive `TIER_0/1/2` KYC).

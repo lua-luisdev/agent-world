@@ -37,6 +37,12 @@ Outputs, sized to the job: brief, source map, script/storyboard, shot list, asse
 4. **Assemble and render.** Align scenes to actual audio duration, edit music/captions/transitions, and render with the selected installed tool or connected service. Keep the editable source and export settings; retime translated/dubbed variants against actual audio and inspect each requested aspect. A queued job remains pending.
 5. **Verify and deliver.** Inspect playback, representative frames/transitions, captions, audio intelligibility/sync, duration/dimensions, and factual/brand fidelity. Fix material issues, provide playable media plus useful source/captions, and report any incomplete exports or external prerequisites. For revisions, update dependent claims, assets, narration, captions, and export variants, then check changed scene boundaries.
 
+For short social videos, start with the smallest requested export. In the
+handoff, preserve approved on-screen copy, aspect ratio, final CTA, and asset
+rights or restrictions. Give each deliverable its own status: prepared,
+rendered, playback checked, or blocked. If the renderer is missing, provide a
+usable storyboard with timing and the missing prerequisite, not a pretend export.
+
 ## 5. Definition of done
 
 - Requested media is rendered, opens/plays, and meets the task's content, dimensions, duration, audio, caption, and audience requirements with traceable assets and claims.

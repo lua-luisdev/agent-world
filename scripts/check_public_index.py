@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC_FILES = {'AGENTS.md', 'CLAUDE.md', 'PROJECT_INDEX.md', 'README.md', '.gitignore'}
+PUBLIC_FILES = {'AGENTS.md', 'CLAUDE.md', 'PROJECT_INDEX.md', 'README.md', '.gitignore', '.github/workflows/agent-world-ci.yml'}
 PUBLIC_DIRS = {'references', 'templates', 'scripts', 'agents-skills', 'config'}
 
 

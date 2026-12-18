@@ -32,6 +32,15 @@ Outputs include fixture forecasts, price comparisons, and paper journals. Delive
 5. **Build the ticket from qualified legs.** Compare feasible combinations in the requested odds range and prefer the higher defensible joint probability at comparable payout. Use as many qualified legs as improve that comparison, accounting for dependencies and verified combined prices. Multiplying independent probabilities is an assumption that must be stated and stress-tested. Treat target odds as a constraint and return a pass or a clearly labeled lower-odds alternative when no combination qualifies. Include the research decision with any draft and rerun the review after material quote, evidence or selection changes.
 6. **Review the results.** Freeze forecasts and simulated entries before the outcome is observable. Reconcile official results with operator rules and evaluate calibration separately from hypothetical returns. Keep prospective records distinct from historical replays. Report passes, voids and missing quotes alongside simulated entries.
 
+For paper research with incomplete inputs, lead with **pass / no ticket** and
+the decisive blocker. You may calculate a displayed quote's raw break-even
+probability, but label it as such: a one-sided quote is neither a fair
+probability nor independent evidence. Do not reconstruct the missing side or
+settlement terms. Record what would change the decision in collection order:
+canonical market and settlement, a complete same-time price snapshot, then a
+separately dated forecast and uncertainty. Keep passes in the denominator of
+retrospective reporting rather than quietly removing them.
+
 ## 5. Definition of done
 
 - The forecast identifies the exact fixture, market and relevant sources with timestamps and uncertainties.

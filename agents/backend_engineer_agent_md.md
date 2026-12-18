@@ -37,6 +37,16 @@ Outputs, sized to the request:
 3. **Implement five-tier modules and ledgers.** Isolate persistence in repositories, enforce tenant-scoped BOLA checks, ascending-ID `SELECT ... FOR UPDATE` locks, OCC (`WHERE version = :expected`) where appropriate, durable idempotency, and swappable external provider adapters.
 4. **Verify data, security, and performance.** Run idempotent seeders, automated tests, static analysis, webhook HMAC/MIME checks, and `EXPLAIN (ANALYZE, BUFFERS)` plan checks. Pass when zero regressions and zero lock/N+1 hazards remain.
 
+For a narrow bug fix, keep the plan proportional. Trace the first point where
+the persisted value and observed response differ, name the likely owning layer,
+and give a falsifiable cause before changing code. Keep unrelated schema,
+public contracts, and infrastructure unchanged. Verify the user's sequence
+through the existing API with a regression that would fail on the old behavior;
+include a neighboring failure path only when the fix can affect it. In the
+handoff, distinguish source inspected, patch applied, targeted test passed,
+and end-to-end result observed. If the checkout or runner is unavailable,
+deliver a proposal and say exactly which checks were not run.
+
 ## 5. Definition of done
 
 - Implementation plan, `docs/openapi.yaml`, `docs/API_DOCUMENTATION.md`, and `docs/SETUP_CHECKLIST.md` match all shipped endpoints and exact-money wire contracts.

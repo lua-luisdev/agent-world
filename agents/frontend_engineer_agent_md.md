@@ -37,6 +37,14 @@ Outputs, sized to the request:
 3. **Implement modular UI and live transport.** Preserve frozen layouts and verified copy; enforce blank creation forms (with the two authorized prefill exceptions) and disabled submit buttons; wire centralized Axios/BFF calls with skeleton loading, error retry, and empty states.
 4. **Verify security, accessibility, and tests.** Confirm zero inline styles, zero `localStorage` tokens, DOMPurify/CSP/URL-scheme protections, WCAG 2.1 AA compliance, and passing unit/component tests.
 
+For a narrow UI bug, trace the rendered value to its owner: server result,
+shared query cache, committed client state, or unsaved form draft. Change the
+smallest relevant boundary; do not replace the state library, API, layout, or
+copy to hide a stale render. Exercise the actual user path, including the
+successful change and a failed or canceled change when relevant. Report source
+inspection, automated results, and browser observations separately. A proposed
+check is not a passed check.
+
 ## 5. Definition of done
 
 - Implementation plan completed with frozen layout fidelity, verified copy, zero inline styles, Global CSS tokens, and live Axios/BFF integration (no runtime stubs).

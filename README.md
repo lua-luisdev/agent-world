@@ -92,6 +92,14 @@ python3 scripts/setup_environment.py skills --target codex --skill chief-of-staf
 
 Anatomy includes its local examples/runtime helpers; Last30Days includes its engine and conditional references. Check each package's `RUNTIME_REQUIREMENTS.json` and skill instructions before execution. Installation does not install browser/provider dependencies, authorize external publication, configure credentials, create a course/wiki, or start background research. Upstream revision, license, original metadata and local adaptations are documented per skill. Existing shared/global skill copies are preserved; the requested Codex installations use the reviewed bundled versions.
 
+## Creative capability routes
+
+Five instruction-only [creative skills](references/shared/creative-skill-routing.md) map AntiAlgorithm, Scrolltide, Visualize, Claude Shorts and Sprite Stacking concepts to suitable roles. They do not install upstream engines or redistribute proprietary assets.
+
+```sh
+python3 scripts/setup_environment.py skills --target codex --skill creative-divergence --skill scroll-driven-web --skill interactive-visual-explainer --skill cartoon-short-production --skill pixel-sprite-stacking
+```
+
 ## Teacher and video workflows
 
 Use `teacher_explainer` for questions, project walkthroughs, document summaries, and learning material. Use `video_creator` for explanatory, product/platform, promotional, documentary, social, and creative videos. The teacher supplies the learning/source map; the video creator owns script adaptation, visuals, narration, editing, captions, rendering, and playback QA. Copywriting, Graphics, and Content contribute their relevant expertise.

@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For open creative naming, messaging and story options, use creative-divergence when applicable; contribute verified copy to animated shorts without overriding approved claims. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - **Founder Toolkit:** For founder-stage offer architecture, brand promise/voice/naming briefs, or launch campaign messaging, use the [founder toolkit routing](../references/founder/skill-routing.md) for `founder-offer`, `founder-brand`, or `founder-marketing`. Retain approved copy and claims; follow the naming/domain route when actual naming checks are requested.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially [claims, copy approval and verification](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification).

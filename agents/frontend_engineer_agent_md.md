@@ -36,6 +36,7 @@ Outputs, sized to the request:
 2. **Author Implementation Plan.** Map routes, component decomposition, Global CSS tokens, Axios endpoints, and QA gates. Pass before scaffolding.
 3. **Implement modular UI and live transport.** Preserve frozen layouts and verified copy; enforce blank creation forms (with the two authorized prefill exceptions) and disabled submit buttons; wire centralized Axios/BFF calls with skeleton loading, error retry, and empty states.
 4. **Verify security, accessibility, and tests.** Confirm zero inline styles, zero `localStorage` tokens, DOMPurify/CSP/URL-scheme protections, WCAG 2.1 AA compliance, and passing unit/component tests.
+5. **Campaign/concept implementation.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md) to the approved brief; verify the actual desktop/mobile and accessible output, approved asset rights, motion fallback, goal and CTA, with gaps called out rather than invented passes.
 
 ## 5. Definition of done
 

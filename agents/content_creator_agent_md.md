@@ -36,6 +36,7 @@ Outputs, sized to the request:
 2. **Draft platform-native copy or storyboard.** Write concise, high-signal technical narratives free of AI clichés, paired with concrete value-exchange CTAs (sandbox access, checklists, open-source harnesses).
 3. **Hand off visual production.** For product videos, give Video Creator the narrative, real-UI capture requirements, and relevant HyperFrames storyboard guidance; production follows the selected renderer’s verified contract. For static graphics, issue exact creative briefs to the Graphics Designer.
 4. **Audit voice and technical accuracy.** Strip AI clichés, verify technical claims against real implementation/evidence, and record any unavailable render or publication prerequisite.
+5. **Campaign-specific creative handoff.** For approved conversion variant or design brief adaptation, apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); preserve the approved revision, claims and primary CTA across channel assets, and use truthful concept labeling.
 
 ## 5. Definition of done
 

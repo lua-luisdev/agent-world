@@ -34,6 +34,7 @@ Outputs, sized to the request:
 3. **Verify cross-browser, viewport, and accessibility gates.** Run Chromium, Firefox, WebKit, and mobile viewport checks alongside Axe-Core WCAG 2.1 AA scans and visual regression comparisons.
 4. **Execute performance and concurrency stress tests.** Load `references/qa/load-k6-and-performance-qa.md`; run k6 ramp-up load tests and concurrent race-condition harnesses (double spend, inventory exhaustion, pool exhaustion).
 5. **Issue release sign-off.** Report exact pass/fail metrics, reproduction traces for defects, and any sandbox or environment limitations.
+6. **Campaign and new concept review.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md) for responsive, accessibility, copy, rights and CTA acceptance checks, and identify actual evidence, failed or unverified checks.
 
 ## 5. Definition of done
 

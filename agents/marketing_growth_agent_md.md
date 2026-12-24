@@ -35,6 +35,7 @@ Outputs, sized to the request:
 2. **Architect the 4 Organic Engines.** Specify Engine 1 (Programmatic SEO + Static Perimeter + AEO/GEO `llms.txt`/JSON-LD), Engine 2 (PLG Watermark + 2-sided referrals), Engine 3 (WhatsApp + Build-in-Public X/LinkedIn), and Engine 4 (50+ Directory Syndication).
 3. **Design consent-compliant retention & metrics.** Map Day 0–7 lifecycle triggers respecting notification preferences and define CAC, LTV, 24h activation, and K-Factor instrumentation.
 4. **Coordinate technical handoff.** Deliver exact JSON-LD, `llms.txt`, `/p/[token]` conversion hooks, and CWV targets to Next.js/Frontend and Copywriting.
+5. **Comparable conversion experiments.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md) for AIDA/PAS/BAB variants; predefine conversion event, eligible denominator, cohorts, window, sample/stop rule, track actual outcomes and confirm one approved variant per buyer.
 
 ## 5. Definition of done
 

@@ -1,0 +1,163 @@
+{
+  "note": "Entirely hand-authored synthetic comparison. No source assets, customers, renderer, agent run, delivery or measured result. Candidate is structured for review only; all visual output checks explicitly blocked.",
+  "baseline": {
+    "mode": "concept",
+    "audience": "small workshop organizers",
+    "offer": "registration-page concept",
+    "channel": "private concept review",
+    "cta": "Review the sample",
+    "goal": "qualified review request",
+    "claims": [],
+    "reference_board": [],
+    "asset_register": [],
+    "variants": [
+      {
+        "framework": "PAS",
+        "beats": {
+          "problem": "Manual lists",
+          "agitate": "Lose half your sales",
+          "solution": "Buy now"
+        },
+        "cta": "Buy now"
+      }
+    ],
+    "review": [],
+    "experiment": {
+      "status": "planned"
+    }
+  },
+  "candidate": {
+    "mode": "concept",
+    "audience": "small workshop organizers",
+    "offer": "registration-page concept",
+    "channel": "private concept review",
+    "cta": "Review the sample",
+    "goal": "qualified review request",
+    "revision": "r1",
+    "reference_board": [
+      {
+        "id": "SYN-REF-01",
+        "source": "synthetic internal study; no attached source media",
+        "date": "synthetic exercise",
+        "principle": "large focal subject with breathing space"
+      }
+    ],
+    "asset_register": [
+      {
+        "id": "SYN-ASSET-01",
+        "source": "hypothetical original geometric illustration",
+        "creator": "synthetic author",
+        "rights_evidence": "synthetic permission assumption for this exercise only",
+        "allowed_use": "private review only",
+        "approval": "approved"
+      }
+    ],
+    "type_and_composition": "System display/body type at distinct weights; one focal subject; generous negative space.",
+    "motion": "Static focal subject; no motion required; same reduced-motion state.",
+    "responsive": "Desktop wide two-column; mobile one-column, preserve CTA and natural image crop.",
+    "claims": [
+      {
+        "id": "SYN-CLAIM-01",
+        "evidence": "synthetic brief describes separate signup lists; concept only"
+      }
+    ],
+    "variants": [
+      {
+        "audience": "small workshop organizers",
+        "offer": "registration-page concept",
+        "channel": "private concept review",
+        "cta": "Review the sample",
+        "claim_ids": [
+          "SYN-CLAIM-01"
+        ],
+        "approval": "draft",
+        "id": "synthetic-aida",
+        "revision": "r1",
+        "framework": "AIDA",
+        "beats": {
+          "attention": "Still collecting workshop signups in separate lists?",
+          "interest": "View a proposed registration page.",
+          "desire": "Preview how a single list could simplify handoff.",
+          "action": "Review the sample"
+        },
+        "hypothesis": "Audience may not know alternatives."
+      },
+      {
+        "audience": "small workshop organizers",
+        "offer": "registration-page concept",
+        "channel": "private concept review",
+        "cta": "Review the sample",
+        "claim_ids": [
+          "SYN-CLAIM-01"
+        ],
+        "approval": "draft",
+        "id": "synthetic-pas",
+        "revision": "r1",
+        "framework": "PAS",
+        "beats": {
+          "problem": "Separate signup lists.",
+          "agitate": "Manual consolidation may delay review.",
+          "solution": "Preview the single-list registration concept. Review the sample"
+        },
+        "hypothesis": "Existing process friction is the likely relevant hook."
+      },
+      {
+        "audience": "small workshop organizers",
+        "offer": "registration-page concept",
+        "channel": "private concept review",
+        "cta": "Review the sample",
+        "claim_ids": [
+          "SYN-CLAIM-01"
+        ],
+        "approval": "draft",
+        "id": "synthetic-bab",
+        "revision": "r1",
+        "framework": "BAB",
+        "beats": {
+          "before": "Separate signup lists.",
+          "after": "A proposed single-list view.",
+          "bridge": "Registration-page concept. Review the sample"
+        },
+        "hypothesis": "A concrete illustrative workflow contrast may communicate value."
+      }
+    ],
+    "selection": {
+      "variant_id": "synthetic-pas",
+      "rationale": "Recognized synthetic process friction.",
+      "status": "hypothesis"
+    },
+    "review": [
+      {
+        "check": "desktop_mobile",
+        "status": "blocked",
+        "evidence": "No actual artifact rendered in this exercise."
+      },
+      {
+        "check": "accessibility",
+        "status": "blocked",
+        "evidence": "No actual artifact rendered in this exercise."
+      },
+      {
+        "check": "claims_cta",
+        "status": "blocked",
+        "evidence": "No actual artifact rendered in this exercise."
+      },
+      {
+        "check": "rights_delivery",
+        "status": "blocked",
+        "evidence": "No actual artifact rendered in this exercise."
+      }
+    ],
+    "experiment": {
+      "hypothesis": "A recognized problem may drive qualified review requests.",
+      "event": "qualified review request",
+      "denominator": "unique approved delivered recipients",
+      "window": "proposed 14 days",
+      "sample_stop_rule": "pre-specify cohort and sample before launch",
+      "status": "planned",
+      "numerator": null,
+      "eligible": null,
+      "conclusion": "No measured winner"
+    }
+  }
+}

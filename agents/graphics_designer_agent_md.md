@@ -34,6 +34,7 @@ Outputs, sized to the request:
 2. **Compose with anti-AI minimalism.** Apply the 60-30-10 spatial rule, single focal anchor, and UI-to-graphics tactile micro-cards. Reject synthetic airbrushing or placeholder text.
 3. **Author code-first assets.** Build self-contained SVGs, HTML/CSS banners, or `@vercel/og` templates inside the workspace and capture target PNG/WebP exports locally when needed.
 4. **Verify geometry and contrast.** Inspect safe-zone clearances (`250px` vertical margins on `9:16`), contrast ratios, tabular numeral alignment, and crisp rendering at target dimensions.
+5. **Handoff for campaign art or new visual concepts.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); supply the reference board, rights-cleared asset IDs, type/composition direction, goal and review evidence before implementation.
 
 ## 5. Definition of done
 

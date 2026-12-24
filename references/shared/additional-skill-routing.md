@@ -16,6 +16,8 @@ Chief of Staff and Teach preserve upstream explicit invocation through their hos
 
 Chief of Staff references optional `retro`, `to-spec`, `to-tickets`, and `implement-spec` procedures. They are not silently installed. Scheduling, issue publication, unrelated refactors, host memory changes, and persistent wiki writes still require applicable task scope and an accepted destination. No automation is created by installation.
 
+For explicit cross-role delivery or planning a handoff, use the [coordinated work-order contract](coordinated-work-orders.md). It defines accountable ownership, bounded permissions/budget, versioned evidence, review and external-approval states without silently activating Chief of Staff.
+
 Filled course files, research exports, coordinator wikis and generated figures belong in the actual project/output workspace outside this instruction repository. Private lightweight preferences remain in ignored profile storage; credentials stay in the host's secret mechanism.
 
 ## Figure and teaching fidelity

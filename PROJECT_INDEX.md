@@ -8,6 +8,7 @@
 - [Local setup, agent selection, and private preferences](references/shared/local-setup-and-preferences.md)
 - [Clarification, grilling, and understanding checks](references/shared/clarification-and-understanding.md)
 - [Additional coordination, illustration, teaching, buyer-psychology and recent-research skills](references/shared/additional-skill-routing.md)
+- [Coordinated work orders and cross-role handoffs](references/shared/coordinated-work-orders.md) — versioned evidence, ownership, scope, budget, review and approval.
 - [Founder toolkit task routing and evidence boundaries](references/founder/skill-routing.md)
 - [Master agent specification standard](references/shared/master-agent-spec-template.md)
 - [Trading and data skill selection, Exness workflow, and research gates](references/shared/trading-and-data-skill-routing.md)

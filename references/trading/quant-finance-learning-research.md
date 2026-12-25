@@ -45,6 +45,8 @@ Reviewed 2026-12-25: the creator's [public syllabus](https://www.quantfinancetog
 
 Total: 46 distinct lessons reviewed via accessible authored descriptions and occasionally transcripts, not 46 full video playbacks. The public profile index listed 91 posts as of Dec 23, with part 92 dated Dec 24. Pagination for older content was unavailable; coverage is partial. Continue reviewing older and newer clips when accessible, including actual video presentation if permitted. Do not cite a source as watched where only text was available. Check primary literature and instrument-specific contracts before turning a concept into empirical research. Neither popularity nor a creator's simulation validates a model.
 
+The follow-up [creator catalogue survey and research data map](creator-catalogue-research.md) reviews additional public research from ThatOneQuant, Cache Capital and Tradion Quant, and prioritizes falsifiable experiments. Consult it before choosing richer inputs or alternative datasets; the survey grants no execution authority.
+
 ## A. Measure opportunity after friction, not by win rate
 
 - Quant Trader: document the return definition, cash-flow timing, fee units, reference currency, holding interval, gross and net outcomes, and benchmark. For mutually exclusive outcomes use expected net P&L = sum of probability times *net* payoff. Probabilities must sum to one and have a specified source, horizon, calibration and uncertainty; use a separate cost term only if it was not already included. An illustrative 80% frequency of +1 and 20% of -5 gives -0.2 before costs; the frequent winner is still negative expectancy. No trade parameters follow.

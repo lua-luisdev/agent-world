@@ -1,0 +1,1868 @@
+{
+  "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "manifest": [
+    {
+      "asset": "BTCUSDT",
+      "month": "2025-12",
+      "rows": 8928,
+      "sha256": "5f1f3ad19c8f79fe1f5f8e009bf55fcef306c60990a18d0a75d3b568628c2083"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-01",
+      "rows": 8928,
+      "sha256": "0b95c0dd7a22e374604527581a896930058e6d5426e55d34c9ec3e118a6b979e"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-02",
+      "rows": 8064,
+      "sha256": "329314be85423f40b4ddcc77bde1c78c71bd8a7ff5915f342bf972b949e71e34"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-03",
+      "rows": 8928,
+      "sha256": "e4a615e1558cd80acff53593a4659d3addc933bdbed1149ed252b8588aaccb3c"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-04",
+      "rows": 8640,
+      "sha256": "396a694802d5ce56b78e770d534182ba2b0931932fdd0ced5d5ebbf18fa6398a"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-05",
+      "rows": 8928,
+      "sha256": "06525e8a806eb976d9a9e1e71ccd324033e7cb95f69c8c9b8adf8265ac1e0194"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-06",
+      "rows": 8640,
+      "sha256": "963dd95de6dc9c49727d1c3fb8c4746a22709b2f2abc014f088cdf4571be3b3b"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-07",
+      "rows": 8928,
+      "sha256": "425f6e1a0de85dc99d8a7f17924bcb210c8f92100fb71e5993e1d197577b7053"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-08",
+      "rows": 8928,
+      "sha256": "85b174d0c091ab904341f1cce2f31fd88ebd0f10631678238756aa72d5d9897a"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-09",
+      "rows": 8640,
+      "sha256": "4106fc73698fd1851b1821cd0293adc6304f86f0c2e72244e15c41f63c2bde08"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-10",
+      "rows": 8928,
+      "sha256": "c7f1aaa8f8b709eab248d447c8f54e60dfc2134909db6fe9ec31408fd8d63490"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2026-11",
+      "rows": 8640,
+      "sha256": "f7ac48c7b863c431e25e80ff51eb0683138bb3ae2afdbc8d7f5c2c69a803033b"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2025-12",
+      "rows": 8928,
+      "sha256": "fc28fa37b6e1be77e0a71e6a5759843a9023b9e4c54f0cce89c3bf491451db91"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-01",
+      "rows": 8928,
+      "sha256": "f2d482d2611be21f38d0d835b0a5628bc3d5787a10876dd36908529ed19fdb41"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-02",
+      "rows": 8064,
+      "sha256": "1f583084182d61558324da9e1fc9ee86ab3d76038391197ddc3d7a05bcdae96e"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-03",
+      "rows": 8928,
+      "sha256": "e6576396f0d01b93142b60cd0a2eecc226c78af0ab8cdadaa322b0653354dd13"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-04",
+      "rows": 8640,
+      "sha256": "0f46e600fe25093063277f570bce8839eaf8fb0adbc0c852aaa90b8b523e7cbc"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-05",
+      "rows": 8928,
+      "sha256": "d736dcbba5693765ab28580eb29f534206c74a59e13d1dfdb8235827bc8ba924"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-06",
+      "rows": 8640,
+      "sha256": "a1ab99b4c178c3a86d4c6dbd234fb52e0ad6f7082440b3ef3223073de9f9b689"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-07",
+      "rows": 8928,
+      "sha256": "b451892abab0f301b31e7c9288bf2c03d7c25cff5e887258e7a721596ed5c0d8"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-08",
+      "rows": 8928,
+      "sha256": "4c19bc7ba07f0f57c2bfcf3ee465d874e630095cf3afadb9d31275d572d20a0a"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-09",
+      "rows": 8640,
+      "sha256": "83cf3f7302d0d252898b9fc3175123c7337c796662a58ef24a452024164da92c"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-10",
+      "rows": 8928,
+      "sha256": "d41c17e9464974ad210de911edc273ae95c3c9fe45104bb0dedd8d2e358040e8"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2026-11",
+      "rows": 8640,
+      "sha256": "16f10fc75c5690f89927db59a95a2c3904046fc97fdb1ea299c880656accbafc"
+    }
+  ],
+  "raw_rows": {
+    "BTCUSDT": 105120,
+    "ETHUSDT": 105120
+  },
+  "assets": {
+    "BTCUSDT": {
+      "prevalence": {
+        "n": 8778,
+        "accuracy": 0.5084301663249031,
+        "brier": 0.24997130691717925,
+        "logloss": 0.6930897943023324,
+        "delta_brier": 0.0,
+        "day_block_ci": [
+          0.0,
+          0.0
+        ],
+        "sim_10bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        },
+        "sim_20bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "markov": {
+        "n": 8778,
+        "accuracy": 0.5172020961494646,
+        "brier": 0.24971547920857312,
+        "logloss": 0.6925781106176165,
+        "delta_brier": -0.00025582770860605375,
+        "day_block_ci": [
+          -0.000700584910090712,
+          0.0001887427025120678
+        ],
+        "sim_10bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        },
+        "sim_20bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "momentum": {
+        "n": 8778,
+        "accuracy": 0.513898382319435,
+        "brier": 0.24982699307597372,
+        "logloss": 0.6928123899956538,
+        "delta_brier": -0.00014431384120549832,
+        "day_block_ci": [
+          -0.0005012580170754542,
+          0.00025071553676922134
+        ],
+        "sim_10bp": {
+          "trades": 79,
+          "gross_compound": -0.06663197018738853,
+          "net_compound": -0.13762571942309287,
+          "max_drawdown": -0.14844827354613443
+        },
+        "sim_20bp": {
+          "trades": 79,
+          "gross_compound": -0.06663197018738853,
+          "net_compound": -0.2032827337105132,
+          "max_drawdown": -0.21250369736654495
+        }
+      },
+      "mean_reversion": {
+        "n": 8778,
+        "accuracy": 0.5051264524948735,
+        "brier": 0.24998700820814326,
+        "logloss": 0.6931216122422494,
+        "delta_brier": 1.570129096404571e-05,
+        "day_block_ci": [
+          -0.0002730963529213982,
+          0.0003075598300700295
+        ],
+        "sim_10bp": {
+          "trades": 3,
+          "gross_compound": -0.014929457942672753,
+          "net_compound": -0.01789656907870707,
+          "max_drawdown": -0.01789656907870707
+        },
+        "sim_20bp": {
+          "trades": 3,
+          "gross_compound": -0.014929457942672753,
+          "net_compound": -0.020857716165422202,
+          "max_drawdown": -0.020857716165422202
+        }
+      },
+      "residual": {
+        "n": 8778,
+        "accuracy": 0.5097972203235361,
+        "brier": 0.2500126734109985,
+        "logloss": 0.6931731775612181,
+        "delta_brier": 4.136649381927808e-05,
+        "day_block_ci": [
+          -7.313504138477718e-05,
+          0.00016275217283937292
+        ],
+        "sim_10bp": {
+          "trades": 3,
+          "gross_compound": -0.008881562965599277,
+          "net_compound": -0.011860847496607763,
+          "max_drawdown": -0.011860847496607763
+        },
+        "sim_20bp": {
+          "trades": 3,
+          "gross_compound": -0.008881562965599277,
+          "net_compound": -0.014834155714545827,
+          "max_drawdown": -0.014834155714545827
+        }
+      },
+      "combined": {
+        "n": 8778,
+        "accuracy": 0.5190248348143085,
+        "brier": 0.24975758376327276,
+        "logloss": 0.6926682541869537,
+        "delta_brier": -0.00021372315390642713,
+        "day_block_ci": [
+          -0.0007049263074413351,
+          0.00029208887516399035
+        ],
+        "sim_10bp": {
+          "trades": 68,
+          "gross_compound": -0.05622888700528461,
+          "net_compound": -0.11835428032465756,
+          "max_drawdown": -0.12935484861308788
+        },
+        "sim_20bp": {
+          "trades": 68,
+          "gross_compound": -0.05622888700528461,
+          "net_compound": -0.17644637644915562,
+          "max_drawdown": -0.18196395347270544
+        }
+      },
+      "no_action": {
+        "trades": 0,
+        "gross_compound": 0.0,
+        "net_compound": 0.0,
+        "max_drawdown": 0.0
+      },
+      "buy_hold": {
+        "gross": -0.19281036504487536,
+        "net_10bp_approx": -0.19361755467983044,
+        "max_drawdown_approx": -0.3614847748160428
+      }
+    },
+    "ETHUSDT": {
+      "prevalence": {
+        "n": 8778,
+        "accuracy": 0.5002278423331055,
+        "brier": 0.2500281723468447,
+        "logloss": 0.6932035286989217,
+        "delta_brier": 0.0,
+        "day_block_ci": [
+          0.0,
+          0.0
+        ],
+        "sim_10bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        },
+        "sim_20bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "markov": {
+        "n": 8778,
+        "accuracy": 0.5226703121439964,
+        "brier": 0.24954406488700095,
+        "logloss": 0.6922352022865573,
+        "delta_brier": -0.0004841074598437891,
+        "day_block_ci": [
+          -0.0009801916705591727,
+          -6.284504609958233e-06
+        ],
+        "sim_10bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        },
+        "sim_20bp": {
+          "trades": 0,
+          "gross_compound": 0.0,
+          "net_compound": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "momentum": {
+        "n": 8778,
+        "accuracy": 0.5193665983139667,
+        "brier": 0.24964578386622238,
+        "logloss": 0.6924509562032047,
+        "delta_brier": -0.0003823884806223388,
+        "day_block_ci": [
+          -0.0007692552249116855,
+          2.6347776566835007e-05
+        ],
+        "sim_10bp": {
+          "trades": 82,
+          "gross_compound": -0.07322940923695598,
+          "net_compound": -0.1462938672674272,
+          "max_drawdown": -0.15738884572166845
+        },
+        "sim_20bp": {
+          "trades": 82,
+          "gross_compound": -0.07322940923695598,
+          "net_compound": -0.21366282917088464,
+          "max_drawdown": -0.22155936113812658
+        }
+      },
+      "mean_reversion": {
+        "n": 8778,
+        "accuracy": 0.5132148553201185,
+        "brier": 0.24978241906140522,
+        "logloss": 0.6927145299899413,
+        "delta_brier": -0.00024575328543949645,
+        "day_block_ci": [
+          -0.000587112150165749,
+          0.00011183628844990341
+        ],
+        "sim_10bp": {
+          "trades": 45,
+          "gross_compound": -0.062011143591872764,
+          "net_compound": -0.10336389083099162,
+          "max_drawdown": -0.11917128963786505
+        },
+        "sim_20bp": {
+          "trades": 45,
+          "gross_compound": -0.062011143591872764,
+          "net_compound": -0.1429322966776142,
+          "max_drawdown": -0.15468084103305346
+        }
+      },
+      "residual": {
+        "n": 8778,
+        "accuracy": 0.5003417634996582,
+        "brier": 0.2499496874709635,
+        "logloss": 0.6930467430055933,
+        "delta_brier": -7.848487588128153e-05,
+        "day_block_ci": [
+          -0.00017903828168724963,
+          2.4272929258545347e-05
+        ],
+        "sim_10bp": {
+          "trades": 1,
+          "gross_compound": 0.0036722778249898003,
+          "net_compound": 0.0026722778249899104,
+          "max_drawdown": 0.0
+        },
+        "sim_20bp": {
+          "trades": 1,
+          "gross_compound": 0.0036722778249898003,
+          "net_compound": 0.0016722778249897985,
+          "max_drawdown": 0.0
+        }
+      },
+      "combined": {
+        "n": 8778,
+        "accuracy": 0.5216450216450217,
+        "brier": 0.24945287917449338,
+        "logloss": 0.6920630564924626,
+        "delta_brier": -0.0005752931723513641,
+        "day_block_ci": [
+          -0.0011537655197392505,
+          -1.2226185781093481e-05
+        ],
+        "sim_10bp": {
+          "trades": 144,
+          "gross_compound": -0.05196375925678742,
+          "net_compound": -0.17921256295640842,
+          "max_drawdown": -0.2031125971587484
+        },
+        "sim_20bp": {
+          "trades": 144,
+          "gross_compound": -0.05196375925678742,
+          "net_compound": -0.28948419018953975,
+          "max_drawdown": -0.29948189612494536
+        }
+      },
+      "no_action": {
+        "trades": 0,
+        "gross_compound": 0.0,
+        "net_compound": 0.0,
+        "max_drawdown": 0.0
+      },
+      "buy_hold": {
+        "gross": -0.17286905228871763,
+        "net_10bp_approx": -0.17369618323642888,
+        "max_drawdown_approx": -0.44947213417525655
+      }
+    }
+  },
+  "monthly": {
+    "BTCUSDT": {
+      "2026-06": {
+        "prevalence": {
+          "n": 1439,
+          "accuracy": 0.5100764419735928,
+          "brier": 0.24995144173145187,
+          "logloss": 0.6930500630908396,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1439,
+          "accuracy": 0.5107713690062543,
+          "brier": 0.24996110077962486,
+          "logloss": 0.6930695414090732,
+          "delta_brier": 9.659048173000221e-06,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1439,
+          "accuracy": 0.51772063933287,
+          "brier": 0.24972235163966694,
+          "logloss": 0.6925720719110229,
+          "delta_brier": -0.0002290900917849377,
+          "sim_10bp": {
+            "trades": 27,
+            "gross_compound": -0.01704577421893405,
+            "net_compound": -0.04326065297895998,
+            "max_drawdown": -0.061860201251258795
+          },
+          "sim_20bp": {
+            "trades": 27,
+            "gross_compound": -0.01704577421893405,
+            "net_compound": -0.06880162288132496,
+            "max_drawdown": -0.08458090516017647
+          }
+        },
+        "mean_reversion": {
+          "n": 1439,
+          "accuracy": 0.5003474635163307,
+          "brier": 0.25024544065166593,
+          "logloss": 0.6936382321800297,
+          "delta_brier": 0.0002939989202140837,
+          "sim_10bp": {
+            "trades": 1,
+            "gross_compound": 0.0007180156657964343,
+            "net_compound": -0.0002819843342035666,
+            "max_drawdown": -0.0002819843342035666
+          },
+          "sim_20bp": {
+            "trades": 1,
+            "gross_compound": 0.0007180156657964343,
+            "net_compound": -0.0012819843342035675,
+            "max_drawdown": -0.0012819843342035675
+          }
+        },
+        "residual": {
+          "n": 1439,
+          "accuracy": 0.4871438498957609,
+          "brier": 0.25033292959414527,
+          "logloss": 0.6938139402389758,
+          "delta_brier": 0.00038148786269337075,
+          "sim_10bp": {
+            "trades": 1,
+            "gross_compound": -0.0049389933925020335,
+            "net_compound": -0.005938993392502034,
+            "max_drawdown": -0.005938993392502034
+          },
+          "sim_20bp": {
+            "trades": 1,
+            "gross_compound": -0.0049389933925020335,
+            "net_compound": -0.006938993392502035,
+            "max_drawdown": -0.006938993392502035
+          }
+        },
+        "combined": {
+          "n": 1439,
+          "accuracy": 0.512856150104239,
+          "brier": 0.24991199833916622,
+          "logloss": 0.6929688188512549,
+          "delta_brier": -3.944339228563408e-05,
+          "sim_10bp": {
+            "trades": 21,
+            "gross_compound": -0.0304756888469101,
+            "net_compound": -0.05066349221277533,
+            "max_drawdown": -0.07391359136858822
+          },
+          "sim_20bp": {
+            "trades": 21,
+            "gross_compound": -0.0304756888469101,
+            "net_compound": -0.07045055778359277,
+            "max_drawdown": -0.08792193253210778
+          }
+        }
+      },
+      "2026-07": {
+        "prevalence": {
+          "n": 1487,
+          "accuracy": 0.49428379287155344,
+          "brier": 0.25008229777515434,
+          "logloss": 0.693311782448632,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1487,
+          "accuracy": 0.5097511768661735,
+          "brier": 0.25014511648359133,
+          "logloss": 0.6934382740370857,
+          "delta_brier": 6.281870843697115e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1487,
+          "accuracy": 0.49361129791526565,
+          "brier": 0.25026041840624724,
+          "logloss": 0.6936707371681912,
+          "delta_brier": 0.00017812063109289198,
+          "sim_10bp": {
+            "trades": 4,
+            "gross_compound": -0.0016595177928209193,
+            "net_compound": -0.005648552464999512,
+            "max_drawdown": -0.005648552464999512
+          },
+          "sim_20bp": {
+            "trades": 4,
+            "gross_compound": -0.0016595177928209193,
+            "net_compound": -0.009625621053306,
+            "max_drawdown": -0.009625621053306
+          }
+        },
+        "mean_reversion": {
+          "n": 1487,
+          "accuracy": 0.5084061869535978,
+          "brier": 0.24993457737431576,
+          "logloss": 0.6930161411366598,
+          "delta_brier": -0.000147720400838574,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1487,
+          "accuracy": 0.4969737726967048,
+          "brier": 0.250140055680387,
+          "logloss": 0.6934273735231947,
+          "delta_brier": 5.775790523262793e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1487,
+          "accuracy": 0.5090786819098857,
+          "brier": 0.25006300594273856,
+          "logloss": 0.6932714707950861,
+          "delta_brier": -1.929183241574595e-05,
+          "sim_10bp": {
+            "trades": 4,
+            "gross_compound": 0.002284005416992141,
+            "net_compound": -0.001716843644386623,
+            "max_drawdown": -0.0028658979529229134
+          },
+          "sim_20bp": {
+            "trades": 4,
+            "gross_compound": 0.002284005416992141,
+            "net_compound": -0.0057057030018545785,
+            "max_drawdown": -0.005857167467955837
+          }
+        }
+      },
+      "2026-08": {
+        "prevalence": {
+          "n": 1487,
+          "accuracy": 0.5057162071284466,
+          "brier": 0.24997571497849322,
+          "logloss": 0.6930986100863314,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1487,
+          "accuracy": 0.5339609952925353,
+          "brier": 0.24903622509213813,
+          "logloss": 0.6912187720486161,
+          "delta_brier": -0.0009394898863551063,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1487,
+          "accuracy": 0.5232010759919301,
+          "brier": 0.24945351046429956,
+          "logloss": 0.6920854131270909,
+          "delta_brier": -0.0005222045141936867,
+          "sim_10bp": {
+            "trades": 7,
+            "gross_compound": 0.0013982772093037443,
+            "net_compound": -0.005589163336068292,
+            "max_drawdown": -0.006671091093425896
+          },
+          "sim_20bp": {
+            "trades": 7,
+            "gross_compound": 0.0013982772093037443,
+            "net_compound": -0.012534771243076337,
+            "max_drawdown": -0.012534771243076337
+          }
+        },
+        "mean_reversion": {
+          "n": 1487,
+          "accuracy": 0.5030262273032953,
+          "brier": 0.24995462909278293,
+          "logloss": 0.6930569401755023,
+          "delta_brier": -2.108588571032271e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1487,
+          "accuracy": 0.5164761264290518,
+          "brier": 0.24984437260090797,
+          "logloss": 0.6928359222221211,
+          "delta_brier": -0.00013134237758532586,
+          "sim_10bp": {
+            "trades": 1,
+            "gross_compound": 0.005888586609486879,
+            "net_compound": 0.004888586609486989,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 1,
+            "gross_compound": 0.005888586609486879,
+            "net_compound": 0.003888586609486877,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1487,
+          "accuracy": 0.5386684599865501,
+          "brier": 0.24929276457245267,
+          "logloss": 0.6917565459361587,
+          "delta_brier": -0.0006829504060405481,
+          "sim_10bp": {
+            "trades": 6,
+            "gross_compound": -0.008477621612201003,
+            "net_compound": -0.014420323560874304,
+            "max_drawdown": -0.014420323560874304
+          },
+          "sim_20bp": {
+            "trades": 6,
+            "gross_compound": -0.008477621612201003,
+            "net_compound": -0.02033331446096409,
+            "max_drawdown": -0.02033331446096409
+          }
+        }
+      },
+      "2026-09": {
+        "prevalence": {
+          "n": 1439,
+          "accuracy": 0.5003474635163307,
+          "brier": 0.25000883303954424,
+          "logloss": 0.6931648470676549,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1439,
+          "accuracy": 0.5309242529534399,
+          "brier": 0.2491289242798859,
+          "logloss": 0.6914041993447668,
+          "delta_brier": -0.0008799087596583151,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1439,
+          "accuracy": 0.5260597637248089,
+          "brier": 0.2494253944720606,
+          "logloss": 0.6920123476091271,
+          "delta_brier": -0.0005834385674836015,
+          "sim_10bp": {
+            "trades": 11,
+            "gross_compound": 8.415524056704093e-05,
+            "net_compound": -0.010861890712132727,
+            "max_drawdown": -0.01754619953992753
+          },
+          "sim_20bp": {
+            "trades": 11,
+            "gross_compound": 8.415524056704093e-05,
+            "net_compound": -0.02169891376408395,
+            "max_drawdown": -0.02539567193128045
+          }
+        },
+        "mean_reversion": {
+          "n": 1439,
+          "accuracy": 0.5184155663655317,
+          "brier": 0.24969095226149313,
+          "logloss": 0.6925285179294582,
+          "delta_brier": -0.00031788077805110237,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1439,
+          "accuracy": 0.532314107018763,
+          "brier": 0.24979652375916453,
+          "logloss": 0.6927426277258671,
+          "delta_brier": -0.00021230928037971217,
+          "sim_10bp": {
+            "trades": 1,
+            "gross_compound": -0.009793057889146861,
+            "net_compound": -0.010793057889146862,
+            "max_drawdown": -0.010793057889146862
+          },
+          "sim_20bp": {
+            "trades": 1,
+            "gross_compound": -0.009793057889146861,
+            "net_compound": -0.011793057889146863,
+            "max_drawdown": -0.011793057889146863
+          }
+        },
+        "combined": {
+          "n": 1439,
+          "accuracy": 0.5343988881167477,
+          "brier": 0.2490457275224784,
+          "logloss": 0.691235816457287,
+          "delta_brier": -0.0009631055170658691,
+          "sim_10bp": {
+            "trades": 8,
+            "gross_compound": -0.0014731901267517333,
+            "net_compound": -0.00943498785378738,
+            "max_drawdown": -0.012187867336359237
+          },
+          "sim_20bp": {
+            "trades": 8,
+            "gross_compound": -0.0014731901267517333,
+            "net_compound": -0.017341181889180435,
+            "max_drawdown": -0.01766897175370241
+          }
+        }
+      },
+      "2026-10": {
+        "prevalence": {
+          "n": 1487,
+          "accuracy": 0.5124411566913248,
+          "brier": 0.2499930000747294,
+          "logloss": 0.6931331807079013,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1487,
+          "accuracy": 0.4949562878278413,
+          "brier": 0.25066677426312056,
+          "logloss": 0.6944818073736055,
+          "delta_brier": 0.0006737741883911773,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1487,
+          "accuracy": 0.49562878278412914,
+          "brier": 0.2503199478319121,
+          "logloss": 0.6937906822688533,
+          "delta_brier": 0.0003269477571827295,
+          "sim_10bp": {
+            "trades": 12,
+            "gross_compound": -0.009295133362969943,
+            "net_compound": -0.021127685939492546,
+            "max_drawdown": -0.021127685939492546
+          },
+          "sim_20bp": {
+            "trades": 12,
+            "gross_compound": -0.009295133362969943,
+            "net_compound": -0.03283056352190161,
+            "max_drawdown": -0.03283056352190161
+          }
+        },
+        "mean_reversion": {
+          "n": 1487,
+          "accuracy": 0.5043712172158709,
+          "brier": 0.24984992758532087,
+          "logloss": 0.6928477113388708,
+          "delta_brier": -0.00014307248940852722,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1487,
+          "accuracy": 0.5070611970410221,
+          "brier": 0.2501292651802059,
+          "logloss": 0.6934063150864884,
+          "delta_brier": 0.00013626510547652595,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1487,
+          "accuracy": 0.4976462676529926,
+          "brier": 0.2504965321245036,
+          "logloss": 0.6941419959171594,
+          "delta_brier": 0.0005035320497742285,
+          "sim_10bp": {
+            "trades": 15,
+            "gross_compound": 0.006161515862753042,
+            "net_compound": -0.008819680213258851,
+            "max_drawdown": -0.013210982650276759
+          },
+          "sim_20bp": {
+            "trades": 15,
+            "gross_compound": 0.006161515862753042,
+            "net_compound": -0.023592478217827617,
+            "max_drawdown": -0.025739483368029892
+          }
+        }
+      },
+      "2026-11": {
+        "prevalence": {
+          "n": 1439,
+          "accuracy": 0.5281445448227936,
+          "brier": 0.24981198099217458,
+          "logloss": 0.692771136383364,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1439,
+          "accuracy": 0.5232800555941626,
+          "brier": 0.24933132882546857,
+          "logloss": 0.6918092195710018,
+          "delta_brier": -0.00048065216670603567,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1439,
+          "accuracy": 0.5281445448227936,
+          "brier": 0.24976189291839124,
+          "logloss": 0.6927060734325806,
+          "delta_brier": -5.008807378337253e-05,
+          "sim_10bp": {
+            "trades": 18,
+            "gross_compound": -0.041365041696728055,
+            "net_compound": -0.05851496372120468,
+            "max_drawdown": -0.07033033552745172
+          },
+          "sim_20bp": {
+            "trades": 18,
+            "gross_compound": -0.041365041696728055,
+            "net_compound": -0.07537483202794026,
+            "max_drawdown": -0.08607616288904996
+          }
+        },
+        "mean_reversion": {
+          "n": 1439,
+          "accuracy": 0.4961779013203614,
+          "brier": 0.25025392377560657,
+          "logloss": 0.6936569424481072,
+          "delta_brier": 0.00044194278343193366,
+          "sim_10bp": {
+            "trades": 2,
+            "gross_compound": -0.015636246538500265,
+            "net_compound": -0.017619553182476655,
+            "max_drawdown": -0.017619553182476655
+          },
+          "sim_20bp": {
+            "trades": 2,
+            "gross_compound": -0.015636246538500265,
+            "net_compound": -0.019600859826452988,
+            "max_drawdown": -0.019600859826452988
+          }
+        },
+        "residual": {
+          "n": 1439,
+          "accuracy": 0.5191104933981932,
+          "brier": 0.2498303694573179,
+          "logloss": 0.6928078804892777,
+          "delta_brier": 1.838846514324955e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1439,
+          "accuracy": 0.5218902015288395,
+          "brier": 0.24971614227510472,
+          "logloss": 0.6925960085030655,
+          "delta_brier": -9.583871706989077e-05,
+          "sim_10bp": {
+            "trades": 14,
+            "gross_compound": -0.025039043731783228,
+            "net_compound": -0.038625090423316966,
+            "max_drawdown": -0.0469667137521369
+          },
+          "sim_20bp": {
+            "trades": 14,
+            "gross_compound": -0.025039043731783228,
+            "net_compound": -0.052035164654019805,
+            "max_drawdown": -0.05838626171080452
+          }
+        }
+      }
+    },
+    "ETHUSDT": {
+      "2026-06": {
+        "prevalence": {
+          "n": 1439,
+          "accuracy": 0.5093815149409312,
+          "brier": 0.2499522201120617,
+          "logloss": 0.6930516197213147,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1439,
+          "accuracy": 0.5399583043780403,
+          "brier": 0.24877306100945523,
+          "logloss": 0.6906920922686427,
+          "delta_brier": -0.0011791591026064387,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1439,
+          "accuracy": 0.5364836692147325,
+          "brier": 0.2488800887581211,
+          "logloss": 0.6908974589268118,
+          "delta_brier": -0.001072131353940615,
+          "sim_10bp": {
+            "trades": 11,
+            "gross_compound": -0.0324139231042575,
+            "net_compound": -0.043036302808672766,
+            "max_drawdown": -0.057065013814914245
+          },
+          "sim_20bp": {
+            "trades": 11,
+            "gross_compound": -0.0324139231042575,
+            "net_compound": -0.05355256370661832,
+            "max_drawdown": -0.06650730240656522
+          }
+        },
+        "mean_reversion": {
+          "n": 1439,
+          "accuracy": 0.5107713690062543,
+          "brier": 0.24962100015953556,
+          "logloss": 0.6923895369786583,
+          "delta_brier": -0.0003312199525261319,
+          "sim_10bp": {
+            "trades": 5,
+            "gross_compound": -0.007206757143271791,
+            "net_compound": -0.012168103330222335,
+            "max_drawdown": -0.02166457749478079
+          },
+          "sim_20bp": {
+            "trades": 5,
+            "gross_compound": -0.007206757143271791,
+            "net_compound": -0.017109595034248914,
+            "max_drawdown": -0.02364179444688097
+          }
+        },
+        "residual": {
+          "n": 1439,
+          "accuracy": 0.5198054204308548,
+          "brier": 0.24969266574020976,
+          "logloss": 0.692531939463317,
+          "delta_brier": -0.0002595543718519826,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1439,
+          "accuracy": 0.5343988881167477,
+          "brier": 0.24869786583620682,
+          "logloss": 0.690541239883624,
+          "delta_brier": -0.0012543542758548958,
+          "sim_10bp": {
+            "trades": 9,
+            "gross_compound": 0.00015135739164096051,
+            "net_compound": -0.00881414355656529,
+            "max_drawdown": -0.0216645774947809
+          },
+          "sim_20bp": {
+            "trades": 9,
+            "gross_compound": 0.00015135739164096051,
+            "net_compound": -0.01770813537906024,
+            "max_drawdown": -0.0261769425289633
+          }
+        }
+      },
+      "2026-07": {
+        "prevalence": {
+          "n": 1487,
+          "accuracy": 0.4808338937457969,
+          "brier": 0.2502451177528232,
+          "logloss": 0.6936374377266576,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1487,
+          "accuracy": 0.5178211163416274,
+          "brier": 0.24995531088422726,
+          "logloss": 0.6930587444970094,
+          "delta_brier": -0.00028980686859601893,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1487,
+          "accuracy": 0.5050437121721587,
+          "brier": 0.24993811377249647,
+          "logloss": 0.6930289538138343,
+          "delta_brier": -0.0003070039803268119,
+          "sim_10bp": {
+            "trades": 2,
+            "gross_compound": 0.0032895052293906435,
+            "net_compound": 0.0012872175297204969,
+            "max_drawdown": -0.00030308371058962447
+          },
+          "sim_20bp": {
+            "trades": 2,
+            "gross_compound": 0.0032895052293906435,
+            "net_compound": -0.0007130701699498143,
+            "max_drawdown": -0.0013030837105896254
+          }
+        },
+        "mean_reversion": {
+          "n": 1487,
+          "accuracy": 0.49630127774041694,
+          "brier": 0.25056888337428296,
+          "logloss": 0.6942872616926576,
+          "delta_brier": 0.000323765621459685,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1487,
+          "accuracy": 0.48755884330867516,
+          "brier": 0.25011355505731253,
+          "logloss": 0.6933745035926077,
+          "delta_brier": -0.00013156269551077893,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1487,
+          "accuracy": 0.503698722259583,
+          "brier": 0.25020565188498667,
+          "logloss": 0.6935614708797764,
+          "delta_brier": -3.946586783660701e-05,
+          "sim_10bp": {
+            "trades": 2,
+            "gross_compound": 0.005513602660077055,
+            "net_compound": 0.0035090966102411247,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 2,
+            "gross_compound": 0.005513602660077055,
+            "net_compound": 0.001506590560404808,
+            "max_drawdown": 0.0
+          }
+        }
+      },
+      "2026-08": {
+        "prevalence": {
+          "n": 1487,
+          "accuracy": 0.5084061869535978,
+          "brier": 0.24997788328147977,
+          "logloss": 0.6931029470065562,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1487,
+          "accuracy": 0.5420309347679892,
+          "brier": 0.2486245310815057,
+          "logloss": 0.6903947375102877,
+          "delta_brier": -0.001353352199974055,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1487,
+          "accuracy": 0.5453934095494284,
+          "brier": 0.24950391054533086,
+          "logloss": 0.6921892346587101,
+          "delta_brier": -0.00047397273614889815,
+          "sim_10bp": {
+            "trades": 8,
+            "gross_compound": -0.0087558493026626,
+            "net_compound": -0.016666819687056855,
+            "max_drawdown": -0.016666819687056855
+          },
+          "sim_20bp": {
+            "trades": 8,
+            "gross_compound": -0.0087558493026626,
+            "net_compound": -0.024522490742587055,
+            "max_drawdown": -0.024522490742587055
+          }
+        },
+        "mean_reversion": {
+          "n": 1487,
+          "accuracy": 0.5332885003362475,
+          "brier": 0.24930515232419037,
+          "logloss": 0.6917584377171732,
+          "delta_brier": -0.0006727309572893687,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1487,
+          "accuracy": 0.5070611970410221,
+          "brier": 0.2500516527841821,
+          "logloss": 0.6932524271859496,
+          "delta_brier": 7.3769502702389e-05,
+          "sim_10bp": {
+            "trades": 1,
+            "gross_compound": 0.0036722778249898003,
+            "net_compound": 0.0026722778249899104,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 1,
+            "gross_compound": 0.0036722778249898003,
+            "net_compound": 0.0016722778249897985,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1487,
+          "accuracy": 0.5400134498991258,
+          "brier": 0.24832007096154057,
+          "logloss": 0.6897898372446662,
+          "delta_brier": -0.0016578123199391677,
+          "sim_10bp": {
+            "trades": 5,
+            "gross_compound": -0.006506646109923131,
+            "net_compound": -0.011470702936813626,
+            "max_drawdown": -0.013490163020559831
+          },
+          "sim_20bp": {
+            "trades": 5,
+            "gross_compound": -0.006506646109923131,
+            "net_compound": -0.016414897411024754,
+            "max_drawdown": -0.017443707997844005
+          }
+        }
+      },
+      "2026-09": {
+        "prevalence": {
+          "n": 1439,
+          "accuracy": 0.49895760945100764,
+          "brier": 0.2500109990894469,
+          "logloss": 0.6931691789594184,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1439,
+          "accuracy": 0.5135510771369006,
+          "brier": 0.24997445026625176,
+          "logloss": 0.6930966875832285,
+          "delta_brier": -3.6548823195184866e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1439,
+          "accuracy": 0.5281445448227936,
+          "brier": 0.24936760650052833,
+          "logloss": 0.6918670149020735,
+          "delta_brier": -0.000643392588918612,
+          "sim_10bp": {
+            "trades": 13,
+            "gross_compound": 0.017584133157280135,
+            "net_compound": 0.004452063619235336,
+            "max_drawdown": -0.007256994135249384
+          },
+          "sim_20bp": {
+            "trades": 13,
+            "gross_compound": 0.017584133157280135,
+            "net_compound": -0.00852341543627233,
+            "max_drawdown": -0.012218000182607436
+          }
+        },
+        "mean_reversion": {
+          "n": 1439,
+          "accuracy": 0.5149409312022237,
+          "brier": 0.24960676380666597,
+          "logloss": 0.6923581404109279,
+          "delta_brier": -0.00040423528278095726,
+          "sim_10bp": {
+            "trades": 3,
+            "gross_compound": 0.01233745673074682,
+            "net_compound": 0.009315843495808274,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 3,
+            "gross_compound": 0.01233745673074682,
+            "net_compound": 0.00630024883513669,
+            "max_drawdown": 0.0
+          }
+        },
+        "residual": {
+          "n": 1439,
+          "accuracy": 0.4954829742876998,
+          "brier": 0.25002940287690145,
+          "logloss": 0.6932055355011926,
+          "delta_brier": 1.84037874545137e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1439,
+          "accuracy": 0.5156358582348853,
+          "brier": 0.24947974714899254,
+          "logloss": 0.6921090070876548,
+          "delta_brier": -0.0005312519404544087,
+          "sim_10bp": {
+            "trades": 18,
+            "gross_compound": 0.0329553129786575,
+            "net_compound": 0.014552080364387265,
+            "max_drawdown": -0.010178299245318878
+          },
+          "sim_20bp": {
+            "trades": 18,
+            "gross_compound": 0.0329553129786575,
+            "net_compound": -0.003541186664353768,
+            "max_drawdown": -0.013513775638751446
+          }
+        }
+      },
+      "2026-10": {
+        "prevalence": {
+          "n": 1487,
+          "accuracy": 0.49361129791526565,
+          "brier": 0.25002020529891633,
+          "logloss": 0.6931875912723302,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1487,
+          "accuracy": 0.5023537323470074,
+          "brier": 0.25037389491075485,
+          "logloss": 0.6938957604701761,
+          "delta_brier": 0.00035368961183848176,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1487,
+          "accuracy": 0.48486886348352387,
+          "brier": 0.2502188184810782,
+          "logloss": 0.6935770283263512,
+          "delta_brier": 0.00019861318216186322,
+          "sim_10bp": {
+            "trades": 19,
+            "gross_compound": -0.0011211946803398876,
+            "net_compound": -0.01993139568358293,
+            "max_drawdown": -0.03448565525833802
+          },
+          "sim_20bp": {
+            "trades": 19,
+            "gross_compound": -0.0011211946803398876,
+            "net_compound": -0.03840568608088302,
+            "max_drawdown": -0.05080222977508897
+          }
+        },
+        "mean_reversion": {
+          "n": 1487,
+          "accuracy": 0.5238735709482178,
+          "brier": 0.24944011167033953,
+          "logloss": 0.692027546715944,
+          "delta_brier": -0.0005800936285767842,
+          "sim_10bp": {
+            "trades": 22,
+            "gross_compound": -0.010608908078171053,
+            "net_compound": -0.032159141593777196,
+            "max_drawdown": -0.049962186209314474
+          },
+          "sim_20bp": {
+            "trades": 22,
+            "gross_compound": -0.010608908078171053,
+            "net_compound": -0.05326087457381423,
+            "max_drawdown": -0.06603241526858228
+          }
+        },
+        "residual": {
+          "n": 1487,
+          "accuracy": 0.47948890383322124,
+          "brier": 0.24998805847061767,
+          "logloss": 0.693123227237928,
+          "delta_brier": -3.214682829867715e-05,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1487,
+          "accuracy": 0.5137861466039004,
+          "brier": 0.2499624096907835,
+          "logloss": 0.6930705908581904,
+          "delta_brier": -5.77956081328377e-05,
+          "sim_10bp": {
+            "trades": 52,
+            "gross_compound": -0.03347869016546268,
+            "net_compound": -0.08250937643519374,
+            "max_drawdown": -0.09269978768814069
+          },
+          "sim_20bp": {
+            "trades": 52,
+            "gross_compound": -0.03347869016546268,
+            "net_compound": -0.12909822505190915,
+            "max_drawdown": -0.1379186756059939
+          }
+        }
+      },
+      "2026-11": {
+        "prevalence": {
+          "n": 1439,
+          "accuracy": 0.5107713690062543,
+          "brier": 0.249957315227335,
+          "logloss": 0.6930618104915328,
+          "delta_brier": 0.0,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "markov": {
+          "n": 1439,
+          "accuracy": 0.5205003474635164,
+          "brier": 0.24955241564768224,
+          "logloss": 0.6922517219600807,
+          "delta_brier": -0.00040489957965279155,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "momentum": {
+          "n": 1439,
+          "accuracy": 0.5170257123002084,
+          "brier": 0.24994203200731854,
+          "logloss": 0.6930979349075804,
+          "delta_brier": -1.528322001652052e-05,
+          "sim_10bp": {
+            "trades": 29,
+            "gross_compound": -0.05247080166301954,
+            "net_compound": -0.07961850098258505,
+            "max_drawdown": -0.09158000917580233
+          },
+          "sim_20bp": {
+            "trades": 29,
+            "gross_compound": -0.05247080166301954,
+            "net_compound": -0.10601446869780218,
+            "max_drawdown": -0.114992023858696
+          }
+        },
+        "mean_reversion": {
+          "n": 1439,
+          "accuracy": 0.4996525364836692,
+          "brier": 0.25015370746089405,
+          "logloss": 0.69346860284855,
+          "delta_brier": 0.00019639223355901285,
+          "sim_10bp": {
+            "trades": 15,
+            "gross_compound": -0.05670927488004873,
+            "net_compound": -0.07081511490920178,
+            "max_drawdown": -0.07833596527401632
+          },
+          "sim_20bp": {
+            "trades": 15,
+            "gross_compound": -0.05670927488004873,
+            "net_compound": -0.08472388523776109,
+            "max_drawdown": -0.09123074394743147
+          }
+        },
+        "residual": {
+          "n": 1439,
+          "accuracy": 0.5135510771369006,
+          "brier": 0.24981264271993284,
+          "logloss": 0.6927724799573697,
+          "delta_brier": -0.00014467250740217015,
+          "sim_10bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          },
+          "sim_20bp": {
+            "trades": 0,
+            "gross_compound": 0.0,
+            "net_compound": 0.0,
+            "max_drawdown": 0.0
+          }
+        },
+        "combined": {
+          "n": 1439,
+          "accuracy": 0.5225851285615011,
+          "brier": 0.2500472100243364,
+          "logloss": 0.6932984299596884,
+          "delta_brier": 8.989479700133577e-05,
+          "sim_10bp": {
+            "trades": 58,
+            "gross_compound": -0.0495849016381793,
+            "net_compound": -0.10321411265169667,
+            "max_drawdown": -0.12636200522990348
+          },
+          "sim_20bp": {
+            "trades": 58,
+            "gross_compound": -0.0495849016381793,
+            "net_compound": -0.15386644822941387,
+            "max_drawdown": -0.16577243866042113
+          }
+        }
+      }
+    }
+  }
+}

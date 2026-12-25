@@ -101,6 +101,8 @@ Total: 46 distinct lessons reviewed via accessible authored descriptions and occ
 
 **Independent reading:** [Avellaneda and Lee, Statistical arbitrage in the US equities market (2010)](https://www.tandfonline.com/doi/abs/10.1080/14697680903124632) studies residual mean-reversion models and changing effectiveness across periods in US equities, not this futures strategy. [CME NQ specifications](https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.contractSpecs.html) and [CME ES specifications](https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500/specs) illustrate instrument-specific contract sizing. This is a research-only addition to the existing learning framework; no strategy, order, trade parameters, or backtest is implemented.
 
+**First offline benchmark:** [Experiment 001: historical BTC/ETH replay and role evaluation](experiments/2026-12-25/README.md). Six walk-forward months, no strategy qualified; preserve the negative results.
+
 ## Evidence references for further study
 
 These are primary materials checked for the stated concepts; they do not validate this notebook's hypothetical examples or imply a strategy works in a different market.

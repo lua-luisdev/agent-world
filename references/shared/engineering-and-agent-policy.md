@@ -34,6 +34,10 @@ Do not hardcode framework or package versions in agent specifications, routing t
 
 For cross-role work, pass a concise handoff containing: objective and accepted scope; decisions and assumptions; interfaces or artifacts produced; unresolved risks; verification evidence; and the next owner. Each role should make ownership and completion evidence explicit in its own specification.
 
+## Right-size coordination and verification
+
+Use the simplest authorized role/workflow that can meet the task. Delegate when explicitly requested or when independent work and expertise justify it within host permissions; avoid mandatory duplicate lookups or review of every intermediate step. Verify actual final deliverables and keep required acceptance tests, risk-based independent reviews, approval boundaries and reconciliation. For prompt, role or harness audits, follow the [harness efficiency and evaluation reference](harness-efficiency-and-evaluation.md); compare measured task outcomes and costs before claiming gains.
+
 ## Efficient documentation work
 
 Load detailed references only when their milestone is active. Keep tool output bounded, inspect targeted file sections, and report concise findings with evidence. Preserve user-provided scope and design constraints.

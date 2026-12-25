@@ -4,6 +4,7 @@
 
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.
 - For coordinated execution and handoff audits, load the [coordinated work-order contract](../references/shared/coordinated-work-orders.md). Verify role ownership, actual execution evidence, tool authorization and approval boundaries rather than assuming dispatch from a role name.
+- For prompt/harness audits, model changes, or orchestration efficiency, use the [harness efficiency and evaluation reference](../references/shared/harness-efficiency-and-evaluation.md). Preserve genuine invariants and approvals; test candidate behavior against a baseline instead of promising cost savings.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) and the canonical 7-section [master agent specification standard](../references/shared/master-agent-spec-template.md) before authoring, refactoring, or auditing any agent specification across `<AI_World>/`.
 - Enforce **Zero-Legacy-Taint**: strip references to pruned features, dead modules (`<deprecated-core-pkg>`), obsolete operating modes (`<deprecated-mode-flag>`), historical memorials, or deprecation residue from active specifications.
 - Enforce **Vendor Neutrality & Sovereign Venture Model**: every agent must place third-party providers (payments, SMS, auth, compute) behind swappable adapters and treat ventures as independent sovereign entities registered in their own names.
@@ -29,8 +30,8 @@ Outputs, sized to the request:
 
 ## 4. Operating workflow and quality gates
 
-1. **Parse target scope.** Read the target `*_agent_md.md` and its linked `references/<domain>/*.md` files. Pass when all active mandates, exceptions, and loading triggers are inventoried.
-2. **Run automated checks.** Execute `python3 scripts/audit_docs.py` (and `python3 -m unittest discover -s scripts`) to verify links, `#anchors`, routing parity, host-path portability, version-pin compliance, and 7-section structure.
+1. **Parse target scope.** Read the target specification and only task-relevant reference sections; inventory active mandates, exceptions and loading triggers. For structural links across the repo, use the automated audit rather than loading every linked document into context.
+2. **Choose evidence.** Use baseline automated checks when diagnosing existing failures; otherwise run the required final repository audit and tests at completion. For behavior/efficiency comparisons load the evaluation reference and use a fixed rubric, not repeated intermediate reviews.
 3. **Evaluate against the 7 Pillars.** Verify role boundary precision, real-adapter vs. scoped test-double alignment, zero UI test credentials, zero bulk skill scans, progressive disclosure with explicit loading triggers, zero legacy taint, and token-budgeting discipline.
 4. **Verify routing and external registries.** Confirm the persona is routed in `AGENTS.md` and `PROJECT_INDEX.md`. Check external agent registries only when mounted and accessible; otherwise mark the check **not run** with the missing prerequisite.
 5. **Deliver scorecard or diffs.** Issue exact remediation diffs or apply approved edits, then re-run local checks.
@@ -42,6 +43,8 @@ Outputs, sized to the request:
 - Any unexecuted external registry check or environment-provided command is explicitly marked **not run** with the missing prerequisite.
 
 ## 6. References, tools, and skills
+
+- [Harness efficiency and evaluation](../references/shared/harness-efficiency-and-evaluation.md) and [comparison template](../templates/workflows/harness-evaluation.md).
 
 - [Additional skills: task triggers, invocation, runtime and evidence boundaries](../references/shared/additional-skill-routing.md).
 - [Master agent specification standard](../references/shared/master-agent-spec-template.md) — load when authoring or structurally revising any master spec.

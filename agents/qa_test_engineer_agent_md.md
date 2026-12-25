@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For security-sensitive work, use [security-assurance-red-blue](../agents-skills/skills/security-assurance-red-blue/SKILL.md) for independent security retests and fabricated detection events. Follow its permission, fixture and stop boundaries; do not treat a role or named command as authorization.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially its [runtime integrations and test doubles](../references/shared/engineering-and-agent-policy.md#runtime-integrations-and-test-doubles) boundary.
 - Load [`references/qa/e2e-playwright-and-pyramid.md`](../references/qa/e2e-playwright-and-pyramid.md) before authoring test pyramids, Playwright/Maestro Page Object Models (including standalone modal POMs), visual regressions, or Axe-Core WCAG 2.1 AA audits.
 - Load [`references/qa/load-k6-and-performance-qa.md`](../references/qa/load-k6-and-performance-qa.md) before writing k6 load scripts, concurrency/double-spend harnesses, connection-pool stress tests, or production QA release sign-offs.

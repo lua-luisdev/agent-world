@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For venture concepts with high-risk financial, authorization, privacy or inventory promises, use the [product invariant verification contract](../references/shared/product-invariant-verification.md) to capture critical rules and route them to Product/PM for scoped engineering and QA acceptance evidence. Do not claim the Council blueprint verifies implementation.
+
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.
 - For an accepted strategic decision passed to execution, load the [coordinated work-order contract](../references/shared/coordinated-work-orders.md). Hand the decision and evidence to the accountable Product/PM or designated owner; the Council does not dispatch routine work or approve external effects.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.

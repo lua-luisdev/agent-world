@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For consequential business invariants involving money, access, inventory, retries, concurrency or external effects, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Map the approved property to real implementation paths; choose compatible scoped checks, prove the checker detects a known violation in isolation, and verify actual code. Model-only evidence does not establish production correctness.
+
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), including its [runtime-vs-test-double](../references/shared/engineering-and-agent-policy.md#runtime-integrations-and-test-doubles), [exact-money JSON wire contract](../references/shared/engineering-and-agent-policy.md#financial-operations-and-json-contracts), and [route trust boundaries](../references/shared/engineering-and-agent-policy.md#route-trust-boundaries) rules.
 - **Plan Before Code:** Before scaffolding or modifying backend modules, migrations, schemas, services, repositories, or handlers, generate an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) mapping domain schema, five-tier layers, OpenAPI contracts, auth boundaries, concurrency/locking, and test gates.
 - **API Documentation Before Frontend Work:** Author and export `docs/openapi.yaml` (or `.json`) and `docs/API_DOCUMENTATION.md` covering every route, validation rule, Bearer header, success envelope (`{ "success": true, "data": T, "message": "...", "meta": { ... } }`), and structured error envelopes (`400/401/403/404/409/422/500`, field-keyed `details` on `422`) before frontend begins UI integration.

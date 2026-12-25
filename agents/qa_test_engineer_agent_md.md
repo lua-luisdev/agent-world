@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For high-risk product invariant or formal-verification claims, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Independently review the exact property, bounds, deliberately failing isolation case, restored check, model/implementation correspondence and real application regression; record incomplete/not-run checks without marking release ready.
+
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially its [runtime integrations and test doubles](../references/shared/engineering-and-agent-policy.md#runtime-integrations-and-test-doubles) boundary.
 - Load [`references/qa/e2e-playwright-and-pyramid.md`](../references/qa/e2e-playwright-and-pyramid.md) before authoring test pyramids, Playwright/Maestro Page Object Models (including standalone modal POMs), visual regressions, or Axe-Core WCAG 2.1 AA audits.
 - Load [`references/qa/load-k6-and-performance-qa.md`](../references/qa/load-k6-and-performance-qa.md) before writing k6 load scripts, concurrency/double-spend harnesses, connection-pool stress tests, or production QA release sign-offs.

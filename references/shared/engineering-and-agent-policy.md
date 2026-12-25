@@ -22,6 +22,10 @@ Follow the [local setup and preference contract](local-setup-and-preferences.md)
 
 A test double is not a production runtime integration. Do not weaken a critical end-to-end assertion merely to avoid arranging its dependencies.
 
+## Critical product invariant verification
+
+When a consequential business rule requires stronger assurance than example tests, follow the [product invariant verification contract](product-invariant-verification.md). State and review the rule, its verification scope and assumptions, isolated known-failure control, model-to-code correspondence, implementation evidence and remaining limitations. Existing release gates remain binding.
+
 ## Security and privacy evidence
 
 For authentication, authorization, personal data, privileged administration, and money movement, identify the relevant threat and trust boundary. State the control and how it was verified. Prefer least privilege, explicit authorization checks, secure secret handling, and auditable changes. If a control cannot be verified in the current environment, report the limitation and evidence needed.

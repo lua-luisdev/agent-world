@@ -1,0 +1,32 @@
+# Critical product invariant handoff
+
+Copy into a scoped product PRD or work order. Blank fields, proposed checks, and unexecuted steps are not evidence.
+
+| Field | Record |
+|---|---|
+| Requirement ID / capability / release gate | |
+| Approved scope and stakeholder decision | |
+| Owner / implementing owner / independent reviewer | |
+| Customer-visible property / precise predicate | |
+| Property kind (safety or liveness) | |
+| Entity, operation identity, source of truth and observation point | |
+| Initial states, transitions, preconditions, failure/interleaving paths | |
+| Explicit external assumptions, fairness/time bounds if liveness | |
+| Model/actual-code check type, tool and bounds | |
+| Model-to-implementation mapping and target revision | |
+| Known-failing fault and expected property-specific counterexample | |
+| Independent actual application/integration/sandbox test | |
+| Exclusions and residual risks | |
+
+## Verification results (separate records)
+
+| Check | Expected | Observed | Command/tool/version and artifact | Target revision, scope and status |
+|---|---|---|---|---|
+| Baseline / clean property check | Property holds in stated scope | | | Not run |
+| Deliberate negative control in isolation | Expected violation and trace | | | Not run |
+| Restored property check | Property holds after removing fault | | | Not run |
+| Model/real-code correspondence review | Evidence maps to current paths | | | Not run |
+| Actual application critical-path regression | Equivalent observed behavior and authoritative effects | | | Not run |
+| Independent QA review | Accepted evidence and limitations | | | Not run |
+
+Release disposition: blocked/incomplete until required evidence and existing release gates are satisfied. Record any authorized decision, rationale, residual risk, scope, owner, and expiry separately as an exception—not a passing check.

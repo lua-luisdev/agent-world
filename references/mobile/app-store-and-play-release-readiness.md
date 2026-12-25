@@ -4,6 +4,8 @@
 
 ## Policy verification and scope
 
+**Mandatory full-coverage gate:** Before any release approval, load the [full store policy inventory](full-store-policy-inventory.md), enumerate current official policy leaves and console obligations for the actual candidate, and classify every leaf with observed evidence or a reasoned NOT APPLICABLE. FAIL, BLOCKED/NOT RUN or unclassified applicable requirements stop the gate. The matrix below provides representative critical tests, not the exhaustive rule list.
+
 Official sources below checked on 2026-12-26. Store policies, SDK deadlines, permitted payment programs, storefront exceptions, declarations and console requirements change. Reopen direct official sources and the authorized project console at each release/rejection; record checked date, applicable section, storefront/region, account type and enrollment, app category, existing/new listing, submission date, and effective version/deadline. Do not infer a worldwide exception from the US, EEA or another storefront. Do not hardcode current target SDK or billing library versions in role instructions. Unavailable/ambiguous requirements are OPEN/BLOCKED and routed to PM/Legal; a store policy is distinct from applicable law.
 
 ## 1. Product and store policy matrix

@@ -43,7 +43,13 @@ Sources for the initial observation: [Trafigura FY2026 annual results](https://w
 
 **Falsifiable research questions, not trade recommendations.** Does the more exposed freight route respond differently from less exposed routes after allowing for fuel costs, regional demand, seasonality and other disruptions? Do spot-exposed carriers and fixed-rate charter participants have different net voyage economics after costs? If not, do not claim profitable value capture. Reconstruct evidence availability at each timestamp, test counterexamples, and keep reported operating profit separate from market returns. No causal estimate, backtest, paper results or live trading evidence is established by this case.
 
+## Related learning research
+
+The [quant finance learning notebook](quant-finance-learning-research.md) adds measurement, market microstructure, costly information, transportable research gates, and risk-model caveats. Keep the historical cases above separate from these educational concepts and hypothetical arithmetic.
+
 ## Research change log
 
 - **2026-12-23 — v0.1:** Initial value-redistribution hypothesis, non-zero-sum boundary, transmission map and falsification workflow. No historical trading backtest, paper results or live evidence. Add future observations, contradictory cases and revisions here; preserve prior claims and distinguish evidence from conjecture.
 - **2026-12-23 — v0.2:** Panama Canal drought case added: freight-price reversal, contract-dependent cost incidence, divergent revenue and treasury outcomes, and falsification criteria. No strategy promotion.
+
+- **2026-12-25 — v0.3:** Added a separate source-traceable learning notebook based on selected QuantFinanceToGo video texts and syllabus, checked against primary references. Both trading roles route relevant educational questions to it. No new empirical performance claim or trading activation.

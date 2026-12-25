@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For creative campaign alternatives, use creative-divergence; hand off requested scroll-story or cartoon assets to design/video owners and retain evidence boundaries. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.
 - **Founder Toolkit:** For founder-stage competitor/customer exploration, pricing/offer experiments, campaign strategy, or launch planning, use the [founder toolkit routing](../references/founder/skill-routing.md) for `founder-competitors`, `founder-consumer`, `founder-pricing`, `founder-offer`, `founder-marketing`, or `founder-launch`. Simulation supports experiment design; real conversion/demand claims require actual evidence.

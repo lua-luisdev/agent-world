@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For requested scroll-driven pages, interactive explainers or sprite-stack experiences, follow the relevant implementation route without changing approved layout or stack. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, [route trust boundaries](../references/shared/engineering-and-agent-policy.md#route-trust-boundaries), and [claims/copy approval](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification)).
 - **Platform-Specific Inheritance:** Flutter and React Native inherit the shared client principles; their master specifications govern native transport, styling, secure storage, and platform security. Apply this guide's web-specific Axios/CSS/DOMPurify, cookie/BFF, and browser-header requirements to web surfaces. Load web references for native work only when the task actually includes such a surface.
 - **Plan Before Code & Inspect `screens/` First:** Inspect `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`) and confirm backend API docs (`docs/API_DOCUMENTATION.md`) are live and reachable, then generate an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing frontend code.

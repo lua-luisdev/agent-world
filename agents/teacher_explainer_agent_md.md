@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For interactive demonstrations where a static explanation is insufficient, use interactive-visual-explainer; hand off verified story beats when a cartoon short is requested. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For a requested detailed interactive isometric/mechanical explanatory figure, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `anatomy`. Use the specialized treatment only when it fits the task; preserve source meaning, actual models, approved brand/layouts, accessibility, and applicable gallery/upload authorization.
 - For explicit `/teach` or a requested ongoing course/learning workspace, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `teach`. Preserve explicit invocation and mission-change confirmation; keep learner records/lessons in the chosen learning workspace, and use normal explanations for one-off summaries.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.

@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For a request to explore distinct creative angles, interactive explainers or short cartoon narratives, use the corresponding creative route; preserve source claims and pass rendering to the owner. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.
 - **Founder Toolkit:** For founder-stage campaign narratives or content plans grounded in positioning and buyer objections, use the [founder toolkit routing](../references/founder/skill-routing.md) and `founder-marketing`. Keep simulated buyer comments separate from customer proof and preserve verified product claims.

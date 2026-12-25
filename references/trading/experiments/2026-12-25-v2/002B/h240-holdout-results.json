@@ -1,0 +1,787 @@
+{
+  "horizon_minutes": 240,
+  "phase": "holdout",
+  "selected": "rich_logistic",
+  "manifest": [
+    {
+      "asset": "BTCUSDT",
+      "month": "2023-12",
+      "rows": 8928,
+      "sha256": "8e3b780eddcff7f19f24f25d799b2affe03113b90457b8caa22a454f065fbf56"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-01",
+      "rows": 8928,
+      "sha256": "a375f811f672ad70de97af533f6e70181647a9e978838b451ac17d5c17313ad8"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-02",
+      "rows": 8352,
+      "sha256": "4bbed105653be96229f6678b3ce3df7366a6ced5aea32285da2bf62ac5f890ed"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-03",
+      "rows": 8928,
+      "sha256": "fd3670210b38640ee9562b7761879fae8cfed3beec7d7313b868cf618ca4c72a"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-04",
+      "rows": 8640,
+      "sha256": "b41c6d2703ee9e4c8167de082dcd363fac39ed176ebe9eacf7f0109e284a5948"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-05",
+      "rows": 8928,
+      "sha256": "3a9c810274f38b18abda912c3446df51cb160c4c0e376655fb7defb1cacf5de2"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-06",
+      "rows": 8640,
+      "sha256": "627dd48125d89759e498d2db2e523166787bda4dd9a64ca56abf9fba235ba71e"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-07",
+      "rows": 8928,
+      "sha256": "7fcfb7aa22c344f0c6bb0a7d2ae2dbfd1a1e597fc80806daa341068dfdab6586"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-08",
+      "rows": 8928,
+      "sha256": "4ead243e5f862df551e12815d8ddc4c67da711fda253325c36f83a1ff3ef36d7"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-09",
+      "rows": 8640,
+      "sha256": "a9989fa72ee8eba72cdd79b0e251652fcd456a31548a3014a8660b65405bc67a"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-10",
+      "rows": 8928,
+      "sha256": "5cd2d0dcc2dc193fc7b31be69166021fca41b9fce61ab6a0771ce00db864c327"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-11",
+      "rows": 8640,
+      "sha256": "72851d323b0d43f7c8cdf177ca85ded66ec511ed3b1a53e63cca0d2501c75bc0"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2023-12",
+      "rows": 8928,
+      "sha256": "79f3877894684fc7677abe104a75e1d9517b11a0d03a5fc6a6a7062d18a98dfb"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-01",
+      "rows": 8928,
+      "sha256": "4d7c7993753a610111eaf642595593bc494018c1a6d9c56fd2e4637947b0c706"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-02",
+      "rows": 8352,
+      "sha256": "1d8853dad965a879dfbe1337a34b8dd0f5720ea63d08c111baa6fd80b6d8e3e0"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-03",
+      "rows": 8928,
+      "sha256": "60effd672bfd20e90a660e669ab910a73e1efe15e8da3f03025f886c1311a397"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-04",
+      "rows": 8640,
+      "sha256": "3a1dbd4846d83c1d2c41ad79959aaba7f3ff2eb955d554ec0160b427ba7c29f0"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-05",
+      "rows": 8928,
+      "sha256": "96c249da6af9da772b8f46126ee15fa2335e7f8b384b6f0b92ee5e9eaa4fb187"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-06",
+      "rows": 8640,
+      "sha256": "15bfae49e9b625e93e3ca8279990b0328e813ddf2fe2d1bc0fb5b052a9c3e547"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-07",
+      "rows": 8928,
+      "sha256": "d53523ecc2c405137b0f4f5b1ee38d88b27f340d8a47ff3eb55e331aecefea96"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-08",
+      "rows": 8928,
+      "sha256": "8a95cb8a0ed49c9ad09c07d51512edd8449473ef04af6018cf389ee085679ba4"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-09",
+      "rows": 8640,
+      "sha256": "4a6895e3f5a34f41998487460a6d2aa7aace8985bff0e7acd1cc541d92da9a35"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-10",
+      "rows": 8928,
+      "sha256": "fdc52e4f80900ae74a000d36ea13cb4b43e30851d33a24de8a261c2ed7eae036"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-11",
+      "rows": 8640,
+      "sha256": "f8108737e97a93373c9bf0a4e159222ebf7ba6b6f2d6e04c562563d61a3dcb41"
+    }
+  ],
+  "raw_rows": {
+    "BTCUSDT": 105408,
+    "ETHUSDT": 105408
+  },
+  "metrics": {
+    "pooled": {
+      "prevalence": {
+        "n": 1086,
+        "brier": 0.24914860534888691,
+        "logloss": 0.6914437877051027,
+        "accuracy": 0.5349907918968693,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 1086,
+            "mean_p": 0.5182064367104805,
+            "positive_rate": 0.5349907918968693
+          }
+        ]
+      },
+      "markov": {
+        "n": 1086,
+        "brier": 0.25006318489924606,
+        "logloss": 0.693275323010263,
+        "accuracy": 0.5128913443830571,
+        "calibration_bins": [
+          {
+            "bin": 4,
+            "n": 84,
+            "mean_p": 0.4921190893169876,
+            "positive_rate": 0.6428571428571429
+          },
+          {
+            "bin": 5,
+            "n": 1002,
+            "mean_p": 0.5201148856883921,
+            "positive_rate": 0.5259481037924152
+          }
+        ]
+      },
+      "combined": {
+        "n": 1086,
+        "brier": 0.2487237848028084,
+        "logloss": 0.6906030978670532,
+        "accuracy": 0.5165745856353591,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.2689980720685162,
+            "positive_rate": 0.5
+          },
+          {
+            "bin": 3,
+            "n": 7,
+            "mean_p": 0.3543871641203505,
+            "positive_rate": 0.42857142857142855
+          },
+          {
+            "bin": 4,
+            "n": 337,
+            "mean_p": 0.4759340467933144,
+            "positive_rate": 0.5311572700296736
+          },
+          {
+            "bin": 5,
+            "n": 729,
+            "mean_p": 0.5315848398984341,
+            "positive_rate": 0.53360768175583
+          },
+          {
+            "bin": 6,
+            "n": 11,
+            "mean_p": 0.6229367276238643,
+            "positive_rate": 0.8181818181818182
+          }
+        ]
+      },
+      "rich_logistic": {
+        "n": 1086,
+        "brier": 0.24785769204239397,
+        "logloss": 0.6887401275827122,
+        "accuracy": 0.5303867403314917,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.2940953936331524,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 39,
+            "mean_p": 0.37403958242213814,
+            "positive_rate": 0.5384615384615384
+          },
+          {
+            "bin": 4,
+            "n": 420,
+            "mean_p": 0.46171374116805153,
+            "positive_rate": 0.5047619047619047
+          },
+          {
+            "bin": 5,
+            "n": 494,
+            "mean_p": 0.543061809758309,
+            "positive_rate": 0.5344129554655871
+          },
+          {
+            "bin": 6,
+            "n": 111,
+            "mean_p": 0.6340930058622873,
+            "positive_rate": 0.6216216216216216
+          },
+          {
+            "bin": 7,
+            "n": 17,
+            "mean_p": 0.7355810128352889,
+            "positive_rate": 0.7058823529411765
+          },
+          {
+            "bin": 8,
+            "n": 3,
+            "mean_p": 0.8132705789055649,
+            "positive_rate": 1.0
+          }
+        ]
+      },
+      "prior_champion": {
+        "n": 1086,
+        "brier": 0.24887498095514343,
+        "logloss": 0.6908834166893337,
+        "accuracy": 0.5276243093922652,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.2689980720685162,
+            "positive_rate": 0.5
+          },
+          {
+            "bin": 3,
+            "n": 6,
+            "mean_p": 0.36152554298722755,
+            "positive_rate": 0.3333333333333333
+          },
+          {
+            "bin": 4,
+            "n": 200,
+            "mean_p": 0.4735821950624039,
+            "positive_rate": 0.525
+          },
+          {
+            "bin": 5,
+            "n": 870,
+            "mean_p": 0.5266324057544947,
+            "positive_rate": 0.5367816091954023
+          },
+          {
+            "bin": 6,
+            "n": 8,
+            "mean_p": 0.628241875224284,
+            "positive_rate": 0.75
+          }
+        ]
+      },
+      "relative_brier_improvement": 0.0040875499371020255,
+      "paired_block_ci": [
+        {
+          "block_days": 1,
+          "improvement_ci": [
+            -0.003423909765755384,
+            0.005567849078925277
+          ]
+        },
+        {
+          "block_days": 7,
+          "improvement_ci": [
+            -0.0034205617814909058,
+            0.005732854205627289
+          ]
+        },
+        {
+          "block_days": 14,
+          "improvement_ci": [
+            -0.003999100388522883,
+            0.005974429672624948
+          ]
+        }
+      ]
+    },
+    "BTCUSDT": {
+      "prevalence": {
+        "n": 543,
+        "brier": 0.2490304993062302,
+        "logloss": 0.691207226927701,
+        "accuracy": 0.5340699815837937,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 543,
+            "mean_p": 0.5236230346895255,
+            "positive_rate": 0.5340699815837937
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "markov": {
+        "n": 543,
+        "brier": 0.24989476582590606,
+        "logloss": 0.6929399130658491,
+        "accuracy": 0.5340699815837937,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 543,
+            "mean_p": 0.5228989315518761,
+            "positive_rate": 0.5340699815837937
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 86,
+          "gross": 0.1535747217801109,
+          "net": 0.05861199086813529,
+          "max_drawdown": -0.1186427647203614
+        },
+        "simulation_20bp": {
+          "positions": 86,
+          "gross": 0.1535747217801109,
+          "net": -0.02861682855125136,
+          "max_drawdown": -0.1558651576582386
+        }
+      },
+      "combined": {
+        "n": 543,
+        "brier": 0.24959237352123603,
+        "logloss": 0.6923792754212877,
+        "accuracy": 0.5119705340699816,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 1,
+            "mean_p": 0.31155689091908756,
+            "positive_rate": 1.0
+          },
+          {
+            "bin": 4,
+            "n": 137,
+            "mean_p": 0.4793674069844246,
+            "positive_rate": 0.5401459854014599
+          },
+          {
+            "bin": 5,
+            "n": 402,
+            "mean_p": 0.5305703361000416,
+            "positive_rate": 0.527363184079602
+          },
+          {
+            "bin": 6,
+            "n": 3,
+            "mean_p": 0.6087896673560786,
+            "positive_rate": 1.0
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 68,
+          "gross": 0.01677951513357856,
+          "net": -0.050083416791527724,
+          "max_drawdown": -0.09997502011257942
+        },
+        "simulation_20bp": {
+          "positions": 68,
+          "gross": 0.01677951513357856,
+          "net": -0.11260992463576414,
+          "max_drawdown": -0.14312662165353196
+        }
+      },
+      "rich_logistic": {
+        "n": 543,
+        "brier": 0.24819542604720263,
+        "logloss": 0.689487602337222,
+        "accuracy": 0.5230202578268877,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.2940953936331524,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 31,
+            "mean_p": 0.3710779330346521,
+            "positive_rate": 0.4838709677419355
+          },
+          {
+            "bin": 4,
+            "n": 185,
+            "mean_p": 0.45994249005430715,
+            "positive_rate": 0.5243243243243243
+          },
+          {
+            "bin": 5,
+            "n": 258,
+            "mean_p": 0.5451520889201003,
+            "positive_rate": 0.5193798449612403
+          },
+          {
+            "bin": 6,
+            "n": 61,
+            "mean_p": 0.6325207733536952,
+            "positive_rate": 0.639344262295082
+          },
+          {
+            "bin": 7,
+            "n": 6,
+            "mean_p": 0.7471625083357948,
+            "positive_rate": 0.8333333333333334
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 178,
+          "gross": 0.5012022917035188,
+          "net": 0.2568075260596818,
+          "max_drawdown": -0.05050864450939907
+        },
+        "simulation_20bp": {
+          "positions": 178,
+          "gross": 0.5012022917035188,
+          "net": 0.05201323975834282,
+          "max_drawdown": -0.09860424779578703
+        }
+      },
+      "prior_champion": {
+        "n": 543,
+        "brier": 0.24989476582590606,
+        "logloss": 0.6929399130658491,
+        "accuracy": 0.5340699815837937,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 543,
+            "mean_p": 0.5228989315518761,
+            "positive_rate": 0.5340699815837937
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 86,
+          "gross": 0.1535747217801109,
+          "net": 0.05861199086813529,
+          "max_drawdown": -0.1186427647203614
+        },
+        "simulation_20bp": {
+          "positions": 86,
+          "gross": 0.1535747217801109,
+          "net": -0.02861682855125136,
+          "max_drawdown": -0.1558651576582386
+        }
+      },
+      "relative_brier_improvement": 0.006800221577619223,
+      "paired_block_ci": [
+        {
+          "block_days": 1,
+          "improvement_ci": [
+            -0.004532222192424265,
+            0.007759611465170216
+          ]
+        },
+        {
+          "block_days": 7,
+          "improvement_ci": [
+            -0.004332891140134723,
+            0.007767543029101366
+          ]
+        },
+        {
+          "block_days": 14,
+          "improvement_ci": [
+            -0.004835748142756525,
+            0.007943832153896548
+          ]
+        }
+      ]
+    },
+    "ETHUSDT": {
+      "prevalence": {
+        "n": 543,
+        "brier": 0.24926671139154372,
+        "logloss": 0.6916803484825045,
+        "accuracy": 0.5359116022099447,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 543,
+            "mean_p": 0.5127898387314355,
+            "positive_rate": 0.5359116022099447
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "markov": {
+        "n": 543,
+        "brier": 0.25023160397258615,
+        "logloss": 0.6936107329546767,
+        "accuracy": 0.49171270718232046,
+        "calibration_bins": [
+          {
+            "bin": 4,
+            "n": 84,
+            "mean_p": 0.4921190893169876,
+            "positive_rate": 0.6428571428571429
+          },
+          {
+            "bin": 5,
+            "n": 459,
+            "mean_p": 0.5168213412355124,
+            "positive_rate": 0.5163398692810458
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "combined": {
+        "n": 543,
+        "brier": 0.2478551960843808,
+        "logloss": 0.6888269203128186,
+        "accuracy": 0.5211786372007366,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.2689980720685162,
+            "positive_rate": 0.5
+          },
+          {
+            "bin": 3,
+            "n": 6,
+            "mean_p": 0.36152554298722755,
+            "positive_rate": 0.3333333333333333
+          },
+          {
+            "bin": 4,
+            "n": 200,
+            "mean_p": 0.4735821950624039,
+            "positive_rate": 0.525
+          },
+          {
+            "bin": 5,
+            "n": 327,
+            "mean_p": 0.532832028054256,
+            "positive_rate": 0.5412844036697247
+          },
+          {
+            "bin": 6,
+            "n": 8,
+            "mean_p": 0.628241875224284,
+            "positive_rate": 0.75
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 79,
+          "gross": 0.1065369648829686,
+          "net": 0.02254173527433534,
+          "max_drawdown": -0.09583329793781525
+        },
+        "simulation_20bp": {
+          "positions": 79,
+          "gross": 0.1065369648829686,
+          "net": -0.05515219273185823,
+          "max_drawdown": -0.128782132853972
+        }
+      },
+      "rich_logistic": {
+        "n": 543,
+        "brier": 0.2475199580375853,
+        "logloss": 0.6879926528282025,
+        "accuracy": 0.5377532228360957,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 8,
+            "mean_p": 0.38551597379864655,
+            "positive_rate": 0.75
+          },
+          {
+            "bin": 4,
+            "n": 235,
+            "mean_p": 0.4631081303427014,
+            "positive_rate": 0.48936170212765956
+          },
+          {
+            "bin": 5,
+            "n": 236,
+            "mean_p": 0.540776674064486,
+            "positive_rate": 0.5508474576271186
+          },
+          {
+            "bin": 6,
+            "n": 50,
+            "mean_p": 0.6360111295227698,
+            "positive_rate": 0.6
+          },
+          {
+            "bin": 7,
+            "n": 11,
+            "mean_p": 0.7292638334713765,
+            "positive_rate": 0.6363636363636364
+          },
+          {
+            "bin": 8,
+            "n": 3,
+            "mean_p": 0.8132705789055649,
+            "positive_rate": 1.0
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 148,
+          "gross": 0.23852453585551747,
+          "net": 0.06827933332543168,
+          "max_drawdown": -0.1144698606857355
+        },
+        "simulation_20bp": {
+          "positions": 148,
+          "gross": 0.23852453585551747,
+          "net": -0.07870057403433361,
+          "max_drawdown": -0.17629654465134403
+        }
+      },
+      "prior_champion": {
+        "n": 543,
+        "brier": 0.2478551960843808,
+        "logloss": 0.6888269203128186,
+        "accuracy": 0.5211786372007366,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.2689980720685162,
+            "positive_rate": 0.5
+          },
+          {
+            "bin": 3,
+            "n": 6,
+            "mean_p": 0.36152554298722755,
+            "positive_rate": 0.3333333333333333
+          },
+          {
+            "bin": 4,
+            "n": 200,
+            "mean_p": 0.4735821950624039,
+            "positive_rate": 0.525
+          },
+          {
+            "bin": 5,
+            "n": 327,
+            "mean_p": 0.532832028054256,
+            "positive_rate": 0.5412844036697247
+          },
+          {
+            "bin": 6,
+            "n": 8,
+            "mean_p": 0.628241875224284,
+            "positive_rate": 0.75
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 79,
+          "gross": 0.1065369648829686,
+          "net": 0.02254173527433534,
+          "max_drawdown": -0.09583329793781525
+        },
+        "simulation_20bp": {
+          "positions": 79,
+          "gross": 0.1065369648829686,
+          "net": -0.05515219273185823,
+          "max_drawdown": -0.128782132853972
+        }
+      },
+      "relative_brier_improvement": 0.0013525560572931054,
+      "paired_block_ci": [
+        {
+          "block_days": 1,
+          "improvement_ci": [
+            -0.0055541532824464395,
+            0.00648373634627098
+          ]
+        },
+        {
+          "block_days": 7,
+          "improvement_ci": [
+            -0.005629650324093691,
+            0.0063407635576112
+          ]
+        },
+        {
+          "block_days": 14,
+          "improvement_ci": [
+            -0.005882534006906344,
+            0.006762522401674475
+          ]
+        }
+      ]
+    }
+  }
+}

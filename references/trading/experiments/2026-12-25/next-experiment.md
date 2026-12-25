@@ -21,6 +21,10 @@ Primary target: 10% relative reduction in Brier loss, the mean squared error of 
 - Recompute baseline and challenger on identical timestamps/labels and coverage, then compare per asset and market state with paired block uncertainty and multiple-comparison controls. Show all results, including misses, rejected data and abstentions. Estimate effect size and confidence interval rather than maximizing accuracy.
 - Requirements for further qualification: 10% relative Brier reduction versus matched benchmark (primary goal), robust evidence of incremental predictive ability, no unsupported coverage changes, and separately pre-specified realistic after-cost economic tests with risk constraints and no-action/benchmark comparisons. A single successful backtest, high hit rate, or 10% scoring improvement is insufficient for live or paper strategy promotion. No strategy, positions or order connection is activated.
 
+## Executed research cycle 002
+
+[Read the independent earlier-history results and replication](../2026-12-25-v2/README.md). No model qualified; smaller positive four-hour forecast effects were economically non-replicating. This report is additive and does not modify Experiment 001.
+
 ## Selection robustness addendum
 
 Apply the three search-overfitting diagnostics in the [validation addendum](selection-diagnostic.md), where a retrospective joint comparison of Experiment 001 is documented. Keep these separate from the frozen chronological holdout. PBO/DSR are proposed checks, not results; only the approximate joint Brier null diagnostic has run.

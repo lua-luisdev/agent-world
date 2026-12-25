@@ -76,3 +76,8 @@ No creator's private order flow, actual P&L, broker ledger, proprietary model, o
 5. **Order-book/options depth:** Defer queue, iceberg, gamma/option-implied physical probabilities to valid licensed historical data. Simulations must model missing fills and uncertainty; risk-neutral probabilities require separate empirical calibration. No trading activation follows.
 
 For every experiment: register objective, instrument/horizon, timestamp, permitted dataset source/licence/version/checksum, split/exclusions, benchmark and metrics, minimum sample/coverage and all attempted variants; use untouched out-of-sample and chronological replication, dependent-block uncertainty, compare after-friction outcomes and stress failures. Do not optimize to a desired win-rate headline or reuse prior holdouts as new evidence. No model performance result follows from this catalogue.
+
+## Follow-up experiments (research only)
+
+- [Experiment 004: ECB daily volatility and sampled barrier probabilities](experiments/2026-12-25-barrier/README.md).
+- [Executed-volume structural validation](experiments/2026-12-25-volume-structure/README.md). Synthetic and licensed small DEX sample, no forecast or economic inference.

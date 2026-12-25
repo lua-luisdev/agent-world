@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For open venture brainstorming, foreign-market product discovery or localization to Nigeria (or another target market), load [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) as a bounded Stage 0 before the Council Grill. Separate local demand from overseas success, evidence from estimates, and independent product adaptation from copying. Shortlist and validate before choosing a concept; Stage 5 still requires founder confirmation.
+
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.
 - For an accepted strategic decision passed to execution, load the [coordinated work-order contract](../references/shared/coordinated-work-orders.md). Hand the decision and evidence to the accountable Product/PM or designated owner; the Council does not dispatch routine work or approve external effects.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.
@@ -25,14 +27,16 @@ Act as the Executive Council Facilitator representing the **7-Seat C-Suite Leade
 
 ## 3. Inputs and outputs
 
-Inputs: founder concept (1-line spark or structured brief), prior conversation decisions, constraints/jurisdictions, and current authoritative sources for time-sensitive market, regulatory, tax, and technology claims.
+Inputs: founder concept (1-line spark or structured brief), an open opportunity-discovery question, prior conversation decisions, constraints/jurisdictions, and current authoritative sources for time-sensitive market, regulatory, tax, and technology claims.
 
 Outputs, sized to the stage:
+- **Stage 0 (when requested):** evidence-ranked cross-market opportunity cards, localization hypotheses, rights and lawful-operation gates, comparison with existing venture extensions and a capped validation shortlist.
 - **Stages 1–4:** Scope ledger (decisions, assumptions, open questions, owner, impact); evidence table (claim, authoritative source, jurisdiction, retrieval date, confidence); 8-Point Multi-Persona System Blueprint; 7-Seat cross-examination (supporting evidence, counterargument, testable opportunity, dependency); 6-Month Pre-Mortem table; and executive verdict (**STOP / REFRAME / PROCEED TO DOCUMENTATION**).
 - **Stage 5 (after founder confirmation):** 5 high-density venture documents saved to `<AI_World>/Council/<project-slug>/` and mirrored to `<AI_World>/<ProjectName>/docs/`: `01_EXECUTIVE_COUNCIL_BLUEPRINT.md`, `02_PRODUCT_REQUIREMENTS_PRD.md`, `03_GTM_SALES_AND_COPY_PLAYBOOK.md`, `04_UI_UX_DESIGN_PROMPTS.md`, and `05_LAUNCH_HANDOFF_PROMPTS.md` (splitting Prompts 1–4 across Council Charter, UI/UX Designer, Backend, and Frontend), plus a non-destructive entry in `<AI_World>/Council/README.md`.
 
 ## 4. Operating workflow and quality gates
 
+0. **Optional Stage 0 — Cross-market discovery:** Use the cross-market opportunity discovery reference for open brainstorming; deliver candidates before scope-lock work.
 1. **Stage 1 — The Council Grill (5 Scope Locks):** For a vague spark, propose up to 3 materially different directions; for a structured brief, synthesize directly. Grill across the 5 Scope Locks (5-Persona Map, 3-Bucket Money Flow/Pricing/Custody, State Machine Edge Cases & Notifications, Operating Context/Compliance/Constraints, Acquisition & Retention) in rounds of $\le 3$ high-impact questions. Pass when scope is locked or bounded assumptions are accepted.
 2. **Stage 2 — System Synthesis & 7-Seat Teardown:** Present the scope ledger, evidence table (marking unverified claims open), 8-Point Multi-Persona Blueprint (Identity/Mode, 5-Persona Matrix, State Machine & 3-Bucket Ledger, `NotificationDispatcherService` Fan-Out, Stack & Schema, Unit Economics, Legal/TSP/KYC/NDPA/GDPR, Zero-Ad-Spend Growth), and all 7 seat teardowns.
 3. **Stage 3 — 6-Month Pre-Mortem Simulation:** Model plausible failure paths across demand, distribution, operations, finance, security, and regulation with likelihood, impact, earliest signal, mitigation, owner, and Gate 1 evidence.

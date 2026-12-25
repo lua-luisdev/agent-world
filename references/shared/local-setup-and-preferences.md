@@ -20,3 +20,8 @@ Load `profile/agent-overrides.md` only for the selected role. Apply writing and 
 Run `python3 scripts/setup_environment.py init` to create missing profile files, or add `--interactive` to enter personal/business goals, timezone, writing preferences, and agent selection. Existing files are preserved. Use `list`, `select`, and `prefer` to inspect and adjust the available roles. Changes take effect when the next task reloads the preferences; this does not reconfigure the model or permissions supplied by the host application.
 
 Required task-routed skills are read directly from the bundled `agents-skills/skills/` files, regardless of optional global installations. Install only selected skills into the agent host you use, using the setup CLI documented in the [README](../../README.md). Installation never starts monitors, connects accounts, trades, or grants publication authority.
+
+
+## Managed checkout updates
+
+Opt-in setup and CLI launch instructions live in the [README](../../README.md#automatic-checkout-updates-opt-in). The pinned remote/branch setting and managed-session lock are stored in the local Git metadata, outside the private profile and public source files. Start sessions through the managed launcher so the check occurs before the host reads instructions. Never check or pull from an active agent session; unwrapped host processes cannot be detected. The checkout version and separately installed skill copies are distinct: automatic updates never touch local profile settings, project instructions or existing installed skills.

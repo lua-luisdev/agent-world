@@ -73,6 +73,8 @@ When the active task matches a trigger below, read the linked `SKILL.md` before 
 
 Read these skills directly from the local clone; keep their maintained content in `agents-skills/`. This routing provides instruction-based loading without global installation or a dependency on skill-name shortcuts. If a reference is missing, report the missing path and continue independent work; do not silently install or fetch a replacement. External recommendations in the upstream README are discovery links, not additional task-routing rules.
 
+For opt-in automatic updates, use the [managed checkout launch workflow](README.md#automatic-checkout-updates-opt-in) before the host opens an agent session. Do not fetch or modify this instruction library from an active agent task; use the current loaded revision until the next managed launch.
+
 ## 2. Universal Non-Negotiable Invariants
 
 Cross-role requirements for skill use, test doubles, security evidence, framework currency, and handoffs are defined in the [shared engineering and agent policy](references/shared/engineering-and-agent-policy.md).

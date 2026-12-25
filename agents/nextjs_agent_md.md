@@ -2,6 +2,9 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
+- Follow the [product invariant verification contract](../references/shared/product-invariant-verification.md) for server/client route and interaction states, deep-link/back/refresh, invalid/denied actions, session or role change, stale and out-of-order responses, and recovery through actual app/API checks.
+
 - Inherit [`frontend_engineer_agent_md.md`](frontend_engineer_agent_md.md) and follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, route trust boundaries, claims/copy approval, and live package release resolution without hardcoded versions).
 - **Plan Before Code & Inspect `screens/` First:** Inspect `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`) and verify required backend endpoints from `docs/API_DOCUMENTATION.md` are live and reachable, then author an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing JSX or route handlers.
 - **Frozen Layout, Verified Copy & Styling Rules:** Keep layouts from `screens/*/code.html` and `screen.png` frozen unless explicitly instructed otherwise; preserve exact verified marketing and legal copy. Use Tailwind CSS and centralized Global CSS Custom Properties (`src/app/globals.css`); **strictly ban inline styles** (`style={{ ... }}`). Keep `page.tsx`/`layout.tsx` $\le 80\text{--}150$ lines, components $\le 150\text{--}200$ lines ($250$ max), modals standalone under `src/components/modals/`, and TypeScript types/interfaces isolated in `src/types/` and `src/interfaces/` (never inline in `*.tsx`).

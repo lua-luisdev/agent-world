@@ -5,6 +5,7 @@
 - [Routing and universal invariants](AGENTS.md)
 - [Task-based skill references](AGENTS.md#task-based-skill-references) — performance, Exness/trading/news, source-grounded explanation, video production, independent reviews, structural cleanup, and naming/domain research from the local clone.
 - [Shared engineering and agent policy](references/shared/engineering-and-agent-policy.md)
+- [Product invariants and verification evidence](references/shared/product-invariant-verification.md) — state/action/role matrices, UI interaction and async coverage, bounded counterexamples and real-code evidence.
 - [Local setup, agent selection, and private preferences](references/shared/local-setup-and-preferences.md)
 - [Coordinated work orders and cross-role handoffs](references/shared/coordinated-work-orders.md) — versioned evidence, ownership, scope, budget, review and approval.
 - [Clarification, grilling, and understanding checks](references/shared/clarification-and-understanding.md)
@@ -38,7 +39,7 @@
 | Growth | [marketing_growth_agent_md.md](agents/marketing_growth_agent_md.md) | [operating modes and privacy](references/shared/operating-modes-and-privacy.md) |
 | Sales and business development | [sales_business_dev_agent_md.md](agents/sales_business_dev_agent_md.md) | [MEDDPICC qualification](references/sales/meddpicc-qualification.md), [operating modes and privacy](references/shared/operating-modes-and-privacy.md), [evidence-led demo acquisition](references/sales/evidence-led-demo-acquisition.md) |
 | Legal and regulatory | [legal_regulatory_agent_md.md](agents/legal_regulatory_agent_md.md) | [operating modes and privacy](references/shared/operating-modes-and-privacy.md), [admin settings and tickets](references/shared/admin-settings-and-tickets.md) |
-| Cybersecurity | [cybersecurity_pentest_agent_md.md](agents/cybersecurity_pentest_agent_md.md) | [threat modeling](references/cybersecurity/threat-modeling-and-owasp.md), [remediation](references/cybersecurity/pentest-playbooks-and-remediation.md) |
+| Cybersecurity | [cybersecurity_pentest_agent_md.md](agents/cybersecurity_pentest_agent_md.md) | [threat modeling](references/cybersecurity/threat-modeling-and-owasp.md), [remediation](references/cybersecurity/pentest-playbooks-and-remediation.md), [red/blue security assurance](agents-skills/skills/security-assurance-red-blue/SKILL.md) |
 | QA | [qa_test_engineer_agent_md.md](agents/qa_test_engineer_agent_md.md) | [E2E and test pyramid](references/qa/e2e-playwright-and-pyramid.md), [load testing](references/qa/load-k6-and-performance-qa.md) |
 | Executive coaching | [life_business_coach_agent_md.md](agents/life_business_coach_agent_md.md) | [private profile and goals](references/coaching/profile-and-goals.md) |
 | Day trading, authorized execution, and trading risk | [day_trader_agent_md.md](agents/day_trader_agent_md.md) | [intraday research and risk](references/trading/intraday-research-and-risk.md), [account access and execution](references/trading/account-access-and-execution.md), [trading handoff templates](templates/trading/README.md) |

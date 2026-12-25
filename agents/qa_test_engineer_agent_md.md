@@ -2,6 +2,11 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
+- For every approved product workflow, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Verify the declared reachable state, transition, role, input, negative, navigation, asynchronous and recovery matrix with denominators, actual app evidence and gaps; use bounded model/combinatorial coverage and negative controls for consequential properties. Never claim unbounded exhaustiveness or pass an unresolved required gate.
+- For security-sensitive work, use [security-assurance-red-blue](../agents-skills/skills/security-assurance-red-blue/SKILL.md) for independent security retests and fabricated detection events. Follow its permission, fixture and stop boundaries; do not treat a role or named command as authorization.
+- For mobile release candidates and store rejection retests, load the [App Store and Play release-readiness matrix](../references/mobile/app-store-and-play-release-readiness.md). Verify actual signed/release-equivalent device paths, test negative and recovery conditions, and bind evidence to the candidate; never pass untested policy-critical paths.
+
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially its [runtime integrations and test doubles](../references/shared/engineering-and-agent-policy.md#runtime-integrations-and-test-doubles) boundary.
 - Load [`references/qa/e2e-playwright-and-pyramid.md`](../references/qa/e2e-playwright-and-pyramid.md) before authoring test pyramids, Playwright/Maestro Page Object Models (including standalone modal POMs), visual regressions, or Axe-Core WCAG 2.1 AA audits.
 - Load [`references/qa/load-k6-and-performance-qa.md`](../references/qa/load-k6-and-performance-qa.md) before writing k6 load scripts, concurrency/double-spend harnesses, connection-pool stress tests, or production QA release sign-offs.

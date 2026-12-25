@@ -7,6 +7,7 @@ Load only the skill needed for the active business decision. The toolkit supplem
 | Task | Skill | Primary owners and handoffs |
 | --- | --- | --- |
 | Pressure-test a new business model | [founder-board](../../agents-skills/skills/founder-board/SKILL.md) | Executive Council; Life & Business Coach for venture opportunity triage. |
+| Research proven categories in other markets and independently adapt to Nigerian or other local buyer needs | [cross-market opportunity discovery](cross-market-opportunity-discovery.md) (local discovery playbook) | Council Stage 0; PM, Growth and Sales support; Legal, CTO and CFO review material gates before commitment. |
 | Map alternatives, competitor evidence and gaps | [founder-competitors](../../agents-skills/skills/founder-competitors/SKILL.md) | Council, Product/PM, Growth, Sales. |
 | Explore buyer objections through simulated personas | [founder-consumer](../../agents-skills/skills/founder-consumer/SKILL.md) | Council, Product/PM, Growth, Sales; real interviews/experiments remain separate evidence. |
 | Explore price sensitivity and testable price ranges | [founder-pricing](../../agents-skills/skills/founder-pricing/SKILL.md) | Growth, Sales, Council; Data Specialist checks supplied numerical evidence. |

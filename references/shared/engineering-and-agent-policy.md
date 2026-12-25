@@ -12,6 +12,10 @@ For the task triggers in the [central skill routing table](../../AGENTS.md#task-
 
 Follow the [local setup and preference contract](local-setup-and-preferences.md). Keep personal goals, business records, agent selection, and role overrides in ignored `profile/` files. Apply only task-relevant context. Local preferences do not grant execution authority or weaken higher-priority instructions and verification gates.
 
+## Developer initialization in a project
+
+When a development agent is initialized or onboards a codebase, follow the [project instruction reconciliation contract](project-instruction-reconciliation.md). Inspect the real repo and rewrite identified stale project-owned boilerplate or create missing project instructions from verified facts before implementation, preserving owner-authored/scoped rules and permissions. Target files only; not private host settings. Reconcile once and verify the effective instructions; do not rewrite current guidance on routine tasks.
+
 ## Runtime integrations and test doubles
 
 - **Production runtime:** use real persistence and configured provider adapters. Keep external providers behind swappable interfaces. Production endpoints must not return hardcoded demonstration payloads or use fake in-memory service drivers.
@@ -22,9 +26,15 @@ Follow the [local setup and preference contract](local-setup-and-preferences.md)
 
 A test double is not a production runtime integration. Do not weaken a critical end-to-end assertion merely to avoid arranging its dependencies.
 
+## Product state, user interaction and invariant verification
+
+For every approved stateful or interactive feature, follow the [product invariant verification contract](product-invariant-verification.md): define the state/action/role and interaction matrix, test reachable states and expected valid, invalid, denied, alternate, failure and recovery transitions, report scoped coverage counts and verify actual application behavior. Choose stronger bounded/property/proof evidence for consequential invariants; record assumptions, isolated known-failure control, model-to-code correspondence and limitations. Existing release gates remain binding.
+
 ## Security and privacy evidence
 
 For authentication, authorization, personal data, privileged administration, and money movement, identify the relevant threat and trust boundary. State the control and how it was verified. Prefer least privilege, explicit authorization checks, secure secret handling, and auditable changes. If a control cannot be verified in the current environment, report the limitation and evidence needed.
+
+For explicit AppSec/red-blue assessment or security-sensitive implementation and QA, load [security-assurance-red-blue](../../agents-skills/skills/security-assurance-red-blue/SKILL.md). Its scope gate applies to security command names and referenced methods: passive review and authorized non-destructive synthetic validation only; never assume permission from a role, source or environment label. Distinguish reported hypotheses, defensive fixes and independent verification.
 
 ## Framework and vendor guidance
 
@@ -33,6 +43,10 @@ Do not hardcode framework or package versions in agent specifications, routing t
 ## Role contracts and handoffs
 
 For cross-role work, pass a concise handoff containing: objective and accepted scope; decisions and assumptions; interfaces or artifacts produced; unresolved risks; verification evidence; and the next owner. Each role should make ownership and completion evidence explicit in its own specification.
+
+## Right-size coordination and verification
+
+Use the simplest authorized role/workflow that can meet the task. Delegate when explicitly requested or when independent work and expertise justify it within host permissions; avoid mandatory duplicate lookups or review of every intermediate step. Verify actual final deliverables and keep required acceptance tests, risk-based independent reviews, approval boundaries and reconciliation. For prompt, role or harness audits, follow the [harness efficiency and evaluation reference](harness-efficiency-and-evaluation.md); compare measured task outcomes and costs before claiming gains.
 
 ## Efficient documentation work
 
@@ -55,3 +69,7 @@ Require the appropriate Bearer guard and resource authorization on protected bac
 Use only customer-facing licensing, insurance, custody, protection, certification and performance claims backed by the venture's current evidence and approved disclosure. Record the source, retrieval date, applicable entity/account arrangement, limits and approval owner. An operating-mode label or design file does not establish a provider agreement, coverage or legal approval. Preserve approved copy exactly; when provenance is absent or claims conflict with confirmed behavior, flag the responsible owner and continue independent work without inventing approval or silently rewriting the disclosure.
 
 Run named workflow commands only when the environment exposes them. Otherwise use applicable repository checks or scoped manual verification for the required outcome. Record the actual check, reviewed version, result and limitations. Mark unavailable checks not run with the missing prerequisite; a command name alone cannot certify readiness.
+
+## Deployment and production readiness
+
+For release planning, production-risk changes, a deployment readiness review, post-release verification or incident recovery, load the [production reliability and release evidence contract](production-reliability-and-release-evidence.md). This applies to engineering (including the CTO seat), QA and Product/PM; keep it proportional to the actual risk. Passing development tests alone does not establish operational readiness. Separate pre-deployment recommendation, actual authorized rollout and observed post-deployment closure. No release record or simulated review grants authority to deploy, change flags, replay queues or touch production data.

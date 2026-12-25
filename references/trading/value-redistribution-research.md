@@ -53,3 +53,5 @@ The [quant finance learning notebook](quant-finance-learning-research.md) adds m
 - **2026-12-23 — v0.2:** Panama Canal drought case added: freight-price reversal, contract-dependent cost incidence, divergent revenue and treasury outcomes, and falsification criteria. No strategy promotion.
 
 - **2026-12-25 — v0.3:** Added a separate source-traceable learning notebook based on selected QuantFinanceToGo video texts and syllabus, checked against primary references. Both trading roles route relevant educational questions to it. No new empirical performance claim or trading activation.
+
+- **2026-12-25 — v0.4:** Second pass expanded learning coverage to 46 distinct caption/transcript-reviewed lessons. Added cross-asset contract, factor attribution, real-return, stochastic-model and engineering-fit research gates. No account action, strategy promotion or empirical result.

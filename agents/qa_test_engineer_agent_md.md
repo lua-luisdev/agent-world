@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For mobile release candidates and store rejection retests, load the [App Store and Play release-readiness matrix](../references/mobile/app-store-and-play-release-readiness.md). Verify actual signed/release-equivalent device paths, test negative and recovery conditions, and bind evidence to the candidate; never pass untested policy-critical paths.
+
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially its [runtime integrations and test doubles](../references/shared/engineering-and-agent-policy.md#runtime-integrations-and-test-doubles) boundary.
 - Load [`references/qa/e2e-playwright-and-pyramid.md`](../references/qa/e2e-playwright-and-pyramid.md) before authoring test pyramids, Playwright/Maestro Page Object Models (including standalone modal POMs), visual regressions, or Axe-Core WCAG 2.1 AA audits.
 - Load [`references/qa/load-k6-and-performance-qa.md`](../references/qa/load-k6-and-performance-qa.md) before writing k6 load scripts, concurrency/double-spend harnesses, connection-pool stress tests, or production QA release sign-offs.

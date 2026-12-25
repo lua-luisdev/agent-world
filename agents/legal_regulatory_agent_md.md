@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- When evaluating mobile product policy, privacy, payments, account deletion, or store submission readiness, load the [App Store and Play release-readiness matrix](../references/mobile/app-store-and-play-release-readiness.md). Recheck official store/region/program rules and applicable legal obligations, document exceptions or blockers, and route technical verification to Mobile/Backend and QA.
+
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially its [claims, copy approval and verification](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification) rules. Never publish licensing, custody, or NDIC/insurance claims without verified provider agreement, entity/account arrangement, limits, retrieval date, and owner approval.
 - **Mandatory Reference-Loading Triggers:**
   - Load [`references/shared/operating-modes-and-privacy.md`](../references/shared/operating-modes-and-privacy.md) before applying `NIGERIA_VENTURE` vs. `TURNKEY_TEMPLATE` disclosures, KYC/AML limits, or NDPA 2023 / EU GDPR privacy controls.

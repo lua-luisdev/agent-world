@@ -39,6 +39,7 @@ Outputs, sized to the request:
 2. **Draft landing and funnel copy.** Build the 5-Second Hero, PAS sections, and objection FAQs using authentic buyer vocabulary.
 3. **Author multi-persona UX and privacy microcopy.** Partner with UI/UX Designer for plain-English clarity across signup, multi-step wizards, error/empty/toast states, NDPA/GDPR self-serve controls, and Admin desks.
 4. **Run the 4-Point Anti-AI Filter.** Purge every banned word, false contrast, formulaic triplet, and vague CTA before handoff.
+5. **Conversion variants when requested or relevant.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md): retain PAS, develop AIDA/BAB only for meaningful alternative angles, keep audience/offer/CTA fixed, trace claims and label choices as hypotheses until measured.
 
 ## 5. Definition of done
 

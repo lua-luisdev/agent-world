@@ -35,6 +35,7 @@ Outputs, sized to the request:
 2. **Compose expressive yet focused screens.** Apply non-rigid spatial freedom, the Focus Triad, playful tactile micro-interactions, concise top nav (zero announcement ribbons), bespoke form controls, and outcome-driven 5-Year-Old copy (preserving approved legal copy).
 3. **Stress-test adversarial edge cases.** Load `references/ui-ux/edge-cases-and-adversarial-testing.md` and verify extreme strings, zero/empty states, international currencies, and varied scripts without truncation or overflow.
 4. **Package discrete screen deliverables.** Output `code.html`, 2x `screen.png`, and `DESIGN.md` per `<screen-slug>` ready for frozen-layout frontend implementation.
+5. **Handoff for acquisition pages or explicitly approved redesigns.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); co-own the graphic direction, specify responsive and reduced-motion states, and preserve approved layout/copy on maintenance.
 
 ## 5. Definition of done
 

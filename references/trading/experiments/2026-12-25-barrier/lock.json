@@ -1,0 +1,39 @@
+{
+  "hashes": {
+    "protocol.md": "5baadcff4174f19fe179664f0ce02128797aa4521114a323776ba93473276dba",
+    "benchmark.py": "0ea85efb6e618181ec2fe38bb66c0e46fdef01531c85123448957a87a1c56f1d",
+    "download.py": "26c4c6a37a4c9062622fbca0225362811efcfb08b27123a87df25990982443d9"
+  },
+  "manifest_dev": [
+    {
+      "asset": "USD",
+      "phase": "dev",
+      "sha256": "c5875d7cce923716966f025b6d3869fb0537e68c5826a44793fb4b21afd2f91b",
+      "rows": 2304,
+      "raw_rows": 2313,
+      "holiday_placeholders": 9,
+      "first": "2010-01-04",
+      "last": "2018-12-31"
+    },
+    {
+      "asset": "GBP",
+      "phase": "dev",
+      "sha256": "651dda73ead4a53238f024d1e3432b008796888999efd0277da47429440f2411",
+      "rows": 2304,
+      "raw_rows": 2313,
+      "holiday_placeholders": 9,
+      "first": "2010-01-04",
+      "last": "2018-12-31"
+    },
+    {
+      "asset": "JPY",
+      "phase": "dev",
+      "sha256": "1c0f6f61e3ce08f547ea2f32c2e63c03e6b028df69fab2e6aad96116a570f688",
+      "rows": 2304,
+      "raw_rows": 2313,
+      "holiday_placeholders": 9,
+      "first": "2010-01-04",
+      "last": "2018-12-31"
+    }
+  ]
+}

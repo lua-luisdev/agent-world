@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - For all interactive product flows, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Specify reachable screen states, role and navigation paths, every required control, valid/invalid use, denied states, loading/empty/error feedback, cancel/back/retry and recovery; hand expected state transitions and observable outcomes to Product/PM, Engineering and QA.
 
 - For open creative direction or a requested scroll-linked/interactive experience, route creative-divergence, scroll-driven-web or interactive-visual-explainer as applicable. Review pixel-art experiences only when scoped. See [creative capability routing](../references/shared/creative-skill-routing.md).

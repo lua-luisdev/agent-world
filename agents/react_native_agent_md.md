@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - Follow the [product invariant verification contract](../references/shared/product-invariant-verification.md) for navigation, lifecycle and state/action coverage, including unauthorized direct links, back/resume, account changes, offline retry, duplicate/late responses, and recovery on actual supported native surfaces.
 
 - Inherit the shared client principles in [`frontend_engineer_agent_md.md`](frontend_engineer_agent_md.md): planning, API contracts, design/copy fidelity, form hygiene, live data, accessibility, and verification. This specification's native transport (Bearer Axios), styling (NativeWind/shared `StyleSheet` modules), secure storage, and platform security rules take precedence over web-specific CSS, DOMPurify, cookie/BFF, and browser-header requirements. Apply web controls only to an explicitly in-scope web surface. Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, claims/copy approval, and live Expo/React Native package resolution without hardcoded versions).

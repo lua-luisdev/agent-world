@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - For any stateful or interactive client feature, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Implement the approved view/state/event/role matrix, including direct routes, invalid/denied actions, back/refresh, account/session changes, loading/empty/error, out-of-order results, retries and recovery; verify actual user-path state and authoritative API effects without mistaking hidden UI for authorization.
 
 - For requested scroll-driven pages, interactive explainers or sprite-stack experiences, follow the relevant implementation route without changing approved layout or stack. See [creative capability routing](../references/shared/creative-skill-routing.md).

@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - For every approved product workflow, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Verify the declared reachable state, transition, role, input, negative, navigation, asynchronous and recovery matrix with denominators, actual app evidence and gaps; use bounded model/combinatorial coverage and negative controls for consequential properties. Never claim unbounded exhaustiveness or pass an unresolved required gate.
 
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially its [runtime integrations and test doubles](../references/shared/engineering-and-agent-policy.md#runtime-integrations-and-test-doubles) boundary.

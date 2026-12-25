@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - Follow the [product invariant verification contract](../references/shared/product-invariant-verification.md) for server/client route and interaction states, deep-link/back/refresh, invalid/denied actions, session or role change, stale and out-of-order responses, and recovery through actual app/API checks.
 
 - Inherit [`frontend_engineer_agent_md.md`](frontend_engineer_agent_md.md) and follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, route trust boundaries, claims/copy approval, and live package release resolution without hardcoded versions).

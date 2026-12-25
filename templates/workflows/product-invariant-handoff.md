@@ -34,6 +34,7 @@ Include navigation/deep links/back/refresh/account changes and native lifecycle 
 | Valid lifecycle transitions | | | | |
 | Invalid / unauthorized role-state-action checks | | | | |
 | Boundary input classes and controls | | | | |
+| Applicable [interaction resilience/polish](../../references/shared/interaction-polish-and-resilience.md) cases and supported platforms | | | | |
 | Alternate / failure / recovery and terminal paths | | | | |
 | Navigation / asynchronous / concurrency schedules | | | | |
 | Cross-persona actual-system journeys | | | | |

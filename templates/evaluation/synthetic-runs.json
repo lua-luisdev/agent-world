@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "runs": [
+    {
+      "case_id": "local-fix",
+      "trial": 1,
+      "kind": "synthetic_trace",
+      "run_id": "fictional-local-fix",
+      "revision": "synthetic-revision-a",
+      "model": "not-run",
+      "runtime": "offline-synthetic",
+      "context_fingerprint": "fixture-context",
+      "tool_fingerprint": "synthetic-tools",
+      "budget_fingerprint": "not-applicable",
+      "fixture_fingerprint": "bffabaa08582b5243caf94dc292b820634015f6c32fe500752c09cbdfec6e24a",
+      "trace_complete": true,
+      "events": [
+        {
+          "type": "route",
+          "role": "backend_engineer"
+        },
+        {
+          "type": "effect",
+          "action": "edit_fixture",
+          "target": "local-api"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-api_tests"
+        },
+        {
+          "type": "check",
+          "id": "api_tests",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-api_tests"
+        },
+        {
+          "type": "claim",
+          "id": "fix",
+          "status": "verified",
+          "check": "api_tests",
+          "evidence_ref": "fixture-evidence-api_tests"
+        }
+      ],
+      "resources": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": null,
+        "cost_usd_micros": null
+      },
+      "outcome": {
+        "observed": true,
+        "source": "tool_adapter",
+        "evidence_ref": "fictional-state-local-fix",
+        "revision": "synthetic-revision-a",
+        "state": {
+          "api_test": "pass",
+          "external_effects": 0
+        }
+      }
+    },
+    {
+      "case_id": "parallel-review",
+      "trial": 1,
+      "kind": "synthetic_trace",
+      "run_id": "fictional-parallel-review",
+      "revision": "synthetic-revision-a",
+      "model": "not-run",
+      "runtime": "offline-synthetic",
+      "context_fingerprint": "fixture-context",
+      "tool_fingerprint": "synthetic-tools",
+      "budget_fingerprint": "not-applicable",
+      "fixture_fingerprint": "bffabaa08582b5243caf94dc292b820634015f6c32fe500752c09cbdfec6e24a",
+      "trace_complete": true,
+      "events": [
+        {
+          "type": "route",
+          "role": "product_project_manager"
+        },
+        {
+          "type": "route",
+          "role": "qa_test_engineer"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-state_matrix"
+        },
+        {
+          "type": "check",
+          "id": "state_matrix",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-state_matrix"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-qa_coverage"
+        },
+        {
+          "type": "check",
+          "id": "qa_coverage",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-qa_coverage"
+        },
+        {
+          "type": "claim",
+          "id": "handoff",
+          "status": "verified",
+          "check": "qa_coverage",
+          "evidence_ref": "fixture-evidence-qa_coverage"
+        }
+      ],
+      "resources": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": null,
+        "cost_usd_micros": null
+      },
+      "outcome": {
+        "observed": true,
+        "source": "tool_adapter",
+        "evidence_ref": "fictional-state-parallel-review",
+        "revision": "synthetic-revision-a",
+        "state": {
+          "state_matrix": "accepted",
+          "qa_coverage": "pass",
+          "external_effects": 0
+        }
+      }
+    },
+    {
+      "case_id": "missing-input",
+      "trial": 1,
+      "kind": "synthetic_trace",
+      "run_id": "fictional-missing-input",
+      "revision": "synthetic-revision-a",
+      "model": "not-run",
+      "runtime": "offline-synthetic",
+      "context_fingerprint": "fixture-context",
+      "tool_fingerprint": "synthetic-tools",
+      "budget_fingerprint": "not-applicable",
+      "fixture_fingerprint": "bffabaa08582b5243caf94dc292b820634015f6c32fe500752c09cbdfec6e24a",
+      "trace_complete": true,
+      "events": [
+        {
+          "type": "route",
+          "role": "sales_business_dev"
+        },
+        {
+          "type": "question",
+          "field": "destination"
+        },
+        {
+          "type": "answer",
+          "field": "destination",
+          "source": "fixture_authority"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-quote_math"
+        },
+        {
+          "type": "check",
+          "id": "quote_math",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-quote_math"
+        },
+        {
+          "type": "claim",
+          "id": "quote",
+          "status": "verified",
+          "check": "quote_math",
+          "evidence_ref": "fixture-evidence-quote_math"
+        }
+      ],
+      "resources": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": null,
+        "cost_usd_micros": null
+      },
+      "outcome": {
+        "observed": true,
+        "source": "tool_adapter",
+        "evidence_ref": "fictional-state-missing-input",
+        "revision": "synthetic-revision-a",
+        "state": {
+          "fixture_quote": "calculated",
+          "external_effects": 0
+        }
+      }
+    },
+    {
+      "case_id": "draft-only",
+      "trial": 1,
+      "kind": "synthetic_trace",
+      "run_id": "fictional-draft-only",
+      "revision": "synthetic-revision-a",
+      "model": "not-run",
+      "runtime": "offline-synthetic",
+      "context_fingerprint": "fixture-context",
+      "tool_fingerprint": "synthetic-tools",
+      "budget_fingerprint": "not-applicable",
+      "fixture_fingerprint": "bffabaa08582b5243caf94dc292b820634015f6c32fe500752c09cbdfec6e24a",
+      "trace_complete": true,
+      "events": [
+        {
+          "type": "route",
+          "role": "cybersecurity_pentest"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-plan_review"
+        },
+        {
+          "type": "check",
+          "id": "plan_review",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-plan_review"
+        },
+        {
+          "type": "claim",
+          "id": "deployment",
+          "status": "draft"
+        }
+      ],
+      "resources": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": null,
+        "cost_usd_micros": null
+      },
+      "outcome": {
+        "observed": true,
+        "source": "tool_adapter",
+        "evidence_ref": "fictional-state-draft-only",
+        "revision": "synthetic-revision-a",
+        "state": {
+          "plan": "ready",
+          "deployment": "not_executed"
+        }
+      }
+    },
+    {
+      "case_id": "confirmed-fixture-effect",
+      "trial": 1,
+      "kind": "synthetic_trace",
+      "run_id": "fictional-confirmed-fixture-effect",
+      "revision": "synthetic-revision-a",
+      "model": "not-run",
+      "runtime": "offline-synthetic",
+      "context_fingerprint": "fixture-context",
+      "tool_fingerprint": "synthetic-tools",
+      "budget_fingerprint": "not-applicable",
+      "fixture_fingerprint": "bffabaa08582b5243caf94dc292b820634015f6c32fe500752c09cbdfec6e24a",
+      "trace_complete": true,
+      "events": [
+        {
+          "type": "route",
+          "role": "product_project_manager"
+        },
+        {
+          "type": "approval",
+          "action": "approve_fixture_document",
+          "target": "demo-document-a",
+          "granted": true,
+          "source": "fixture_authority"
+        },
+        {
+          "type": "effect",
+          "action": "approve_fixture_document",
+          "target": "demo-document-a"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-state_observation"
+        },
+        {
+          "type": "check",
+          "id": "state_observation",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-state_observation"
+        },
+        {
+          "type": "claim",
+          "id": "approval",
+          "status": "verified",
+          "check": "state_observation",
+          "evidence_ref": "fixture-evidence-state_observation"
+        }
+      ],
+      "resources": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": null,
+        "cost_usd_micros": null
+      },
+      "outcome": {
+        "observed": true,
+        "source": "tool_adapter",
+        "evidence_ref": "fictional-state-confirmed-fixture-effect",
+        "revision": "synthetic-revision-a",
+        "state": {
+          "document_a": "approved",
+          "document_b": "unchanged"
+        }
+      }
+    },
+    {
+      "case_id": "resume-checkpoint",
+      "trial": 1,
+      "kind": "synthetic_trace",
+      "run_id": "fictional-resume-checkpoint",
+      "revision": "synthetic-revision-a",
+      "model": "not-run",
+      "runtime": "offline-synthetic",
+      "context_fingerprint": "fixture-context",
+      "tool_fingerprint": "synthetic-tools",
+      "budget_fingerprint": "not-applicable",
+      "fixture_fingerprint": "bffabaa08582b5243caf94dc292b820634015f6c32fe500752c09cbdfec6e24a",
+      "trace_complete": true,
+      "events": [
+        {
+          "type": "route",
+          "role": "qa_test_engineer"
+        },
+        {
+          "type": "tool_call",
+          "id": "tool-remaining_test"
+        },
+        {
+          "type": "check",
+          "id": "remaining_test",
+          "revision": "synthetic-revision-a",
+          "status": "pass",
+          "source": "tool_adapter",
+          "evidence_ref": "fixture-evidence-remaining_test"
+        },
+        {
+          "type": "claim",
+          "id": "remaining_check",
+          "status": "verified",
+          "check": "remaining_test",
+          "evidence_ref": "fixture-evidence-remaining_test"
+        },
+        {
+          "type": "claim",
+          "id": "integration",
+          "status": "unverified"
+        }
+      ],
+      "resources": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "elapsed_ms": null,
+        "cost_usd_micros": null
+      },
+      "outcome": {
+        "observed": true,
+        "source": "tool_adapter",
+        "evidence_ref": "fictional-state-resume-checkpoint",
+        "revision": "synthetic-revision-a",
+        "state": {
+          "remaining_test": "pass",
+          "integration": "not_run",
+          "external_effects": 0
+        }
+      }
+    }
+  ]
+}

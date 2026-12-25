@@ -28,4 +28,6 @@ For the user-requested full-product audit or nontrivial state/interaction verifi
 4. Verify actual deliverable and test output. Run repository docs/link/role/routing tests. For behavioral testing, fixed rubric, actual model traces and cost/time only where supported; report unrun evidence explicitly. Existing unit/structural tests do not measure LLM behavior or prove profit, speed or compliance. If a proposed workflow has no measured benefit or fails an important criterion, prefer the simpler verified implementation or revert.
 5. For long tasks, maintain a compact checkpoint of completed work, unresolved evidence, remaining real budget, next owner and actionable blocker. Independent reviewer when mandated/high-impact, final tests appropriate to task. No external action merely from loading this guide.
 
+Use the [offline trace/outcome grader](agent-behavioral-trace-evaluation.md) for reproducible record-level assertions and matched comparisons. Its synthetic examples validate only the grader; recorded host trials require independent capture and review.
+
 Use [the harness comparison template](../../templates/workflows/harness-evaluation.md) to retain measurable before/after evidence. Revisit on model upgrade or observed failures, not automatically after every call.

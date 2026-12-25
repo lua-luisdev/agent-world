@@ -5,7 +5,7 @@
 - [Routing and universal invariants](AGENTS.md)
 - [Task-based skill references](AGENTS.md#task-based-skill-references) — performance, Exness/trading/news, source-grounded explanation, video production, independent reviews, structural cleanup, and naming/domain research from the local clone.
 - [Shared engineering and agent policy](references/shared/engineering-and-agent-policy.md)
-- [Product invariants and verification evidence](references/shared/product-invariant-verification.md) — pre-implementation rules, counterexamples, scoped checks and real-code evidence.
+- [Product invariants and verification evidence](references/shared/product-invariant-verification.md) — state/action/role matrices, UI interaction and async coverage, bounded counterexamples and real-code evidence.
 - [Local setup, agent selection, and private preferences](references/shared/local-setup-and-preferences.md)
 - [Coordinated work orders and cross-role handoffs](references/shared/coordinated-work-orders.md) — versioned evidence, ownership, scope, budget, review and approval.
 - [Clarification, grilling, and understanding checks](references/shared/clarification-and-understanding.md)

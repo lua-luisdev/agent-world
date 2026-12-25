@@ -1,6 +1,6 @@
-# Critical product invariant handoff
+# Product state, interaction and invariant handoff
 
-Copy into a scoped product PRD or work order. Blank fields, proposed checks, and unexecuted steps are not evidence.
+Copy into the PRD/work order for every approved stateful or interactive feature. Blank fields, proposed checks, and unexecuted steps are not evidence. Add enhanced invariant evidence proportionate to consequence.
 
 | Field | Record |
 |---|---|
@@ -17,6 +17,28 @@ Copy into a scoped product PRD or work order. Blank fields, proposed checks, and
 | Known-failing fault and expected property-specific counterexample | |
 | Independent actual application/integration/sandbox test | |
 | Exclusions and residual risks | |
+
+## State / role / action matrix (repeat per feature and partition)
+
+| State / view | Event / input partition | Actor / current grant / owner or tenant | Guard / version | Expected result (valid, invalid, denied, retry/no-op, pending, error) | Next persisted state and view feedback | Expected side effects / none | Check ID |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+Include navigation/deep links/back/refresh/account changes and native lifecycle as applicable; before/after errors, out-of-order/duplicate responses, simultaneous attempts and revoked access. Assert denied/invalid/stale events leave authoritative state unchanged unless a documented effect is expected.
+
+## Coverage inventory
+
+| Required partition | Denominator | Covered | Missing / infeasible / excluded (why) | Evidence / remaining risk |
+|---|---:|---:|---|---|
+| Reachable domain and view states | | | | |
+| Valid lifecycle transitions | | | | |
+| Invalid / unauthorized role-state-action checks | | | | |
+| Boundary input classes and controls | | | | |
+| Alternate / failure / recovery and terminal paths | | | | |
+| Navigation / asynchronous / concurrency schedules | | | | |
+| Cross-persona actual-system journeys | | | | |
+
+Record exact model/sequence bounds, factor definitions and strategy (full bounded enumeration, covering array, property generation with seed, or deterministic examples). A sample/pairwise matrix is not exhaustive. Mark required unverified cases blocked; get explicit approval for disposition and preserve the gap.
 
 ## Verification results (separate records)
 

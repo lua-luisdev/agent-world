@@ -2,7 +2,7 @@
 
 ## 1. Mandatory directives
 
-- For high-risk product requirements (money, access, inventory or privacy), load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Own the customer-visible predicate, scope, observation point, safety/liveness distinction and release decision before implementation; require engineering verification and independent QA evidence, including an isolated known-failing control and actual-code correspondence.
+- For every approved stateful or interactive requirement, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Own the state/action/role matrices, valid, invalid, unauthorized, alternative and recovery expectations and coverage denominator before implementation. Require engineering and independent QA evidence, plus property-specific negative controls for consequential rules.
 
 - For open product or campaign concept exploration, use creative-divergence; route a requested interactive or scroll experience to its accountable design/engineering owner. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.

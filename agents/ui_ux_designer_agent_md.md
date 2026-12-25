@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For all interactive product flows, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Specify reachable screen states, role and navigation paths, every required control, valid/invalid use, denied states, loading/empty/error feedback, cancel/back/retry and recovery; hand expected state transitions and observable outcomes to Product/PM, Engineering and QA.
+
 - For open creative direction or a requested scroll-linked/interactive experience, route creative-divergence, scroll-driven-web or interactive-visual-explainer as applicable. Review pixel-art experiences only when scoped. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For a requested detailed interactive isometric/mechanical explanatory figure, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `anatomy`. Use the specialized treatment only when it fits the task; preserve source meaning, actual models, approved brand/layouts, accessibility, and applicable gallery/upload authorization.
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.

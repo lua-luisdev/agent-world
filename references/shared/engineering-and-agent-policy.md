@@ -22,9 +22,9 @@ Follow the [local setup and preference contract](local-setup-and-preferences.md)
 
 A test double is not a production runtime integration. Do not weaken a critical end-to-end assertion merely to avoid arranging its dependencies.
 
-## Critical product invariant verification
+## Product state, user interaction and invariant verification
 
-When a consequential business rule requires stronger assurance than example tests, follow the [product invariant verification contract](product-invariant-verification.md). State and review the rule, its verification scope and assumptions, isolated known-failure control, model-to-code correspondence, implementation evidence and remaining limitations. Existing release gates remain binding.
+For every approved stateful or interactive feature, follow the [product invariant verification contract](product-invariant-verification.md): define the state/action/role and interaction matrix, test reachable states and expected valid, invalid, denied, alternate, failure and recovery transitions, report scoped coverage counts and verify actual application behavior. Choose stronger bounded/property/proof evidence for consequential invariants; record assumptions, isolated known-failure control, model-to-code correspondence and limitations. Existing release gates remain binding.
 
 ## Security and privacy evidence
 

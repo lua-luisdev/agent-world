@@ -6,6 +6,7 @@
 - [Task-based skill references](AGENTS.md#task-based-skill-references) — performance, Exness/trading/news, source-grounded explanation, video production, independent reviews, structural cleanup, and naming/domain research from the local clone.
 - [Shared engineering and agent policy](references/shared/engineering-and-agent-policy.md)
 - [Local setup, agent selection, and private preferences](references/shared/local-setup-and-preferences.md)
+- [Coordinated work orders and cross-role handoffs](references/shared/coordinated-work-orders.md) — versioned evidence, ownership, scope, budget, review and approval.
 - [Clarification, grilling, and understanding checks](references/shared/clarification-and-understanding.md)
 - [Additional coordination, illustration, teaching, buyer-psychology and recent-research skills](references/shared/additional-skill-routing.md)
 - [Creative capability routing: creative divergence, scroll storytelling, interactive explanations, cartoon shorts and pixel sprites](references/shared/creative-skill-routing.md)

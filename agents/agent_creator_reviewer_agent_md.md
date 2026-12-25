@@ -3,6 +3,7 @@
 ## 1. Mandatory directives
 
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.
+- For coordinated execution and handoff audits, load the [coordinated work-order contract](../references/shared/coordinated-work-orders.md). Verify role ownership, actual execution evidence, tool authorization and approval boundaries rather than assuming dispatch from a role name.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) and the canonical 7-section [master agent specification standard](../references/shared/master-agent-spec-template.md) before authoring, refactoring, or auditing any agent specification across `<AI_World>/`.
 - Enforce **Zero-Legacy-Taint**: strip references to pruned features, dead modules (`<deprecated-core-pkg>`), obsolete operating modes (`<deprecated-mode-flag>`), historical memorials, or deprecation residue from active specifications.
 - Enforce **Vendor Neutrality & Sovereign Venture Model**: every agent must place third-party providers (payments, SMS, auth, compute) behind swappable adapters and treat ventures as independent sovereign entities registered in their own names.

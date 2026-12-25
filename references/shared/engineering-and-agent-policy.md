@@ -12,6 +12,10 @@ For the task triggers in the [central skill routing table](../../AGENTS.md#task-
 
 Follow the [local setup and preference contract](local-setup-and-preferences.md). Keep personal goals, business records, agent selection, and role overrides in ignored `profile/` files. Apply only task-relevant context. Local preferences do not grant execution authority or weaken higher-priority instructions and verification gates.
 
+## Developer initialization in a project
+
+When a development agent is initialized or onboards a codebase, follow the [project instruction reconciliation contract](project-instruction-reconciliation.md). Inspect the real repo and rewrite identified stale project-owned boilerplate or create missing project instructions from verified facts before implementation, preserving owner-authored/scoped rules and permissions. Target files only; not private host settings. Reconcile once and verify the effective instructions; do not rewrite current guidance on routine tasks.
+
 ## Runtime integrations and test doubles
 
 - **Production runtime:** use real persistence and configured provider adapters. Keep external providers behind swappable interfaces. Production endpoints must not return hardcoded demonstration payloads or use fake in-memory service drivers.

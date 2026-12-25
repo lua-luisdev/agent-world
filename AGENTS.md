@@ -2,6 +2,8 @@
 
 When operating in any `AI_World` workspace or executing multi-discipline tasks, use the matching master specification below and load only references needed for the active task. Resolve unlinked library paths in the role specifications from this file's directory. Follow the [shared engineering and agent policy](references/shared/engineering-and-agent-policy.md). Consult individual skills under `~/.agents/skills/` only when a specific edge case warrants one; never scan the directory in bulk. See the [project index](PROJECT_INDEX.md) for the full catalog. Follow the [local setup and preference contract](references/shared/local-setup-and-preferences.md) to load private goals, select agents, and apply local role preferences before routing work.
 
+On developer initialization in a target repository, apply the [project instruction reconciliation workflow](references/shared/project-instruction-reconciliation.md) before code changes; tailor known boilerplate to the actual codebase and keep valid existing rules.
+
 ## 1. Domain-to-Agent Auto-Routing Matrix
 
 | Task Domain / Trigger | Primary Master Specification(s) | Progressive-Disclosure References |

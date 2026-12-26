@@ -3,6 +3,7 @@
 ## 1. Mandatory directives
 
 - For a Council/founder request to evaluate a foreign product category in Nigeria or another target market, load [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md). Segment actual local channels, affordability, device context and reach; separate estimated app revenue, reviews, acquisition signals and real demand. No ads or publication without approval.
+- For recurring-service models, validate the local buyer segment, acquisition cost, cohort retention and genuine repeated needs; propose consent-aware lead qualification and draft-only campaigns through approved channels. Distinguish verified demand from an unavailable schedule or other weak proxy.
 
 - For creative campaign alternatives, use creative-divergence; hand off requested scroll-story or cartoon assets to design/video owners and retain evidence boundaries. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.

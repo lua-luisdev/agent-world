@@ -104,3 +104,7 @@ schedule are immutable for the fixture. A missing input fails closed.
 ```sh
 python -m unittest discover -s . -p 'test_*.py'
 ```
+
+## Completed first minute-snapshot screen
+
+[Experiment 007A](minute-benchmark/README.md) implements the research comparison on 1,432 matched holdout windows from a rights-cleared historical market archive. No qualified economic edge; no activation. This addendum does not change the original proposal.

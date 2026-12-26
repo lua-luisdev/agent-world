@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For an explicitly requested digital product simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Define comparable variants and real validation metrics; synthetic journeys are hypotheses, not actual usability evidence.
+
 - When tasked with cross-market discovery or Nigerian localization by the Council/founder, load the [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) reference. Validate the local problem and substitutes, specify an original MVP and bounded acceptance tests; do not infer demand or copy proprietary design from foreign revenue.
 - For every approved stateful or interactive requirement, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Own the state/action/role matrices, valid, invalid, unauthorized, alternative and recovery expectations and coverage denominator before implementation. Require engineering and independent QA evidence, plus property-specific negative controls for consequential rules.
 - For a mobile product or release proposal, load the [App Store and Play release-readiness matrix](../references/mobile/app-store-and-play-release-readiness.md). Classify paid SKUs, accounts, UGC, privacy, supported devices and storefronts; assign owners and require policy/device/reviewer evidence and explicit submission approval separately from internal quality gates.

@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For an explicitly requested digital product/market simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Keep it optional, bounded and synthetic; no automatic external deployment, no simulated demand claims, and no replacement of Council or real-world validation.
+
 - For open venture brainstorming, foreign-market product discovery or localization to Nigeria (or another target market), load [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) as a bounded Stage 0 before the Council Grill. Separate local demand from overseas success, evidence from estimates, and independent product adaptation from copying. Shortlist and validate before choosing a concept; Stage 5 still requires founder confirmation.
 - For venture concepts, use the [product invariant verification contract](../references/shared/product-invariant-verification.md) to capture critical rules and route stateful and user interaction coverage to Product/PM, Design, Engineering and QA. Do not claim the Council blueprint verifies implementation.
 - For recurring traditional-service opportunity brainstorming, apply the optional recurring-service lens in the same reference: compare subscription or usage-based pricing, an asset-light operator partnership and owned infrastructure; qualify genuine local paid demand, positive contribution under utilization stress, liquidity, capacity, paid renewal and rights gates before recommending any commitment.

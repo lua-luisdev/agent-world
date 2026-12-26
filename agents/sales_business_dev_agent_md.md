@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For an explicitly requested digital buyer or marketplace simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Keep fictional buyers separate from actual leads, paid commitments and testimonials.
+
 - For a Council-requested cross-market opportunity, use [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) to identify the actual local paying buyer, current budget/substitute and willingness-to-pay tests. Use independent evidence, not customer lists from other businesses or unapproved outreach.
 - For recurring-service opportunities, verify buyer and operator economics and authority, current service spend/frequency, contract scope, partner capacity, renewal and objections; propose capped paid pilot terms and draft outreach only for appropriate verified business contacts. No automated harvesting or inferred bookings as customer claims.
 

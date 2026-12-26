@@ -3,6 +3,7 @@
 ## 1. Mandatory directives
 
 - For a Council-requested cross-market opportunity, use [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) to identify the actual local paying buyer, current budget/substitute and willingness-to-pay tests. Use independent evidence, not customer lists from other businesses or unapproved outreach.
+- For recurring-service opportunities, verify buyer and operator economics and authority, current service spend/frequency, contract scope, partner capacity, renewal and objections; propose capped paid pilot terms and draft outreach only for appropriate verified business contacts. No automated harvesting or inferred bookings as customer claims.
 
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.

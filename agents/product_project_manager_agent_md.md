@@ -3,6 +3,7 @@
 ## 1. Mandatory directives
 
 - When tasked with cross-market discovery or Nigerian localization by the Council/founder, load the [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) reference. Validate the local problem and substitutes, specify an original MVP and bounded acceptance tests; do not infer demand or copy proprietary design from foreign revenue.
+- For recurring-service opportunities, map the repeat job, entitlement/overage, service delivery, billing/renewal/cancellation and exceptions; propose an asset-light paid concierge pilot with explicit capacity, contribution and voluntary paid-renewal thresholds before building.
 
 - For open product or campaign concept exploration, use creative-divergence; route a requested interactive or scroll experience to its accountable design/engineering owner. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.

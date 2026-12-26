@@ -31,6 +31,10 @@ Translate state probabilities into a separately specified action rule with condi
 
 Prespecify abstention and review triggers for weak state support, diffuse probabilities, stale features, calibration deterioration, transition drift or liquidity changes. Freeze accepted versions for forward paper/demo evaluation and journal predictions before outcomes. Model promotion, retraining and rollback need versioned evidence; a changing model does not reset risk limits or execution authorization.
 
+## Research candidate: causal HMM risk filter
+
+For a calm/turbulent regime classifier, use the [Experiment 005 proposal](experiments/2026-12-26-hmm-risk/protocol.md): compare point-in-time mixture event probabilities and variance against EWMA/GARCH on newly reserved, lawful data, test future-prefix invariance and state-label permutation, and score economic exposure only separately where executable history is available. High turbulent-state probability forecasts neither direction nor a crash. Treat the proposal as unrun, research-only; no paper/demo/live activation follows.
+
 ## Required model handoff
 
 Deliver the hypothesis and baseline; data provenance and availability; state/feature definitions; transition orientation, matrix and counts; fit windows and diagnostics; probability semantics; out-of-sample calibration and net trading results; uncertainty and sensitivity; trial history; versioned action/risk rules; drift/abstention controls; and readiness prerequisites. Label measured, estimated and hypothetical results. Apply the [execution contract](account-access-and-execution.md) for any separately authorized operational action.

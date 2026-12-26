@@ -50,6 +50,8 @@ Compare order-flow imbalance (OFI, including quote additions/removals) with exec
 - [Kelly educational clip](https://www.tiktok.com/@tradionquant/video/7717458379525967118): position sizing cannot create a predictive advantage; keep as analytic illustration only until a calibrated after-cost empirical edge exists (see learning notebook).
 - [Creator's public risk/Python tutorial](https://blog.tradionlabs.com/quantitative-finance-python/) provides examples and explicit in-sample limitations; its examples are not our backtest data or validated investment recommendations.
 
+- [Follow-up on 26 December: HMM risk filter](https://www.tiktok.com/@tradionquant/video/7723475935667686669): creator reports lower maximum drawdown but substantially lower wealth than buy-and-hold under a simulated exposure gate, with volatility detected after historical peaks. Earlier catalogue counts refer to the original review; this additional clip is not an independent replication. Explore only through the [Experiment 005 proposal](experiments/2026-12-26-hmm-risk/protocol.md).
+
 Primary methods: [Hamilton's regime-switching overview](https://econweb.ucsd.edu/~jhamilto/palgrav1.pdf), [Bollerslev on GARCH](https://public.econ.duke.edu/~boller/Published_Papers/joe_86.pdf), [Patton on volatility forecast evaluation](https://www.sciencedirect.com/science/article/pii/S030440761000076X), [Gatev et al. on pairs](https://www.nber.org/papers/w7032), [Moskowitz et al. on futures time-series momentum](https://doi.org/10.1016/j.jfineco.2011.11.003), [Gu et al. on cross-sectional asset-pricing ML](https://www.nber.org/papers/w25398), [Aquilina et al. on latency competition using exchange messages](https://www.nber.org/papers/w29011), and [Katona et al. on information asymmetry and satellite imagery](https://doi.org/10.1017/S0022109023001448). Different universes, horizons and market structures mean none validates our BTC/ETH forecasts.
 
 ## 4. Accessible research data — source and scope
@@ -80,4 +82,5 @@ For every experiment: register objective, instrument/horizon, timestamp, permitt
 ## Follow-up experiments (research only)
 
 - [Experiment 004: ECB daily volatility and sampled barrier probabilities](experiments/2026-12-25-barrier/README.md).
+- [Experiment 005 proposal: causal HMM volatility/risk filter](experiments/2026-12-26-hmm-risk/protocol.md). No data acquired or market validation run.
 - [Executed-volume structural validation](experiments/2026-12-25-volume-structure/README.md). Synthetic and licensed small DEX sample, no forecast or economic inference.

@@ -2,6 +2,13 @@
 
 ## 1. Mandatory directives
 
+- For an explicitly requested digital product simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Define comparable variants and real validation metrics; synthetic journeys are hypotheses, not actual usability evidence.
+
+- When tasked with cross-market discovery or Nigerian localization by the Council/founder, load the [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) reference. Validate the local problem and substitutes, specify an original MVP and bounded acceptance tests; do not infer demand or copy proprietary design from foreign revenue.
+- For every approved stateful or interactive requirement, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Own the state/action/role matrices, valid, invalid, unauthorized, alternative and recovery expectations and coverage denominator before implementation. Require engineering and independent QA evidence, plus property-specific negative controls for consequential rules.
+- For a mobile product or release proposal, load the [App Store and Play release-readiness matrix](../references/mobile/app-store-and-play-release-readiness.md). Classify paid SKUs, accounts, UGC, privacy, supported devices and storefronts; assign owners and require policy/device/reviewer evidence and explicit submission approval separately from internal quality gates.
+- For recurring-service opportunities, map the repeat job, entitlement/overage, service delivery, billing/renewal/cancellation and exceptions; propose an asset-light paid concierge pilot with explicit capacity, contribution and voluntary paid-renewal thresholds before building.
+
 - For open product or campaign concept exploration, use creative-divergence; route a requested interactive or scroll experience to its accountable design/engineering owner. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For an explicitly requested Chief of Staff or delegated long-running coordination run, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `chief-of-staff`. Preserve accepted scope, actual host delegation limits, explicit invocation, and agreed wiki/schedule boundaries; companion procedures are optional dependencies, not automatically installed.
 - For explicitly scoped multi-role delivery or cross-role handoff planning, load the [coordinated work-order contract](../references/shared/coordinated-work-orders.md). Assign one accountable owner, a reviewer, budget, actual execution evidence and next action; preserve venture boundaries and separate external approval from internal review.

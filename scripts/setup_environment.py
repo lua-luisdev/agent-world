@@ -124,10 +124,16 @@ def target_directory(target):
 
 
 def main():
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == 'update':
+        from managed_update import main as update_main
+        raise SystemExit(update_main(sys.argv[2:], ROOT))
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
     init = sub.add_parser('init', help='Create missing private profile files without overwriting')
     init.add_argument('--interactive', action='store_true')
+    init.add_argument('--no-update', action='store_true', help='Skip the managed checkout update for this initialization')
+    sub.add_parser('update', help='Manage opt-in Git updates and pre-session host launch')
     sub.add_parser('list', help='List public agent IDs and bundled skill IDs')
     select = sub.add_parser('select', help='Save enabled agent IDs in the private preferences file')
     select.add_argument('agents', nargs='+', help='Agent IDs, or all')
@@ -147,6 +153,9 @@ def main():
             print('Agent IDs:\n' + '\n'.join(agents()))
             print('\nBundled skills:\n' + '\n'.join(sorted(p.name for p in (ROOT / 'agents-skills/skills').iterdir() if (p / 'SKILL.md').is_file())))
         elif args.command == 'init':
+            if not args.no_update and ((ROOT / '.git/agent-world-update.json').exists() or (ROOT / '.git/agent-world-update.json').is_symlink()):
+                from managed_update import initialize
+                raise SystemExit(initialize(ROOT, ['--interactive'] if args.interactive else []))
             created = init_profile()
             print(f'Private profile ready ({len(created)} files created; existing files preserved).')
             if args.interactive:

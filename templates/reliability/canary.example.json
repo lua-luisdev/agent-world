@@ -1,0 +1,11 @@
+{
+  "integrity_breach": false,
+  "telemetry_fresh": true,
+  "cohorts_comparable": true,
+  "dwell_complete": true,
+  "minimum_requests_per_cohort": 100,
+  "max_candidate_error_bps": 200,
+  "max_excess_error_bps": 100,
+  "candidate": {"requests": 200, "errors": 4},
+  "control": {"requests": 100, "errors": 1}
+}

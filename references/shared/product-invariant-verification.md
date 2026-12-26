@@ -47,7 +47,7 @@ Write a compact state-by-action matrix and a state-by-role/ownership matrix; com
 
 For UI, verify meaningful results through the actual user entry point and APIs on supported web/mobile surfaces. Do not equate a button being hidden or disabled with server authorization. Check rejected/unauthorized/stale requests leave authoritative protected state and effects unchanged; test stale navigation/session replies cannot surface another principal's data or regress a newer valid view. Include cancellation/back/refresh/resume and retry after a failure (both before and after any authoritative effect). Check correct feedback and recovery choices; preserve deterministic fixture scenarios, accessibility and layout contracts.
 
-For common real-use regressions and optional polish patterns, select applicable cases from [interaction polish and resilience](interaction-polish-and-resilience.md). Include relevant combinations in the same coverage matrix; do not mandate optional patterns in unrelated workflows.
+For common real-use regressions and optional polish patterns, select applicable cases from [interaction polish and resilience](interaction-polish-and-resilience.md). Include relevant combinations in the same coverage matrix; do not mandate optional patterns in unrelated workflows. For forms, use the MF cases and record field/control classes, supported device and modality, expected/observed behavior and privacy-safe evidence, with actual device/assistive-technology gaps identified rather than waived by a synthetic model.
 
 ### Release coverage and QA gates
 

@@ -35,11 +35,14 @@ Include navigation/deep links/back/refresh/account changes and native lifecycle 
 | Invalid / unauthorized role-state-action checks | | | | |
 | Boundary input classes and controls | | | | |
 | Applicable [interaction resilience/polish](../../references/shared/interaction-polish-and-resilience.md) cases and supported platforms | | | | |
+| Applicable mobile form MF cases × field/control classes × supported representative platform/modality | | | | |
 | Alternate / failure / recovery and terminal paths | | | | |
 | Navigation / asynchronous / concurrency schedules | | | | |
 | Cross-persona actual-system journeys | | | | |
 
 Record exact model/sequence bounds, factor definitions and strategy (full bounded enumeration, covering array, property generation with seed, or deterministic examples). A sample/pairwise matrix is not exhaustive. Mark required unverified cases blocked; get explicit approval for disposition and preserve the gap.
+
+For form journeys, copy the [mobile form cases and evidence requirements](../../references/shared/interaction-polish-and-resilience.md) into the applicable coverage inventory. Record target revision, field/control identifier, fixture category, platform/OS/browser/device version, input modality and layout state, expected and observed assertion, artifact or test command, disposition and owner. Redact evidence; note simulated vs actual device/assistive-technology execution and mark required missing evidence unverified.
 
 ## Verification results (separate records)
 

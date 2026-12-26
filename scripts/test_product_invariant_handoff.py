@@ -20,6 +20,25 @@ class TestProductInvariantHandoff(unittest.TestCase):
         for index in ("AGENTS.md", "PROJECT_INDEX.md"):
             self.assertIn(REF, (ROOT / index).read_text())
 
+    def test_mobile_form_case_routing_and_evidence(self):
+        # Static documentation regression only, not mobile application evidence.
+        route = "references/shared/interaction-polish-and-resilience.md"
+        for role in ("flutter", "frontend_engineer", "nextjs", "qa_test_engineer",
+                     "react_native", "ui_ux_designer"):
+            with self.subTest(role=role):
+                text = (ROOT / "agents" / f"{role}_agent_md.md").read_text()
+                self.assertIn(f"../{route}", text)
+        guide = (ROOT / route).read_text()
+        for number in range(1, 7):
+            self.assertEqual(guide.count(f"| MF-{number:02d} "), 1)
+        for constraint in ("no real DOB in evidence", "not a WCAG rule",
+                           "user-controlled zoom", "actual touch", "unverified"):
+            self.assertIn(constraint, guide)
+        handoff = (ROOT / "templates/workflows/product-invariant-handoff.md").read_text()
+        self.assertIn(route, handoff)
+        self.assertIn("expected and observed assertion", handoff)
+        self.assertIn("mark required missing evidence unverified", handoff)
+
     def test_clean_model_exhausts_scope_and_restores(self):
         first = explore()
         self.assertEqual(first["status"], "bounded_model_pass")

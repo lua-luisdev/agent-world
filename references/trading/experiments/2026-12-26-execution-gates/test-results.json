@@ -1,0 +1,1045 @@
+{
+  "phase": "test",
+  "source": "ECB reference rates (modified into hypothetical return proxies)",
+  "manifest": [
+    {
+      "asset": "USD",
+      "period": [
+        "2010-01-01",
+        "2018-12-31"
+      ],
+      "rows": 2304,
+      "holiday_placeholders": 9,
+      "sha256": "c5875d7cce923716966f025b6d3869fb0537e68c5826a44793fb4b21afd2f91b"
+    },
+    {
+      "asset": "USD",
+      "period": [
+        "2022-01-01",
+        "2025-12-31"
+      ],
+      "rows": 1023,
+      "holiday_placeholders": 0,
+      "sha256": "e4642be2c8582098105641e0020e05ceec10ad6c9164238977fa3ab5f6be04e6"
+    },
+    {
+      "asset": "GBP",
+      "period": [
+        "2010-01-01",
+        "2018-12-31"
+      ],
+      "rows": 2304,
+      "holiday_placeholders": 9,
+      "sha256": "651dda73ead4a53238f024d1e3432b008796888999efd0277da47429440f2411"
+    },
+    {
+      "asset": "GBP",
+      "period": [
+        "2022-01-01",
+        "2025-12-31"
+      ],
+      "rows": 1023,
+      "holiday_placeholders": 0,
+      "sha256": "e05026be40d742278cbebdcd43fb3b0a97ce0ee9c2773e324a834a931690f92c"
+    },
+    {
+      "asset": "JPY",
+      "period": [
+        "2010-01-01",
+        "2018-12-31"
+      ],
+      "rows": 2304,
+      "holiday_placeholders": 9,
+      "sha256": "1c0f6f61e3ce08f547ea2f32c2e63c03e6b028df69fab2e6aad96116a570f688"
+    },
+    {
+      "asset": "JPY",
+      "period": [
+        "2022-01-01",
+        "2025-12-31"
+      ],
+      "rows": 1023,
+      "holiday_placeholders": 0,
+      "sha256": "bed44fd6860dd49f4b97a3c4af4b2c5a27906929350ff4c59f89fa63b8456488"
+    }
+  ],
+  "matched_origins_per_asset": 200,
+  "combined": {
+    "brier": 0.24970272086548267,
+    "confidence_90_count": 0,
+    "0": {
+      "baseline": {
+        "eligible": 600,
+        "accepted": 600,
+        "coverage": 1.0,
+        "immediate_accuracy": 0.48333333333333334,
+        "delayed_accuracy": 0.49166666666666664,
+        "gross_bps_per_accepted": -4.192797695694077,
+        "net_bps_per_accepted": -4.192797695694077,
+        "net_bps_per_opportunity": -4.192797695694077,
+        "immediate_bps_per_accepted": -4.643395959286729,
+        "net_positive_fraction": 0.49166666666666664
+      },
+      "confidence": {
+        "eligible": 600,
+        "accepted": 15,
+        "coverage": 0.025,
+        "immediate_accuracy": 0.4,
+        "delayed_accuracy": 0.4666666666666667,
+        "gross_bps_per_accepted": -28.80342961829808,
+        "net_bps_per_accepted": -28.80342961829808,
+        "net_bps_per_opportunity": -0.720085740457452,
+        "immediate_bps_per_accepted": -36.97463151587522,
+        "net_positive_fraction": 0.4666666666666667
+      },
+      "lifetime": {
+        "eligible": 600,
+        "accepted": 14,
+        "coverage": 0.023333333333333334,
+        "immediate_accuracy": 0.42857142857142855,
+        "delayed_accuracy": 0.5,
+        "gross_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_opportunity": -0.674466917033069,
+        "immediate_bps_per_accepted": -37.9868047774034,
+        "net_positive_fraction": 0.5
+      },
+      "value": {
+        "eligible": 600,
+        "accepted": 14,
+        "coverage": 0.023333333333333334,
+        "immediate_accuracy": 0.42857142857142855,
+        "delayed_accuracy": 0.5,
+        "gross_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_opportunity": -0.674466917033069,
+        "immediate_bps_per_accepted": -37.9868047774034,
+        "net_positive_fraction": 0.5
+      },
+      "reason_counts": {
+        "confidence": 585,
+        "decay": 1,
+        "pass": 14
+      }
+    },
+    "5": {
+      "baseline": {
+        "eligible": 600,
+        "accepted": 600,
+        "coverage": 1.0,
+        "immediate_accuracy": 0.48333333333333334,
+        "delayed_accuracy": 0.49166666666666664,
+        "gross_bps_per_accepted": -4.192797695694077,
+        "net_bps_per_accepted": -9.192797695694077,
+        "net_bps_per_opportunity": -9.192797695694077,
+        "immediate_bps_per_accepted": -4.643395959286729,
+        "net_positive_fraction": 0.465
+      },
+      "confidence": {
+        "eligible": 600,
+        "accepted": 15,
+        "coverage": 0.025,
+        "immediate_accuracy": 0.4,
+        "delayed_accuracy": 0.4666666666666667,
+        "gross_bps_per_accepted": -28.80342961829808,
+        "net_bps_per_accepted": -33.803429618298075,
+        "net_bps_per_opportunity": -0.845085740457452,
+        "immediate_bps_per_accepted": -36.97463151587522,
+        "net_positive_fraction": 0.4
+      },
+      "lifetime": {
+        "eligible": 600,
+        "accepted": 14,
+        "coverage": 0.023333333333333334,
+        "immediate_accuracy": 0.42857142857142855,
+        "delayed_accuracy": 0.5,
+        "gross_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_accepted": -33.90572501570296,
+        "net_bps_per_opportunity": -0.7911335836997357,
+        "immediate_bps_per_accepted": -37.9868047774034,
+        "net_positive_fraction": 0.42857142857142855
+      },
+      "value": {
+        "eligible": 600,
+        "accepted": 14,
+        "coverage": 0.023333333333333334,
+        "immediate_accuracy": 0.42857142857142855,
+        "delayed_accuracy": 0.5,
+        "gross_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_accepted": -33.90572501570296,
+        "net_bps_per_opportunity": -0.7911335836997357,
+        "immediate_bps_per_accepted": -37.9868047774034,
+        "net_positive_fraction": 0.42857142857142855
+      },
+      "reason_counts": {
+        "confidence": 585,
+        "decay": 1,
+        "pass": 14
+      }
+    },
+    "10": {
+      "baseline": {
+        "eligible": 600,
+        "accepted": 600,
+        "coverage": 1.0,
+        "immediate_accuracy": 0.48333333333333334,
+        "delayed_accuracy": 0.49166666666666664,
+        "gross_bps_per_accepted": -4.192797695694077,
+        "net_bps_per_accepted": -14.192797695694077,
+        "net_bps_per_opportunity": -14.192797695694077,
+        "immediate_bps_per_accepted": -4.643395959286729,
+        "net_positive_fraction": 0.43166666666666664
+      },
+      "confidence": {
+        "eligible": 600,
+        "accepted": 15,
+        "coverage": 0.025,
+        "immediate_accuracy": 0.4,
+        "delayed_accuracy": 0.4666666666666667,
+        "gross_bps_per_accepted": -28.80342961829808,
+        "net_bps_per_accepted": -38.803429618298075,
+        "net_bps_per_opportunity": -0.9700857404574519,
+        "immediate_bps_per_accepted": -36.97463151587522,
+        "net_positive_fraction": 0.4
+      },
+      "lifetime": {
+        "eligible": 600,
+        "accepted": 14,
+        "coverage": 0.023333333333333334,
+        "immediate_accuracy": 0.42857142857142855,
+        "delayed_accuracy": 0.5,
+        "gross_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_accepted": -38.905725015702956,
+        "net_bps_per_opportunity": -0.9078002503664023,
+        "immediate_bps_per_accepted": -37.9868047774034,
+        "net_positive_fraction": 0.42857142857142855
+      },
+      "value": {
+        "eligible": 600,
+        "accepted": 1,
+        "coverage": 0.0016666666666666668,
+        "immediate_accuracy": 1.0,
+        "delayed_accuracy": 1.0,
+        "gross_bps_per_accepted": 29.300625786557703,
+        "net_bps_per_accepted": 19.300625786557703,
+        "net_bps_per_opportunity": 0.03216770964426284,
+        "immediate_bps_per_accepted": 57.08429703805609,
+        "net_positive_fraction": 1.0
+      },
+      "reason_counts": {
+        "confidence": 585,
+        "decay": 1,
+        "net_value": 13,
+        "pass": 1
+      },
+      "intervals": {
+        "4": {
+          "vs_no_trade": [
+            0.0,
+            0.0965031289327885
+          ],
+          "vs_baseline": [
+            5.864065829829204,
+            22.77296710437986
+          ]
+        },
+        "12": {
+          "vs_no_trade": [
+            0.0,
+            0.0965031289327885
+          ],
+          "vs_baseline": [
+            6.344544240141444,
+            22.089022810038305
+          ]
+        }
+      }
+    },
+    "20": {
+      "baseline": {
+        "eligible": 600,
+        "accepted": 600,
+        "coverage": 1.0,
+        "immediate_accuracy": 0.48333333333333334,
+        "delayed_accuracy": 0.49166666666666664,
+        "gross_bps_per_accepted": -4.192797695694077,
+        "net_bps_per_accepted": -24.19279769569408,
+        "net_bps_per_opportunity": -24.19279769569408,
+        "immediate_bps_per_accepted": -4.643395959286729,
+        "net_positive_fraction": 0.38
+      },
+      "confidence": {
+        "eligible": 600,
+        "accepted": 15,
+        "coverage": 0.025,
+        "immediate_accuracy": 0.4,
+        "delayed_accuracy": 0.4666666666666667,
+        "gross_bps_per_accepted": -28.80342961829808,
+        "net_bps_per_accepted": -48.803429618298075,
+        "net_bps_per_opportunity": -1.2200857404574519,
+        "immediate_bps_per_accepted": -36.97463151587522,
+        "net_positive_fraction": 0.4
+      },
+      "lifetime": {
+        "eligible": 600,
+        "accepted": 14,
+        "coverage": 0.023333333333333334,
+        "immediate_accuracy": 0.42857142857142855,
+        "delayed_accuracy": 0.5,
+        "gross_bps_per_accepted": -28.90572501570296,
+        "net_bps_per_accepted": -48.905725015702956,
+        "net_bps_per_opportunity": -1.1411335836997356,
+        "immediate_bps_per_accepted": -37.9868047774034,
+        "net_positive_fraction": 0.42857142857142855
+      },
+      "value": {
+        "eligible": 600,
+        "accepted": 1,
+        "coverage": 0.0016666666666666668,
+        "immediate_accuracy": 1.0,
+        "delayed_accuracy": 1.0,
+        "gross_bps_per_accepted": 29.300625786557703,
+        "net_bps_per_accepted": 9.300625786557703,
+        "net_bps_per_opportunity": 0.01550104297759617,
+        "immediate_bps_per_accepted": 57.08429703805609,
+        "net_positive_fraction": 1.0
+      },
+      "reason_counts": {
+        "confidence": 585,
+        "decay": 1,
+        "net_value": 13,
+        "pass": 1
+      }
+    }
+  },
+  "by_asset": {
+    "USD": {
+      "brier": 0.25013016707369984,
+      "confidence_90_count": 0,
+      "0": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.51,
+          "delayed_accuracy": 0.495,
+          "gross_bps_per_accepted": -7.410976879294881,
+          "net_bps_per_accepted": -7.410976879294881,
+          "net_bps_per_opportunity": -7.410976879294881,
+          "immediate_bps_per_accepted": -5.297912618828886,
+          "net_positive_fraction": 0.495
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_opportunity": -2.8293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.3
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_opportunity": -2.8293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.3
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_opportunity": -2.8293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.3
+        },
+        "reason_counts": {
+          "confidence": 190,
+          "pass": 10
+        }
+      },
+      "5": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.51,
+          "delayed_accuracy": 0.495,
+          "gross_bps_per_accepted": -7.410976879294881,
+          "net_bps_per_accepted": -12.41097687929488,
+          "net_bps_per_opportunity": -12.41097687929488,
+          "immediate_bps_per_accepted": -5.297912618828886,
+          "net_positive_fraction": 0.475
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -61.586879651008715,
+          "net_bps_per_opportunity": -3.0793439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -61.586879651008715,
+          "net_bps_per_opportunity": -3.0793439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -61.586879651008715,
+          "net_bps_per_opportunity": -3.0793439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "reason_counts": {
+          "confidence": 190,
+          "pass": 10
+        }
+      },
+      "10": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.51,
+          "delayed_accuracy": 0.495,
+          "gross_bps_per_accepted": -7.410976879294881,
+          "net_bps_per_accepted": -17.410976879294882,
+          "net_bps_per_opportunity": -17.410976879294882,
+          "immediate_bps_per_accepted": -5.297912618828886,
+          "net_positive_fraction": 0.445
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -66.58687965100872,
+          "net_bps_per_opportunity": -3.3293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -66.58687965100872,
+          "net_bps_per_opportunity": -3.3293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "reason_counts": {
+          "confidence": 190,
+          "net_value": 10
+        },
+        "intervals": {
+          "4": {
+            "vs_no_trade": [
+              0.0,
+              0.0
+            ],
+            "vs_baseline": [
+              1.9199130343104778,
+              32.93779539303393
+            ]
+          },
+          "12": {
+            "vs_no_trade": [
+              0.0,
+              0.0
+            ],
+            "vs_baseline": [
+              1.2417784915616632,
+              33.729343101985314
+            ]
+          }
+        }
+      },
+      "20": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.51,
+          "delayed_accuracy": 0.495,
+          "gross_bps_per_accepted": -7.410976879294881,
+          "net_bps_per_accepted": -27.410976879294875,
+          "net_bps_per_opportunity": -27.410976879294875,
+          "immediate_bps_per_accepted": -5.297912618828886,
+          "net_positive_fraction": 0.39
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -76.58687965100872,
+          "net_bps_per_opportunity": -3.8293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 10,
+          "coverage": 0.05,
+          "immediate_accuracy": 0.3,
+          "delayed_accuracy": 0.3,
+          "gross_bps_per_accepted": -56.586879651008715,
+          "net_bps_per_accepted": -76.58687965100872,
+          "net_bps_per_opportunity": -3.8293439825504354,
+          "immediate_bps_per_accepted": -63.74212411400572,
+          "net_positive_fraction": 0.2
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "reason_counts": {
+          "confidence": 190,
+          "net_value": 10
+        }
+      }
+    },
+    "GBP": {
+      "brier": 0.24788651981300625,
+      "confidence_90_count": 0,
+      "0": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.505,
+          "delayed_accuracy": 0.53,
+          "gross_bps_per_accepted": -0.4770258391564772,
+          "net_bps_per_accepted": -0.4770258391564772,
+          "net_bps_per_opportunity": -0.4770258391564772,
+          "immediate_bps_per_accepted": -4.6966952949379985,
+          "net_positive_fraction": 0.53
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 5,
+          "coverage": 0.025,
+          "immediate_accuracy": 0.6,
+          "delayed_accuracy": 0.8,
+          "gross_bps_per_accepted": 26.7634704471232,
+          "net_bps_per_accepted": 26.7634704471232,
+          "net_bps_per_opportunity": 0.66908676117808,
+          "immediate_bps_per_accepted": 16.560353680385788,
+          "net_positive_fraction": 0.8
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 4,
+          "coverage": 0.02,
+          "immediate_accuracy": 0.75,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_opportunity": 0.8059432314512287,
+          "immediate_bps_per_accepted": 26.401493564102395,
+          "net_positive_fraction": 1.0
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 4,
+          "coverage": 0.02,
+          "immediate_accuracy": 0.75,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_opportunity": 0.8059432314512287,
+          "immediate_bps_per_accepted": 26.401493564102395,
+          "net_positive_fraction": 1.0
+        },
+        "reason_counts": {
+          "confidence": 195,
+          "decay": 1,
+          "pass": 4
+        }
+      },
+      "5": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.505,
+          "delayed_accuracy": 0.53,
+          "gross_bps_per_accepted": -0.4770258391564772,
+          "net_bps_per_accepted": -5.477025839156477,
+          "net_bps_per_opportunity": -5.477025839156477,
+          "immediate_bps_per_accepted": -4.6966952949379985,
+          "net_positive_fraction": 0.5
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 5,
+          "coverage": 0.025,
+          "immediate_accuracy": 0.6,
+          "delayed_accuracy": 0.8,
+          "gross_bps_per_accepted": 26.7634704471232,
+          "net_bps_per_accepted": 21.7634704471232,
+          "net_bps_per_opportunity": 0.54408676117808,
+          "immediate_bps_per_accepted": 16.560353680385788,
+          "net_positive_fraction": 0.8
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 4,
+          "coverage": 0.02,
+          "immediate_accuracy": 0.75,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_accepted": 35.297161572561436,
+          "net_bps_per_opportunity": 0.7059432314512287,
+          "immediate_bps_per_accepted": 26.401493564102395,
+          "net_positive_fraction": 1.0
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 4,
+          "coverage": 0.02,
+          "immediate_accuracy": 0.75,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_accepted": 35.297161572561436,
+          "net_bps_per_opportunity": 0.7059432314512287,
+          "immediate_bps_per_accepted": 26.401493564102395,
+          "net_positive_fraction": 1.0
+        },
+        "reason_counts": {
+          "confidence": 195,
+          "decay": 1,
+          "pass": 4
+        }
+      },
+      "10": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.505,
+          "delayed_accuracy": 0.53,
+          "gross_bps_per_accepted": -0.4770258391564772,
+          "net_bps_per_accepted": -10.477025839156477,
+          "net_bps_per_opportunity": -10.477025839156477,
+          "immediate_bps_per_accepted": -4.6966952949379985,
+          "net_positive_fraction": 0.455
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 5,
+          "coverage": 0.025,
+          "immediate_accuracy": 0.6,
+          "delayed_accuracy": 0.8,
+          "gross_bps_per_accepted": 26.7634704471232,
+          "net_bps_per_accepted": 16.7634704471232,
+          "net_bps_per_opportunity": 0.41908676117807997,
+          "immediate_bps_per_accepted": 16.560353680385788,
+          "net_positive_fraction": 0.8
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 4,
+          "coverage": 0.02,
+          "immediate_accuracy": 0.75,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_accepted": 30.297161572561436,
+          "net_bps_per_opportunity": 0.6059432314512287,
+          "immediate_bps_per_accepted": 26.401493564102395,
+          "net_positive_fraction": 1.0
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 1,
+          "coverage": 0.005,
+          "immediate_accuracy": 1.0,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 29.300625786557703,
+          "net_bps_per_accepted": 19.300625786557703,
+          "net_bps_per_opportunity": 0.0965031289327885,
+          "immediate_bps_per_accepted": 57.08429703805609,
+          "net_positive_fraction": 1.0
+        },
+        "reason_counts": {
+          "confidence": 195,
+          "decay": 1,
+          "net_value": 3,
+          "pass": 1
+        },
+        "intervals": {
+          "4": {
+            "vs_no_trade": [
+              0.0,
+              0.2895093867983655
+            ],
+            "vs_baseline": [
+              0.8058904362222993,
+              20.431115736649623
+            ]
+          },
+          "12": {
+            "vs_no_trade": [
+              0.0,
+              0.2895093867983655
+            ],
+            "vs_baseline": [
+              1.274516792357847,
+              21.32786235051574
+            ]
+          }
+        }
+      },
+      "20": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.505,
+          "delayed_accuracy": 0.53,
+          "gross_bps_per_accepted": -0.4770258391564772,
+          "net_bps_per_accepted": -20.47702583915648,
+          "net_bps_per_opportunity": -20.47702583915648,
+          "immediate_bps_per_accepted": -4.6966952949379985,
+          "net_positive_fraction": 0.385
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 5,
+          "coverage": 0.025,
+          "immediate_accuracy": 0.6,
+          "delayed_accuracy": 0.8,
+          "gross_bps_per_accepted": 26.7634704471232,
+          "net_bps_per_accepted": 6.7634704471232,
+          "net_bps_per_opportunity": 0.16908676117808,
+          "immediate_bps_per_accepted": 16.560353680385788,
+          "net_positive_fraction": 0.8
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 4,
+          "coverage": 0.02,
+          "immediate_accuracy": 0.75,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 40.297161572561436,
+          "net_bps_per_accepted": 20.297161572561436,
+          "net_bps_per_opportunity": 0.40594323145122874,
+          "immediate_bps_per_accepted": 26.401493564102395,
+          "net_positive_fraction": 1.0
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 1,
+          "coverage": 0.005,
+          "immediate_accuracy": 1.0,
+          "delayed_accuracy": 1.0,
+          "gross_bps_per_accepted": 29.300625786557703,
+          "net_bps_per_accepted": 9.300625786557703,
+          "net_bps_per_opportunity": 0.04650312893278851,
+          "immediate_bps_per_accepted": 57.08429703805609,
+          "net_positive_fraction": 1.0
+        },
+        "reason_counts": {
+          "confidence": 195,
+          "decay": 1,
+          "net_value": 3,
+          "pass": 1
+        }
+      }
+    },
+    "JPY": {
+      "brier": 0.25109147570974194,
+      "confidence_90_count": 0,
+      "0": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.435,
+          "delayed_accuracy": 0.45,
+          "gross_bps_per_accepted": -4.69039036863087,
+          "net_bps_per_accepted": -4.69039036863087,
+          "net_bps_per_opportunity": -4.69039036863087,
+          "immediate_bps_per_accepted": -3.9355799640933036,
+          "net_positive_fraction": 0.45
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "reason_counts": {
+          "confidence": 200
+        }
+      },
+      "5": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.435,
+          "delayed_accuracy": 0.45,
+          "gross_bps_per_accepted": -4.69039036863087,
+          "net_bps_per_accepted": -9.690390368630869,
+          "net_bps_per_opportunity": -9.690390368630869,
+          "immediate_bps_per_accepted": -3.9355799640933036,
+          "net_positive_fraction": 0.42
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "reason_counts": {
+          "confidence": 200
+        }
+      },
+      "10": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.435,
+          "delayed_accuracy": 0.45,
+          "gross_bps_per_accepted": -4.69039036863087,
+          "net_bps_per_accepted": -14.690390368630869,
+          "net_bps_per_opportunity": -14.690390368630869,
+          "immediate_bps_per_accepted": -3.9355799640933036,
+          "net_positive_fraction": 0.395
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "reason_counts": {
+          "confidence": 200
+        },
+        "intervals": {
+          "4": {
+            "vs_no_trade": [
+              0.0,
+              0.0
+            ],
+            "vs_baseline": [
+              -3.2277127622999444,
+              31.51043387956976
+            ]
+          },
+          "12": {
+            "vs_no_trade": [
+              0.0,
+              0.0
+            ],
+            "vs_baseline": [
+              -1.1502642329239254,
+              30.46307087290283
+            ]
+          }
+        }
+      },
+      "20": {
+        "baseline": {
+          "eligible": 200,
+          "accepted": 200,
+          "coverage": 1.0,
+          "immediate_accuracy": 0.435,
+          "delayed_accuracy": 0.45,
+          "gross_bps_per_accepted": -4.69039036863087,
+          "net_bps_per_accepted": -24.69039036863087,
+          "net_bps_per_opportunity": -24.69039036863087,
+          "immediate_bps_per_accepted": -3.9355799640933036,
+          "net_positive_fraction": 0.365
+        },
+        "confidence": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "lifetime": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "value": {
+          "eligible": 200,
+          "accepted": 0,
+          "coverage": 0.0,
+          "immediate_accuracy": null,
+          "delayed_accuracy": null,
+          "gross_bps_per_accepted": null,
+          "net_bps_per_accepted": null,
+          "net_bps_per_opportunity": 0.0,
+          "immediate_bps_per_accepted": null,
+          "net_positive_fraction": null
+        },
+        "reason_counts": {
+          "confidence": 200
+        }
+      }
+    }
+  }
+}

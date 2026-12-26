@@ -84,3 +84,7 @@ For every experiment: register objective, instrument/horizon, timestamp, permitt
 - [Experiment 004: ECB daily volatility and sampled barrier probabilities](experiments/2026-12-25-barrier/README.md).
 - [Experiment 005 proposal: causal HMM volatility/risk filter](experiments/2026-12-26-hmm-risk/protocol.md). No data acquired or market validation run.
 - [Executed-volume structural validation](experiments/2026-12-25-volume-structure/README.md). Synthetic and licensed small DEX sample, no forecast or economic inference.
+
+## 2026-12-26 addendum — next-trade token model versus actual economics
+
+[ThatOneQuant: 36 million trades](https://www.tiktok.com/@thatonequant/video/7723165003569777933) describes a sequence model predicting the next aggressor side; the reported 77% correct side and zero profitable simulated days across 62 illustrate latency and cost, not independently verified results. This is an additional reviewed clip beyond the 141 prior records. The [execution-aware filter and Experiment 006](experiments/2026-12-26-execution-gates/README.md) test the gate logic and a distinct historical daily FX reference-rate proxy, not a replication of the creator or confirmation of a tradable edge.

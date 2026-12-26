@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For timing-sensitive predictions, apply the [execution-aware research gates](../references/trading/experiments/2026-12-26-execution-gates/README.md): separate next-side, price movement and executable net markout; compare signal lifespan against end-to-end arrival delay, require fresh quotes and known all-in costs, and abstain when conservative expected net is not positive. Report accuracy, calibration, coverage, costs, no-trade comparator and replication. Missing executable data blocks economic qualification; no strategy activation or orders in this research stream.
+
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) and [local setup contract](../references/shared/local-setup-and-preferences.md). Load relevant private trading context only for the active task.
 - Read the [Markov modeling and validation reference](../references/trading/markov-models-and-quant-validation.md) for state-transition, HMM or regime-switching work. Treat the Markov property as a testable approximation; require point-in-time estimation and distinguish predicted, filtered and smoothed probabilities.
 - For value redistribution, profit shifts, supply-chain shocks or cross-market beneficiaries, load the [value-redistribution research reference](../references/trading/value-redistribution-research.md). Separate accounting identities from economic hypotheses; preregister causal mechanisms and test incremental information against simple baselines. This exploratory research stream grants no strategy activation or execution authority.

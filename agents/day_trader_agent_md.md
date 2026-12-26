@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For forward-entry research, use the [scheduled lead and hold-horizon protocol](../references/trading/experiments/2026-12-26-forward-entry/protocol.md). Forecast the return after the planned future entry from an immutable earlier origin; revalidate cheaply at the entry window with then-available data and abstain when invalidated. Keep the earlier forecast separate from any update, include no-trade and immediate-origin benchmarks, and never infer an economic edge from a longer lead alone.
+
 - For timing-sensitive predictions, apply the [execution-aware research gates](../references/trading/experiments/2026-12-26-execution-gates/README.md): separate next-side, price movement and executable net markout; compare signal lifespan against end-to-end arrival delay, require fresh quotes and known all-in costs, and abstain when conservative expected net is not positive. Report accuracy, calibration, coverage, costs, no-trade comparator and replication. Missing executable data blocks economic qualification; no strategy activation or orders in this research stream.
 
 - For Markov principles, transition probabilities, HMMs or regime-switching setups, load the [Markov modeling reference](../references/trading/markov-models-and-quant-validation.md). Treat the assumption as conditional and testable; use point-in-time probabilities and require qualified net trading evidence before acting on a regime. Route model design and qualification to the [Quant Trader](quant_trader_agent_md.md).

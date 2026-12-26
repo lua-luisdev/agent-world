@@ -59,3 +59,5 @@ Run named workflow commands only when the environment exposes them. Otherwise us
 ## Deployment and production readiness
 
 For release planning, production-risk changes, a deployment readiness review, post-release verification or incident recovery, load the [production reliability and release evidence contract](production-reliability-and-release-evidence.md). This applies to engineering (including the CTO seat), QA and Product/PM; keep it proportional to the actual risk. Passing development tests alone does not establish operational readiness. Separate pre-deployment recommendation, actual authorized rollout and observed post-deployment closure. No release record or simulated review grants authority to deploy, change flags, replay queues or touch production data.
+
+For a new or materially changed public-facing product, integration, or cost-bearing feature, load the [cross-functional prelaunch risk checks](prelaunch-risk-checks.md) where relevant. Engineering and QA verify actual controls; Security, Legal and Product/PM resolve their applicable findings. A legal or security reference is not itself evidence or permission to test externally.

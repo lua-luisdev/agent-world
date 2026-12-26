@@ -9,6 +9,7 @@ Use only applicable rows; an unresolved required check is a blocker. Every resul
 | Gate | PASS / FAIL / BLOCKED / NOT RUN / NOT APPLICABLE | Observed artifact, command, query/window or concrete reason | Owner / next action |
 |---|---|---|---|
 | Candidate provenance, project functional/security/legal QA | | | |
+| Applicable cross-functional prelaunch risk controls (evidence IDs, owner and gap) | | | |
 | Correct target/config; real runtime, isolated rehearsal | | | |
 | Stateful version coexistence and migration/backfill | | | |
 | Restore, rollback or forward correction incl. new writes | | | |

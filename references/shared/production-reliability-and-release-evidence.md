@@ -23,6 +23,8 @@ Use a project-owned release packet, not private data in Agent World. The [copyab
 - Plan a flag only if useful: owner, safe default on evaluation failure, intended cohort and expiry/removal, behavior with stale config and both flag states, dependent workers and permissions. Disabling a flag is not a rollback of committed data or a security boundary.
 - Plan a bounded rollout with named hold, expand, and stop criteria, sample/dwell windows, comparison cohort, escalation owner and safe mitigation per failure. If canary infrastructure is unavailable, choose a documented small blast radius or maintenance window, direct verification, and a rehearsed recovery path; disclose limitations.
 
+For public-facing or cost-bearing features, apply the relevant [cross-functional prelaunch risk checks](prelaunch-risk-checks.md) and record the results in the same release packet.
+
 ## 3. User-facing signals and rollout gate
 
 Define meaningful service-level indicators (SLIs) and agreed objectives per critical journey: successful eligible operations/total, end-to-end latency, freshness/backlog and correctness. Tag by release/environment and bounded dimensions; exclude neither timeouts nor failed user-visible actions simply to make rates look better. If the project has SLOs, calculate error-budget consumption/burn against them and choose alert windows that reflect urgency. Do not invent broad universal availability targets; set acceptable thresholds from scope and baseline before inspecting candidate results, preserving existing project QA gates.

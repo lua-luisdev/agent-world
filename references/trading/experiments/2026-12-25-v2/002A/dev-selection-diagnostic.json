@@ -1,0 +1,27 @@
+{
+  "method": "centered circular moving-block max across four pooled development Brier contrasts; no holdout",
+  "daily_improvement": {
+    "rich_logistic": -0.0009283973918695871,
+    "regime_logistic": -0.0012346248807172397,
+    "boosted": -0.0009360576550099736,
+    "blend": -0.0005779782700709164
+  },
+  "observed_best": -0.0005779782700709164,
+  "bootstrap": [
+    {
+      "block_days": 1,
+      "replicates": 5000,
+      "p_global": 0.9968006398720256
+    },
+    {
+      "block_days": 7,
+      "replicates": 5000,
+      "p_global": 0.9986002799440112
+    },
+    {
+      "block_days": 14,
+      "replicates": 5000,
+      "p_global": 0.9988002399520096
+    }
+  ]
+}

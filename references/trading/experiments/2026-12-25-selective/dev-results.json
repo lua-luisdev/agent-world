@@ -1,0 +1,3451 @@
+{
+  "phase": "dev",
+  "manifest": [
+    {
+      "asset": "BTCUSDT",
+      "month": "2021-12",
+      "rows": 8928,
+      "invalid_closes": 1,
+      "missing": 1,
+      "sha256": "17c2731a870d09d0ea1345b9af40234fae47c947ff373499799169cdfda3b41c"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-01",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "be1f2f943b365b9b00c1be4cbcb7c631990318baf36e7a4d8410ea9dc7bc1cda"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-02",
+      "rows": 8064,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "3cdb10f37876bb53487a5f68bdb00f87a2fa0dba0706133264bfcb5170d35cdd"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-03",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "e980799352cf0447752d97a20704ffdcce18544525743a4d3ec9dc076cc25765"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-04",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "a738199ee22e198fd9e51a7ecbcbd656c11603a530750ba26efa4c13d891ecd6"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-05",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "9e342e114551ef3598fb1bf9d385878861878b9c9c42714eca82e867a9feda81"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-06",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "5d4ef9d9fd134a239daebe1cd9261da7379991503d3093a0848d85c6172c9ab0"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-07",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f55cca50df856fdf179a2193e1bcf4507bc27a296042486e023814c3b21c62c7"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-08",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "d65ea001b11191e31f6637f5893155273fcd02da3b269b9296007fbc1d49513e"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2021-12",
+      "rows": 8928,
+      "invalid_closes": 1,
+      "missing": 1,
+      "sha256": "db0dd70c525f0eb5a2d644ae82a06a106fee0d917e29465c79138ef6488fda00"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-01",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f13baa436610014997db575fd3ae55a37020befd3b5e53ca8dac90f4981ee475"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-02",
+      "rows": 8064,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f1371857dfb25448ad06ba35b4223a6344d56fde3036961fd497e215bed74294"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-03",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "d9ce96e52990ca65357b56577ab044ff9b3667ec8880e21a18ae4cb0452ec394"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-04",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "89bef0dddc196eed5daf8fa10f76911a73c3b193cc34be50e69dcf00dd2a0164"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-05",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "631ca856c4b909bc9c45a033a3f6eba7231fcad80239af8c184503484e1e6f10"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-06",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "b4a00669269b1b9d7dae3f0290c9520969878e59c81d11e45e6290dd22a228a5"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-07",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "fb26b59b4e170622098e74e5978251798cb53b34478221a1df97e078a15b284f"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-08",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f46bbed97b65e2336f58d54459fbfddfcff4711991186f3b0f9de3aea33b1e8e"
+    }
+  ],
+  "cutoffs": {
+    "simple": 0.4207056652382391,
+    "rich": 0.5600679910199429
+  },
+  "metrics": {
+    "pooled": {
+      "n": 1102,
+      "class_counts": {
+        "DOWN": 383,
+        "FLAT": 378,
+        "UP": 341
+      },
+      "models": {
+        "prevalence": {
+          "brier": 0.6621562044021749,
+          "logloss": 1.092074163665415,
+          "accuracy": 0.38021778584392013,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 551,
+              "mean_conf": 0.34821428571428564,
+              "hit_rate": 0.3502722323049002
+            },
+            {
+              "lower": 0.4,
+              "n": 551,
+              "mean_conf": 0.4236111111111111,
+              "hit_rate": 0.4101633393829401
+            }
+          ]
+        },
+        "simple": {
+          "brier": 0.6659355197972978,
+          "logloss": 1.0968940858779308,
+          "accuracy": 0.3584392014519056,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 599,
+              "mean_conf": 0.3658681930583945,
+              "hit_rate": 0.330550918196995
+            },
+            {
+              "lower": 0.4,
+              "n": 486,
+              "mean_conf": 0.43683902518751344,
+              "hit_rate": 0.3868312757201646
+            },
+            {
+              "lower": 0.5,
+              "n": 17,
+              "mean_conf": 0.5241350500952822,
+              "hit_rate": 0.5294117647058824
+            }
+          ],
+          "selections": {
+            "0.6": {
+              "threshold": 0.6,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.7": {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.8": {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.9": {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "dev_top_decile": {
+              "threshold": 0.4207056652382391,
+              "n": 44,
+              "coverage": 0.039927404718693285,
+              "hits": 13,
+              "accuracy": 0.29545454545454547,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.14285714285714285,
+                    0.46875
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.16666666666666666,
+                    0.4444444444444444
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.18518518518518517,
+                    0.42857142857142855
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 1,
+                  "hits": 1,
+                  "accuracy": 1.0
+                },
+                "UP": {
+                  "n": 43,
+                  "hits": 12,
+                  "accuracy": 0.27906976744186046
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.38636363636363635,
+                "simple": 0.29545454545454547,
+                "rich": 0.4318181818181818
+              },
+              "up_only_count": 43,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -1.181179923213523,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -5.879520202058805,
+                        2.5850313460873195
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -5.417041196938578,
+                        1.8251533849745791
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -4.9579412240321625,
+                        1.6303575277363644
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -1.5713795602371163,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -6.337683029574105,
+                        2.187921959243922
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -5.829589063845241,
+                        1.4349153635148222
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -5.449075015322129,
+                        1.2386619654600193
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "rich": {
+          "brier": 0.6653445410623365,
+          "logloss": 1.1025362322425558,
+          "accuracy": 0.4165154264972777,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 246,
+              "mean_conf": 0.3767112638384786,
+              "hit_rate": 0.4146341463414634
+            },
+            {
+              "lower": 0.4,
+              "n": 537,
+              "mean_conf": 0.4440902344179351,
+              "hit_rate": 0.4171322160148976
+            },
+            {
+              "lower": 0.5,
+              "n": 241,
+              "mean_conf": 0.5436436688366769,
+              "hit_rate": 0.4024896265560166
+            },
+            {
+              "lower": 0.6,
+              "n": 68,
+              "mean_conf": 0.6297016200164137,
+              "hit_rate": 0.4852941176470588
+            },
+            {
+              "lower": 0.7,
+              "n": 7,
+              "mean_conf": 0.7360697091207246,
+              "hit_rate": 0.42857142857142855
+            },
+            {
+              "lower": 0.8,
+              "n": 3,
+              "mean_conf": 0.8334770819627831,
+              "hit_rate": 0.0
+            }
+          ],
+          "selections": {
+            "0.6": {
+              "threshold": 0.6,
+              "n": 36,
+              "coverage": 0.032667876588021776,
+              "hits": 12,
+              "accuracy": 0.3333333333333333,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.1777450980392157,
+                    0.5283296337402882
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.17857142857142858,
+                    0.5333333333333333
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.1944220430107527,
+                    0.5454545454545454
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 20,
+                  "hits": 7,
+                  "accuracy": 0.35
+                },
+                "UP": {
+                  "n": 16,
+                  "hits": 5,
+                  "accuracy": 0.3125
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.3333333333333333,
+                "simple": 0.16666666666666666,
+                "rich": 0.3333333333333333
+              },
+              "up_only_count": 16,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.6238982451767087,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.9811375205365622,
+                        1.8954094084905597
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.565695406231743,
+                        1.3799486285443514
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.2602570462709752,
+                        0.8710781816647503
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.7690888077901389,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.192884527272243,
+                        1.7482467747331323
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.755702248388299,
+                        1.2141564005387475
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.423225960397493,
+                        0.7164205364069978
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.7": {
+              "threshold": 0.7,
+              "n": 9,
+              "coverage": 0.008166969147005444,
+              "hits": 3,
+              "accuracy": 0.3333333333333333,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4990
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4945
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4956
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 2,
+                  "hits": 0,
+                  "accuracy": 0.0
+                },
+                "UP": {
+                  "n": 7,
+                  "hits": 3,
+                  "accuracy": 0.42857142857142855
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.4444444444444444,
+                "simple": 0.2222222222222222,
+                "rich": 0.3333333333333333
+              },
+              "up_only_count": 7,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.7003903368719485,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.4999269961368786,
+                        1.0808161005491614
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.820224835760138,
+                        0.5262125006504096
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.5587717565304073,
+                        0.41845384857181817
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.7639112080153243,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.6117033523691204,
+                        1.0256904974306387
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.954963135173605,
+                        0.47615916353595705
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.7008780477857792,
+                        0.3692281737704044
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.8": {
+              "threshold": 0.8,
+              "n": 3,
+              "coverage": 0.0027223230490018148,
+              "hits": 0,
+              "accuracy": 0.0,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.0,
+                    0.0
+                  ],
+                  "valid_replicates": 4299
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.0,
+                    0.0
+                  ],
+                  "valid_replicates": 4306
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.0,
+                    0.0
+                  ],
+                  "valid_replicates": 4002
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 1,
+                  "hits": 0,
+                  "accuracy": 0.0
+                },
+                "UP": {
+                  "n": 2,
+                  "hits": 0,
+                  "accuracy": 0.0
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.0,
+                "simple": 0.0,
+                "rich": 0.0
+              },
+              "up_only_count": 2,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.7374204162108362,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -2.2203204881539387,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.2162835418118405,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.2122612486325086,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.7555692365375151,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -2.274965296897108,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.270828996357295,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.266707709612545,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.9": {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "dev_top_decile": {
+              "threshold": 0.5600679910199429,
+              "n": 63,
+              "coverage": 0.05716878402903811,
+              "hits": 23,
+              "accuracy": 0.36507936507936506,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.25,
+                    0.5
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.25,
+                    0.5
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.24528301886792453,
+                    0.5142857142857142
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 29,
+                  "hits": 10,
+                  "accuracy": 0.3448275862068966
+                },
+                "UP": {
+                  "n": 34,
+                  "hits": 13,
+                  "accuracy": 0.38235294117647056
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.38095238095238093,
+                "simple": 0.2222222222222222,
+                "rich": 0.36507936507936506
+              },
+              "up_only_count": 34,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.8219826861427225,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.10925667226444,
+                        4.613435898825965
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.088652340083642,
+                        5.224030502840903
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -1.7674870125030964,
+                        4.5342085703553945
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.5134527405891834,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.496742720080559,
+                        4.285181568636183
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.3468887051510077,
+                        4.760799097442078
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -1.9956823565327022,
+                        4.01408753082966
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "relative_brier_gain_vs_simple": 0.0008874413774192206,
+      "paired_brier_delta_ci": [
+        {
+          "block_days": 1,
+          "interval": [
+            -0.01194657757050772,
+            0.013793390678746164
+          ],
+          "valid_replicates": 5000
+        },
+        {
+          "block_days": 7,
+          "interval": [
+            -0.012151502005009529,
+            0.015394916934640403
+          ],
+          "valid_replicates": 5000
+        },
+        {
+          "block_days": 14,
+          "interval": [
+            -0.01197055438255279,
+            0.015366741124404823
+          ],
+          "valid_replicates": 5000
+        }
+      ]
+    },
+    "BTCUSDT": {
+      "n": 551,
+      "class_counts": {
+        "DOWN": 177,
+        "FLAT": 226,
+        "UP": 148
+      },
+      "models": {
+        "prevalence": {
+          "brier": 0.6583570274836424,
+          "logloss": 1.0866077714838411,
+          "accuracy": 0.4101633393829401,
+          "reliability": [
+            {
+              "lower": 0.4,
+              "n": 551,
+              "mean_conf": 0.4236111111111111,
+              "hit_rate": 0.4101633393829401
+            }
+          ]
+        },
+        "simple": {
+          "brier": 0.6627153361249826,
+          "logloss": 1.0918698330127907,
+          "accuracy": 0.4029038112522686,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 125,
+              "mean_conf": 0.3856412120440899,
+              "hit_rate": 0.416
+            },
+            {
+              "lower": 0.4,
+              "n": 414,
+              "mean_conf": 0.43820444384233703,
+              "hit_rate": 0.3961352657004831
+            },
+            {
+              "lower": 0.5,
+              "n": 12,
+              "mean_conf": 0.5182538081940228,
+              "hit_rate": 0.5
+            }
+          ],
+          "selections": {
+            "0.6": {
+              "threshold": 0.6,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.7": {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.8": {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.9": {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "dev_top_decile": {
+              "threshold": 0.4207056652382391,
+              "n": 18,
+              "coverage": 0.032667876588021776,
+              "hits": 4,
+              "accuracy": 0.2222222222222222,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.05555555555555555,
+                    0.4166666666666667
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.0625,
+                    0.42857142857142855
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.0625,
+                    0.46153846153846156
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 1,
+                  "hits": 1,
+                  "accuracy": 1.0
+                },
+                "UP": {
+                  "n": 17,
+                  "hits": 3,
+                  "accuracy": 0.17647058823529413
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.4444444444444444,
+                "simple": 0.2222222222222222,
+                "rich": 0.3333333333333333
+              },
+              "up_only_count": 17,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -1.9953432262239212,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -5.753166827990416,
+                        0.40400620720695896
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -5.737057122804601,
+                        0.3962549792110871
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -5.489617990904262,
+                        0.43716278927033003
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -2.30387317177746,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -6.183204094117583,
+                        0.15000286716170297
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -6.173065968631654,
+                        0.15903014761715037
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -5.906647414196471,
+                        0.1940160535737467
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "rich": {
+          "brier": 0.6611503229796375,
+          "logloss": 1.0910774559775434,
+          "accuracy": 0.4319419237749546,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 102,
+              "mean_conf": 0.3769334139491421,
+              "hit_rate": 0.46078431372549017
+            },
+            {
+              "lower": 0.4,
+              "n": 240,
+              "mean_conf": 0.44451817764784124,
+              "hit_rate": 0.4041666666666667
+            },
+            {
+              "lower": 0.5,
+              "n": 148,
+              "mean_conf": 0.5471224086926516,
+              "hit_rate": 0.42567567567567566
+            },
+            {
+              "lower": 0.6,
+              "n": 54,
+              "mean_conf": 0.6310078419455222,
+              "hit_rate": 0.5555555555555556
+            },
+            {
+              "lower": 0.7,
+              "n": 4,
+              "mean_conf": 0.7453450621752663,
+              "hit_rate": 0.25
+            },
+            {
+              "lower": 0.8,
+              "n": 3,
+              "mean_conf": 0.8334770819627831,
+              "hit_rate": 0.0
+            }
+          ],
+          "selections": {
+            "0.6": {
+              "threshold": 0.6,
+              "n": 20,
+              "coverage": 0.036297640653357534,
+              "hits": 7,
+              "accuracy": 0.35,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.16666666666666666,
+                    0.5833333333333334
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.2,
+                    0.6
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.23076923076923078,
+                    0.5833333333333334
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 12,
+                  "hits": 5,
+                  "accuracy": 0.4166666666666667
+                },
+                "UP": {
+                  "n": 8,
+                  "hits": 2,
+                  "accuracy": 0.25
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.2,
+                "simple": 0.2,
+                "rich": 0.35
+              },
+              "up_only_count": 8,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.714925773842635,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.565301596311885,
+                        2.34796243212054
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -4.0558177651922875,
+                        1.927855600660233
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -3.508716029017929,
+                        1.431059828901145
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.860116336456065,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.7871944850914065,
+                        2.2195899365887546
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -4.273961458228642,
+                        1.7565991747742165
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -3.704528876776379,
+                        1.2633824881284357
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.7": {
+              "threshold": 0.7,
+              "n": 6,
+              "coverage": 0.010889292196007259,
+              "hits": 1,
+              "accuracy": 0.16666666666666666,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4916
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4944
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4956
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 2,
+                  "hits": 0,
+                  "accuracy": 0.0
+                },
+                "UP": {
+                  "n": 4,
+                  "hits": 1,
+                  "accuracy": 0.25
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.3333333333333333,
+                "simple": 0.3333333333333333,
+                "rich": 0.16666666666666666
+              },
+              "up_only_count": 4,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -1.1971019961351783,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.424522497265017,
+                        0.7872491434894388
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -4.416507057958378,
+                        0.7901170820813858
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -4.401212360905905,
+                        0.7901170820813858
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -1.2696972774418935,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.54165799271459,
+                        0.7286538964413869
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -4.530845200085317,
+                        0.7299763173060718
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -4.5280239551088055,
+                        0.730009498047767
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.8": {
+              "threshold": 0.8,
+              "n": 3,
+              "coverage": 0.0054446460980036296,
+              "hits": 0,
+              "accuracy": 0.0,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.0,
+                    0.0
+                  ],
+                  "valid_replicates": 4299
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.0,
+                    0.0
+                  ],
+                  "valid_replicates": 4306
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.0,
+                    0.0
+                  ],
+                  "valid_replicates": 4002
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 1,
+                  "hits": 0,
+                  "accuracy": 0.0
+                },
+                "UP": {
+                  "n": 2,
+                  "hits": 0,
+                  "accuracy": 0.0
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.0,
+                "simple": 0.0,
+                "rich": 0.0
+              },
+              "up_only_count": 2,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -1.4748408324216724,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.440640976307877,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -4.432567083623681,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -4.424522497265017,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -1.5111384730750301,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.549930593794216,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -4.54165799271459,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -4.53341541922509,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.9": {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "dev_top_decile": {
+              "threshold": 0.5600679910199429,
+              "n": 27,
+              "coverage": 0.04900181488203267,
+              "hits": 9,
+              "accuracy": 0.3333333333333333,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.19230769230769232,
+                    0.5
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.1875,
+                    0.5294117647058824
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.21428571428571427,
+                    0.47619047619047616
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 13,
+                  "hits": 5,
+                  "accuracy": 0.38461538461538464
+                },
+                "UP": {
+                  "n": 14,
+                  "hits": 4,
+                  "accuracy": 0.2857142857142857
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.25925925925925924,
+                "simple": 0.18518518518518517,
+                "rich": 0.3333333333333333
+              },
+              "up_only_count": 14,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.3861691640967227,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.355510062146579,
+                        2.745547748269613
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -3.2095187239179204,
+                        2.1429498067158184
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.7050245082490942,
+                        1.6070404117676949
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.6402526486702256,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.6423939920382224,
+                        2.4375808532057923
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -3.5087655950173735,
+                        1.8446274017207354
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -3.018238174943592,
+                        1.308529393147289
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "relative_brier_gain_vs_simple": 0.002361516415925817,
+      "paired_brier_delta_ci": [
+        {
+          "block_days": 1,
+          "interval": [
+            -0.014113053028725737,
+            0.017409876137519393
+          ],
+          "valid_replicates": 5000
+        },
+        {
+          "block_days": 7,
+          "interval": [
+            -0.012470597337548765,
+            0.01545439910059833
+          ],
+          "valid_replicates": 5000
+        },
+        {
+          "block_days": 14,
+          "interval": [
+            -0.011625674139164965,
+            0.014792086012849329
+          ],
+          "valid_replicates": 5000
+        }
+      ]
+    },
+    "ETHUSDT": {
+      "n": 551,
+      "class_counts": {
+        "DOWN": 206,
+        "FLAT": 152,
+        "UP": 193
+      },
+      "models": {
+        "prevalence": {
+          "brier": 0.6659553813207074,
+          "logloss": 1.0975405558469893,
+          "accuracy": 0.3502722323049002,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 551,
+              "mean_conf": 0.34821428571428564,
+              "hit_rate": 0.3502722323049002
+            }
+          ]
+        },
+        "simple": {
+          "brier": 0.6691557034696132,
+          "logloss": 1.1019183387430707,
+          "accuracy": 0.3139745916515426,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 474,
+              "mean_conf": 0.36065378931744113,
+              "hit_rate": 0.3080168776371308
+            },
+            {
+              "lower": 0.4,
+              "n": 72,
+              "mean_conf": 0.4289878679222784,
+              "hit_rate": 0.3333333333333333
+            },
+            {
+              "lower": 0.5,
+              "n": 5,
+              "mean_conf": 0.5382500306583045,
+              "hit_rate": 0.6
+            }
+          ],
+          "selections": {
+            "0.6": {
+              "threshold": 0.6,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.7": {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.8": {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.9": {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "dev_top_decile": {
+              "threshold": 0.4207056652382391,
+              "n": 26,
+              "coverage": 0.047186932849364795,
+              "hits": 9,
+              "accuracy": 0.34615384615384615,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.16666666666666666,
+                    0.5416666666666666
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.18744212962962964,
+                    0.5333333333333333
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.20833333333333334,
+                    0.5
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 26,
+                  "hits": 9,
+                  "accuracy": 0.34615384615384615
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.34615384615384615,
+                "simple": 0.34615384615384615,
+                "rich": 0.5
+              },
+              "up_only_count": 26,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.3670166202031248,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -6.506549241754204,
+                        5.58787137076009
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -5.713615937101913,
+                        4.1906235423123235
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -4.974514780287239,
+                        3.916465594142105
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.8388859486967727,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -7.000688392624368,
+                        5.055169001813778
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -6.221116226739367,
+                        3.680506884947637
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -5.526027643099744,
+                        3.369301748416464
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "rich": {
+          "brier": 0.6695387591450356,
+          "logloss": 1.1139950085075683,
+          "accuracy": 0.4010889292196007,
+          "reliability": [
+            {
+              "lower": 0.3,
+              "n": 144,
+              "mean_conf": 0.3765539075100918,
+              "hit_rate": 0.3819444444444444
+            },
+            {
+              "lower": 0.4,
+              "n": 297,
+              "mean_conf": 0.44374442170689987,
+              "hit_rate": 0.4276094276094276
+            },
+            {
+              "lower": 0.5,
+              "n": 93,
+              "mean_conf": 0.5381076097110399,
+              "hit_rate": 0.3655913978494624
+            },
+            {
+              "lower": 0.6,
+              "n": 14,
+              "mean_conf": 0.6246633354327099,
+              "hit_rate": 0.21428571428571427
+            },
+            {
+              "lower": 0.7,
+              "n": 3,
+              "mean_conf": 0.7237025717146688,
+              "hit_rate": 0.6666666666666666
+            }
+          ],
+          "selections": {
+            "0.6": {
+              "threshold": 0.6,
+              "n": 16,
+              "coverage": 0.029038112522686024,
+              "hits": 5,
+              "accuracy": 0.3125,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.0625,
+                    0.6153846153846154
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.05555555555555555,
+                    0.6
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.06666666666666667,
+                    0.6153846153846154
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 8,
+                  "hits": 2,
+                  "accuracy": 0.25
+                },
+                "UP": {
+                  "n": 8,
+                  "hits": 3,
+                  "accuracy": 0.375
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.5,
+                "simple": 0.125,
+                "rich": 0.3125
+              },
+              "up_only_count": 8,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.5328707165107827,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.1626769394121,
+                        2.78203481940052
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.935813407456459,
+                        2.180209680954447
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.7414185176665504,
+                        1.500535944059086
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.6780612791242129,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -4.328790889307916,
+                        2.624192292693715
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -3.0737778013291845,
+                        1.9587606211658268
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.831998227811479,
+                        1.1986628261444683
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.7": {
+              "threshold": 0.7,
+              "n": 3,
+              "coverage": 0.0054446460980036296,
+              "hits": 2,
+              "accuracy": 0.6666666666666666,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 4755
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 3737
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.0,
+                    1.0
+                  ],
+                  "valid_replicates": 3566
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 3,
+                  "hits": 2,
+                  "accuracy": 0.6666666666666666
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.6666666666666666,
+                "simple": 0.0,
+                "rich": 0.6666666666666666
+              },
+              "up_only_count": 3,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": -0.2036786776087189,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -2.715512084462683,
+                        1.905856050939183
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -1.3507158704037594,
+                        0.7434805570466597
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -1.1515785620008565,
+                        0.7407867869124327
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": -0.2581251385887552,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -2.7882340979223876,
+                        1.8162660249998765
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -1.477527464606658,
+                        0.7071169206830235
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -1.2243058347281293,
+                        0.7045549028544618
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.8": {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "0.9": {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "hits": 0,
+              "accuracy": null,
+              "accuracy_ci": null,
+              "directions": {
+                "DOWN": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                },
+                "UP": {
+                  "n": 0,
+                  "hits": 0,
+                  "accuracy": null
+                }
+              },
+              "matched_controls": {
+                "prevalence": null,
+                "simple": null,
+                "rich": null
+              },
+              "up_only_count": 0,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 0.0,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        0.0,
+                        0.0
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            },
+            "dev_top_decile": {
+              "threshold": 0.5600679910199429,
+              "n": 36,
+              "coverage": 0.06533575317604355,
+              "hits": 14,
+              "accuracy": 0.3888888888888889,
+              "accuracy_ci": [
+                {
+                  "block_days": 1,
+                  "interval": [
+                    0.22580645161290322,
+                    0.5806451612903226
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 7,
+                  "interval": [
+                    0.21421703296703298,
+                    0.606087662337662
+                  ],
+                  "valid_replicates": 5000
+                },
+                {
+                  "block_days": 14,
+                  "interval": [
+                    0.19990196078431377,
+                    0.6296296296296297
+                  ],
+                  "valid_replicates": 5000
+                }
+              ],
+              "directions": {
+                "DOWN": {
+                  "n": 16,
+                  "hits": 5,
+                  "accuracy": 0.3125
+                },
+                "UP": {
+                  "n": 20,
+                  "hits": 9,
+                  "accuracy": 0.45
+                }
+              },
+              "matched_controls": {
+                "prevalence": 0.4722222222222222,
+                "simple": 0.25,
+                "rich": 0.3888888888888889
+              },
+              "up_only_count": 20,
+              "mean_net_bp_all_events": {
+                "10": {
+                  "mean": 2.0301345363821675,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.0015951636639433,
+                        8.102691645427477
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.4228575470532925,
+                        9.0619706374712
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.1324569950199135,
+                        8.451539245699703
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                },
+                "20": {
+                  "mean": 1.6671581298485916,
+                  "ci": [
+                    {
+                      "block_days": 1,
+                      "interval": [
+                        -3.3502384253896578,
+                        7.682350728642746
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 7,
+                      "interval": [
+                        -2.6696888750326164,
+                        8.320801362044051
+                      ],
+                      "valid_replicates": 5000
+                    },
+                    {
+                      "block_days": 14,
+                      "interval": [
+                        -2.3425797672282944,
+                        7.737186057145762
+                      ],
+                      "valid_replicates": 5000
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "relative_brier_gain_vs_simple": -0.0005724462534447167,
+      "paired_brier_delta_ci": [
+        {
+          "block_days": 1,
+          "interval": [
+            -0.017656090047880477,
+            0.017348965917281963
+          ],
+          "valid_replicates": 5000
+        },
+        {
+          "block_days": 7,
+          "interval": [
+            -0.018698097782812145,
+            0.019825214737967403
+          ],
+          "valid_replicates": 5000
+        },
+        {
+          "block_days": 14,
+          "interval": [
+            -0.019244356329361792,
+            0.020022728641393355
+          ],
+          "valid_replicates": 5000
+        }
+      ]
+    }
+  }
+}

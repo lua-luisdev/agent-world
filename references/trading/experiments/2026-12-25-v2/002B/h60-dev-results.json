@@ -1,0 +1,1159 @@
+{
+  "horizon_minutes": 60,
+  "phase": "dev",
+  "selected": "blend",
+  "manifest": [
+    {
+      "asset": "BTCUSDT",
+      "month": "2023-12",
+      "rows": 8928,
+      "sha256": "8e3b780eddcff7f19f24f25d799b2affe03113b90457b8caa22a454f065fbf56"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-01",
+      "rows": 8928,
+      "sha256": "a375f811f672ad70de97af533f6e70181647a9e978838b451ac17d5c17313ad8"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-02",
+      "rows": 8352,
+      "sha256": "4bbed105653be96229f6678b3ce3df7366a6ced5aea32285da2bf62ac5f890ed"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-03",
+      "rows": 8928,
+      "sha256": "fd3670210b38640ee9562b7761879fae8cfed3beec7d7313b868cf618ca4c72a"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-04",
+      "rows": 8640,
+      "sha256": "b41c6d2703ee9e4c8167de082dcd363fac39ed176ebe9eacf7f0109e284a5948"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-05",
+      "rows": 8928,
+      "sha256": "3a9c810274f38b18abda912c3446df51cb160c4c0e376655fb7defb1cacf5de2"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-06",
+      "rows": 8640,
+      "sha256": "627dd48125d89759e498d2db2e523166787bda4dd9a64ca56abf9fba235ba71e"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-07",
+      "rows": 8928,
+      "sha256": "7fcfb7aa22c344f0c6bb0a7d2ae2dbfd1a1e597fc80806daa341068dfdab6586"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2024-08",
+      "rows": 8928,
+      "sha256": "4ead243e5f862df551e12815d8ddc4c67da711fda253325c36f83a1ff3ef36d7"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2023-12",
+      "rows": 8928,
+      "sha256": "79f3877894684fc7677abe104a75e1d9517b11a0d03a5fc6a6a7062d18a98dfb"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-01",
+      "rows": 8928,
+      "sha256": "4d7c7993753a610111eaf642595593bc494018c1a6d9c56fd2e4637947b0c706"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-02",
+      "rows": 8352,
+      "sha256": "1d8853dad965a879dfbe1337a34b8dd0f5720ea63d08c111baa6fd80b6d8e3e0"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-03",
+      "rows": 8928,
+      "sha256": "60effd672bfd20e90a660e669ab910a73e1efe15e8da3f03025f886c1311a397"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-04",
+      "rows": 8640,
+      "sha256": "3a1dbd4846d83c1d2c41ad79959aaba7f3ff2eb955d554ec0160b427ba7c29f0"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-05",
+      "rows": 8928,
+      "sha256": "96c249da6af9da772b8f46126ee15fa2335e7f8b384b6f0b92ee5e9eaa4fb187"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-06",
+      "rows": 8640,
+      "sha256": "15bfae49e9b625e93e3ca8279990b0328e813ddf2fe2d1bc0fb5b052a9c3e547"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-07",
+      "rows": 8928,
+      "sha256": "d53523ecc2c405137b0f4f5b1ee38d88b27f340d8a47ff3eb55e331aecefea96"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2024-08",
+      "rows": 8928,
+      "sha256": "8a95cb8a0ed49c9ad09c07d51512edd8449473ef04af6018cf389ee085679ba4"
+    }
+  ],
+  "raw_rows": {
+    "BTCUSDT": 79200,
+    "ETHUSDT": 79200
+  },
+  "metrics": {
+    "pooled": {
+      "prevalence": {
+        "n": 4410,
+        "brier": 0.25013242241872846,
+        "logloss": 0.6934121174250316,
+        "accuracy": 0.500907029478458,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 4410,
+            "mean_p": 0.5108985675048332,
+            "positive_rate": 0.500907029478458
+          }
+        ]
+      },
+      "markov": {
+        "n": 4410,
+        "brier": 0.2495480674140597,
+        "logloss": 0.69224313027959,
+        "accuracy": 0.5242630385487528,
+        "calibration_bins": [
+          {
+            "bin": 4,
+            "n": 2243,
+            "mean_p": 0.48758135927974433,
+            "positive_rate": 0.4770396790013375
+          },
+          {
+            "bin": 5,
+            "n": 2167,
+            "mean_p": 0.5345329435763909,
+            "positive_rate": 0.5256114443931703
+          }
+        ]
+      },
+      "combined": {
+        "n": 4410,
+        "brier": 0.24909754694751784,
+        "logloss": 0.6913561336881823,
+        "accuracy": 0.5294784580498866,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.2840487222342642,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 9,
+            "mean_p": 0.3875654281928492,
+            "positive_rate": 0.3333333333333333
+          },
+          {
+            "bin": 4,
+            "n": 1484,
+            "mean_p": 0.4765395256357635,
+            "positive_rate": 0.45889487870619944
+          },
+          {
+            "bin": 5,
+            "n": 2879,
+            "mean_p": 0.5305128339312959,
+            "positive_rate": 0.5224036123654047
+          },
+          {
+            "bin": 6,
+            "n": 36,
+            "mean_p": 0.6208024478827627,
+            "positive_rate": 0.5833333333333334
+          },
+          {
+            "bin": 7,
+            "n": 1,
+            "mean_p": 0.7089433686158632,
+            "positive_rate": 0.0
+          }
+        ]
+      },
+      "rich_logistic": {
+        "n": 4410,
+        "brier": 0.24878645691910703,
+        "logloss": 0.690806024990543,
+        "accuracy": 0.5331065759637188,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.2849244013969873,
+            "positive_rate": 1.0
+          },
+          {
+            "bin": 3,
+            "n": 73,
+            "mean_p": 0.3774123458395117,
+            "positive_rate": 0.3287671232876712
+          },
+          {
+            "bin": 4,
+            "n": 1474,
+            "mean_p": 0.46917824150886145,
+            "positive_rate": 0.4599728629579376
+          },
+          {
+            "bin": 5,
+            "n": 2667,
+            "mean_p": 0.5375991270198706,
+            "positive_rate": 0.5249343832020997
+          },
+          {
+            "bin": 6,
+            "n": 176,
+            "mean_p": 0.6252066291959802,
+            "positive_rate": 0.5454545454545454
+          },
+          {
+            "bin": 7,
+            "n": 19,
+            "mean_p": 0.7414223052079351,
+            "positive_rate": 0.5263157894736842
+          }
+        ]
+      },
+      "regime_logistic": {
+        "n": 4410,
+        "brier": 0.24906196500041208,
+        "logloss": 0.6913020042038259,
+        "accuracy": 0.5308390022675737,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 6,
+            "mean_p": 0.2737511929246349,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 109,
+            "mean_p": 0.3754731496731883,
+            "positive_rate": 0.3486238532110092
+          },
+          {
+            "bin": 4,
+            "n": 1499,
+            "mean_p": 0.46663121141777725,
+            "positive_rate": 0.46897931954636424
+          },
+          {
+            "bin": 5,
+            "n": 2552,
+            "mean_p": 0.5399382917041213,
+            "positive_rate": 0.52076802507837
+          },
+          {
+            "bin": 6,
+            "n": 220,
+            "mean_p": 0.6250859935873504,
+            "positive_rate": 0.5772727272727273
+          },
+          {
+            "bin": 7,
+            "n": 23,
+            "mean_p": 0.733347914997595,
+            "positive_rate": 0.4782608695652174
+          },
+          {
+            "bin": 8,
+            "n": 1,
+            "mean_p": 0.8058782049731593,
+            "positive_rate": 1.0
+          }
+        ]
+      },
+      "boosted": {
+        "n": 4410,
+        "brier": 0.24908576288576992,
+        "logloss": 0.6913890445071615,
+        "accuracy": 0.5351473922902494,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 8,
+            "mean_p": 0.2842749887625918,
+            "positive_rate": 0.375
+          },
+          {
+            "bin": 3,
+            "n": 173,
+            "mean_p": 0.37035861341593607,
+            "positive_rate": 0.35260115606936415
+          },
+          {
+            "bin": 4,
+            "n": 1486,
+            "mean_p": 0.4628925346723572,
+            "positive_rate": 0.4670255720053836
+          },
+          {
+            "bin": 5,
+            "n": 2331,
+            "mean_p": 0.541558360244429,
+            "positive_rate": 0.5263835263835264
+          },
+          {
+            "bin": 6,
+            "n": 404,
+            "mean_p": 0.6294004935064579,
+            "positive_rate": 0.5420792079207921
+          },
+          {
+            "bin": 7,
+            "n": 8,
+            "mean_p": 0.7122606248354078,
+            "positive_rate": 0.625
+          }
+        ]
+      },
+      "blend": {
+        "n": 4410,
+        "brier": 0.24823877558260551,
+        "logloss": 0.6896356732336304,
+        "accuracy": 0.5340136054421769,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 84,
+            "mean_p": 0.3805837067839362,
+            "positive_rate": 0.2857142857142857
+          },
+          {
+            "bin": 4,
+            "n": 1510,
+            "mean_p": 0.4677788989121361,
+            "positive_rate": 0.46357615894039733
+          },
+          {
+            "bin": 5,
+            "n": 2597,
+            "mean_p": 0.5396526892097013,
+            "positive_rate": 0.5256064690026954
+          },
+          {
+            "bin": 6,
+            "n": 217,
+            "mean_p": 0.6252766250415234,
+            "positive_rate": 0.5529953917050692
+          },
+          {
+            "bin": 7,
+            "n": 2,
+            "mean_p": 0.7253810282139509,
+            "positive_rate": 0.0
+          }
+        ]
+      },
+      "prior_champion": {
+        "n": 4410,
+        "brier": 0.24916198696451786,
+        "logloss": 0.6914774185733867,
+        "accuracy": 0.5287981859410431,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.2840487222342642,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 4,
+            "mean_p": 0.3822293604446585,
+            "positive_rate": 0.25
+          },
+          {
+            "bin": 4,
+            "n": 1786,
+            "mean_p": 0.48187985299124686,
+            "positive_rate": 0.4664053751399776
+          },
+          {
+            "bin": 5,
+            "n": 2605,
+            "mean_p": 0.5317140211011667,
+            "positive_rate": 0.5247600767754319
+          },
+          {
+            "bin": 6,
+            "n": 13,
+            "mean_p": 0.6314166930414884,
+            "positive_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "n": 1,
+            "mean_p": 0.7089433686158632,
+            "positive_rate": 0.0
+          }
+        ]
+      }
+    },
+    "BTCUSDT": {
+      "prevalence": {
+        "n": 2205,
+        "brier": 0.2500846718801623,
+        "logloss": 0.6933165826276537,
+        "accuracy": 0.5024943310657597,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 2205,
+            "mean_p": 0.5103439817460177,
+            "positive_rate": 0.5024943310657597
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "markov": {
+        "n": 2205,
+        "brier": 0.24905668564419817,
+        "logloss": 0.6912595205750998,
+        "accuracy": 0.5337868480725624,
+        "calibration_bins": [
+          {
+            "bin": 4,
+            "n": 1133,
+            "mean_p": 0.4819912264242546,
+            "positive_rate": 0.46954986760812
+          },
+          {
+            "bin": 5,
+            "n": 1072,
+            "mean_p": 0.5390193676579728,
+            "positive_rate": 0.5373134328358209
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "combined": {
+        "n": 2205,
+        "brier": 0.24892780561019812,
+        "logloss": 0.6910169508046904,
+        "accuracy": 0.5351473922902494,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 5,
+            "mean_p": 0.3918342823914018,
+            "positive_rate": 0.4
+          },
+          {
+            "bin": 4,
+            "n": 831,
+            "mean_p": 0.47249494360985145,
+            "positive_rate": 0.457280385078219
+          },
+          {
+            "bin": 5,
+            "n": 1346,
+            "mean_p": 0.5349629911211061,
+            "positive_rate": 0.5297176820208024
+          },
+          {
+            "bin": 6,
+            "n": 23,
+            "mean_p": 0.6148030919234828,
+            "positive_rate": 0.5652173913043478
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 403,
+          "gross": -0.09105406706660779,
+          "net": -0.3927282401789616,
+          "max_drawdown": -0.40161641960462224
+        },
+        "simulation_20bp": {
+          "positions": 403,
+          "gross": -0.09105406706660779,
+          "net": -0.5944423062231361,
+          "max_drawdown": -0.595022032524218
+        }
+      },
+      "rich_logistic": {
+        "n": 2205,
+        "brier": 0.24865654508942142,
+        "logloss": 0.690514255495942,
+        "accuracy": 0.5297052154195011,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.2849244013969873,
+            "positive_rate": 1.0
+          },
+          {
+            "bin": 3,
+            "n": 55,
+            "mean_p": 0.37716404891679606,
+            "positive_rate": 0.36363636363636365
+          },
+          {
+            "bin": 4,
+            "n": 750,
+            "mean_p": 0.4667827919359253,
+            "positive_rate": 0.4693333333333333
+          },
+          {
+            "bin": 5,
+            "n": 1267,
+            "mean_p": 0.5396578815134376,
+            "positive_rate": 0.5272296764009471
+          },
+          {
+            "bin": 6,
+            "n": 122,
+            "mean_p": 0.6221774602330427,
+            "positive_rate": 0.5
+          },
+          {
+            "bin": 7,
+            "n": 10,
+            "mean_p": 0.7412562867209853,
+            "positive_rate": 0.6
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 561,
+          "gross": 0.0033731204529128256,
+          "net": -0.4276052431827855,
+          "max_drawdown": -0.4425521453996968
+        },
+        "simulation_20bp": {
+          "positions": 561,
+          "gross": 0.0033731204529128256,
+          "net": -0.6736492025271772,
+          "max_drawdown": -0.673944146137236
+        }
+      },
+      "regime_logistic": {
+        "n": 2205,
+        "brier": 0.2492557009063479,
+        "logloss": 0.6917112884681325,
+        "accuracy": 0.5333333333333333,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 4,
+            "mean_p": 0.27848238023459165,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 67,
+            "mean_p": 0.3760379638560696,
+            "positive_rate": 0.417910447761194
+          },
+          {
+            "bin": 4,
+            "n": 721,
+            "mean_p": 0.4631123301443534,
+            "positive_rate": 0.463245492371706
+          },
+          {
+            "bin": 5,
+            "n": 1269,
+            "mean_p": 0.5405588396077777,
+            "positive_rate": 0.5263987391646966
+          },
+          {
+            "bin": 6,
+            "n": 129,
+            "mean_p": 0.6263525372175961,
+            "positive_rate": 0.5426356589147286
+          },
+          {
+            "bin": 7,
+            "n": 14,
+            "mean_p": 0.7360543621052477,
+            "positive_rate": 0.5
+          },
+          {
+            "bin": 8,
+            "n": 1,
+            "mean_p": 0.8058782049731593,
+            "positive_rate": 1.0
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 585,
+          "gross": -0.10711201433084505,
+          "net": -0.5027773648869367,
+          "max_drawdown": -0.5202134375756915
+        },
+        "simulation_20bp": {
+          "positions": 585,
+          "gross": -0.10711201433084505,
+          "net": -0.7232739126848156,
+          "max_drawdown": -0.7243358890953835
+        }
+      },
+      "boosted": {
+        "n": 2205,
+        "brier": 0.2489723946126759,
+        "logloss": 0.6911782050885938,
+        "accuracy": 0.5374149659863946,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 7,
+            "mean_p": 0.2854794958032752,
+            "positive_rate": 0.42857142857142855
+          },
+          {
+            "bin": 3,
+            "n": 100,
+            "mean_p": 0.3675800005014899,
+            "positive_rate": 0.37
+          },
+          {
+            "bin": 4,
+            "n": 712,
+            "mean_p": 0.4615672544305874,
+            "positive_rate": 0.4648876404494382
+          },
+          {
+            "bin": 5,
+            "n": 1174,
+            "mean_p": 0.5418520657949379,
+            "positive_rate": 0.5289608177172062
+          },
+          {
+            "bin": 6,
+            "n": 207,
+            "mean_p": 0.6274812788900739,
+            "positive_rate": 0.5458937198067633
+          },
+          {
+            "bin": 7,
+            "n": 5,
+            "mean_p": 0.7106809194087066,
+            "positive_rate": 0.6
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 642,
+          "gross": 0.1472248434540704,
+          "net": -0.3964063445940216,
+          "max_drawdown": -0.4858676246193354
+        },
+        "simulation_20bp": {
+          "positions": 642,
+          "gross": 0.1472248434540704,
+          "net": -0.6826331912375686,
+          "max_drawdown": -0.6826331912375686
+        }
+      },
+      "blend": {
+        "n": 2205,
+        "brier": 0.24810074239181834,
+        "logloss": 0.6893561060108309,
+        "accuracy": 0.5319727891156463,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 63,
+            "mean_p": 0.37891000634174066,
+            "positive_rate": 0.31746031746031744
+          },
+          {
+            "bin": 4,
+            "n": 740,
+            "mean_p": 0.4653198679815795,
+            "positive_rate": 0.47162162162162163
+          },
+          {
+            "bin": 5,
+            "n": 1278,
+            "mean_p": 0.5414292811604433,
+            "positive_rate": 0.528169014084507
+          },
+          {
+            "bin": 6,
+            "n": 124,
+            "mean_p": 0.6243551537295857,
+            "positive_rate": 0.5161290322580645
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 572,
+          "gross": 0.16677637167016868,
+          "net": -0.34157431685550854,
+          "max_drawdown": -0.3969124873841182
+        },
+        "simulation_20bp": {
+          "positions": 572,
+          "gross": 0.16677637167016868,
+          "net": -0.6286554180009272,
+          "max_drawdown": -0.634181550615811
+        }
+      },
+      "prior_champion": {
+        "n": 2205,
+        "brier": 0.24905668564419817,
+        "logloss": 0.6912595205750998,
+        "accuracy": 0.5337868480725624,
+        "calibration_bins": [
+          {
+            "bin": 4,
+            "n": 1133,
+            "mean_p": 0.4819912264242546,
+            "positive_rate": 0.46954986760812
+          },
+          {
+            "bin": 5,
+            "n": 1072,
+            "mean_p": 0.5390193676579728,
+            "positive_rate": 0.5373134328358209
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      }
+    },
+    "ETHUSDT": {
+      "prevalence": {
+        "n": 2205,
+        "brier": 0.2501801729572946,
+        "logloss": 0.6935076522224094,
+        "accuracy": 0.4993197278911565,
+        "calibration_bins": [
+          {
+            "bin": 5,
+            "n": 2205,
+            "mean_p": 0.5114531532636488,
+            "positive_rate": 0.4993197278911565
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "markov": {
+        "n": 2205,
+        "brier": 0.2500394491839212,
+        "logloss": 0.6932267399840801,
+        "accuracy": 0.5147392290249433,
+        "calibration_bins": [
+          {
+            "bin": 4,
+            "n": 1110,
+            "mean_p": 0.4932873237169246,
+            "positive_rate": 0.4846846846846847
+          },
+          {
+            "bin": 5,
+            "n": 1095,
+            "mean_p": 0.5301407548864767,
+            "positive_rate": 0.5141552511415525
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        },
+        "simulation_20bp": {
+          "positions": 0,
+          "gross": 0.0,
+          "net": 0.0,
+          "max_drawdown": 0.0
+        }
+      },
+      "combined": {
+        "n": 2205,
+        "brier": 0.24926728828483757,
+        "logloss": 0.691695316571674,
+        "accuracy": 0.5238095238095238,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.2840487222342642,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 4,
+            "mean_p": 0.3822293604446585,
+            "positive_rate": 0.25
+          },
+          {
+            "bin": 4,
+            "n": 653,
+            "mean_p": 0.4816866124099334,
+            "positive_rate": 0.4609494640122512
+          },
+          {
+            "bin": 5,
+            "n": 1533,
+            "mean_p": 0.5266055204430479,
+            "positive_rate": 0.5159817351598174
+          },
+          {
+            "bin": 6,
+            "n": 13,
+            "mean_p": 0.6314166930414884,
+            "positive_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "n": 1,
+            "mean_p": 0.7089433686158632,
+            "positive_rate": 0.0
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 220,
+          "gross": -0.06020857174768013,
+          "net": -0.2459429316330477,
+          "max_drawdown": -0.3155059060533745
+        },
+        "simulation_20bp": {
+          "positions": 220,
+          "gross": -0.06020857174768013,
+          "net": -0.39510341927646686,
+          "max_drawdown": -0.4093558035216336
+        }
+      },
+      "rich_logistic": {
+        "n": 2205,
+        "brier": 0.24891636874879255,
+        "logloss": 0.691097794485144,
+        "accuracy": 0.5365079365079365,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 18,
+            "mean_p": 0.3781710308811428,
+            "positive_rate": 0.2222222222222222
+          },
+          {
+            "bin": 4,
+            "n": 724,
+            "mean_p": 0.47165971551397456,
+            "positive_rate": 0.45027624309392267
+          },
+          {
+            "bin": 5,
+            "n": 1400,
+            "mean_p": 0.5357359542031924,
+            "positive_rate": 0.5228571428571429
+          },
+          {
+            "bin": 6,
+            "n": 54,
+            "mean_p": 0.6320503072233579,
+            "positive_rate": 0.6481481481481481
+          },
+          {
+            "bin": 7,
+            "n": 9,
+            "mean_p": 0.741606770193435,
+            "positive_rate": 0.4444444444444444
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 439,
+          "gross": -0.026487089555848442,
+          "net": -0.37256481098337624,
+          "max_drawdown": -0.40812291789238975
+        },
+        "simulation_20bp": {
+          "positions": 439,
+          "gross": -0.026487089555848442,
+          "net": -0.5957919806475764,
+          "max_drawdown": -0.6072536278652718
+        }
+      },
+      "regime_logistic": {
+        "n": 2205,
+        "brier": 0.24886822909447626,
+        "logloss": 0.6908927199395194,
+        "accuracy": 0.528344671201814,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 2,
+            "mean_p": 0.26428881830472145,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 42,
+            "mean_p": 0.3745721365719253,
+            "positive_rate": 0.23809523809523808
+          },
+          {
+            "bin": 4,
+            "n": 778,
+            "mean_p": 0.4698922826236109,
+            "positive_rate": 0.47429305912596403
+          },
+          {
+            "bin": 5,
+            "n": 1283,
+            "mean_p": 0.5393245151727575,
+            "positive_rate": 0.5151987529228371
+          },
+          {
+            "bin": 6,
+            "n": 91,
+            "mean_p": 0.6232905636060131,
+            "positive_rate": 0.6263736263736264
+          },
+          {
+            "bin": 7,
+            "n": 9,
+            "mean_p": 0.7291378861634683,
+            "positive_rate": 0.4444444444444444
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 521,
+          "gross": -0.046235336199516364,
+          "net": -0.43372413866962833,
+          "max_drawdown": -0.45747397209906226
+        },
+        "simulation_20bp": {
+          "positions": 521,
+          "gross": -0.046235336199516364,
+          "net": -0.6639622561322851,
+          "max_drawdown": -0.6668771922356936
+        }
+      },
+      "boosted": {
+        "n": 2205,
+        "brier": 0.2491991311588639,
+        "logloss": 0.6915998839257292,
+        "accuracy": 0.5328798185941043,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.27584343947780815,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 73,
+            "mean_p": 0.3741649324768211,
+            "positive_rate": 0.3287671232876712
+          },
+          {
+            "bin": 4,
+            "n": 774,
+            "mean_p": 0.4641116555149155,
+            "positive_rate": 0.4689922480620155
+          },
+          {
+            "bin": 5,
+            "n": 1157,
+            "mean_p": 0.5412603392277504,
+            "positive_rate": 0.5237683664649957
+          },
+          {
+            "bin": 6,
+            "n": 197,
+            "mean_p": 0.6314171301845873,
+            "positive_rate": 0.5380710659898477
+          },
+          {
+            "bin": 7,
+            "n": 3,
+            "mean_p": 0.7148934672132431,
+            "positive_rate": 0.6666666666666666
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 618,
+          "gross": -0.07541924679998768,
+          "net": -0.5018359569893995,
+          "max_drawdown": -0.52047411651606
+        },
+        "simulation_20bp": {
+          "positions": 618,
+          "gross": -0.07541924679998768,
+          "net": -0.7317554757676932,
+          "max_drawdown": -0.7344176296570393
+        }
+      },
+      "blend": {
+        "n": 2205,
+        "brier": 0.24837680877339274,
+        "logloss": 0.6899152404564297,
+        "accuracy": 0.5360544217687074,
+        "calibration_bins": [
+          {
+            "bin": 3,
+            "n": 21,
+            "mean_p": 0.38560480811052295,
+            "positive_rate": 0.19047619047619047
+          },
+          {
+            "bin": 4,
+            "n": 770,
+            "mean_p": 0.47014212344280076,
+            "positive_rate": 0.45584415584415583
+          },
+          {
+            "bin": 5,
+            "n": 1319,
+            "mean_p": 0.5379313211179287,
+            "positive_rate": 0.5231235784685367
+          },
+          {
+            "bin": 6,
+            "n": 93,
+            "mean_p": 0.6265052534574403,
+            "positive_rate": 0.6021505376344086
+          },
+          {
+            "bin": 7,
+            "n": 2,
+            "mean_p": 0.7253810282139509,
+            "positive_rate": 0.0
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 492,
+          "gross": -0.045358000954822564,
+          "net": -0.41651382483082044,
+          "max_drawdown": -0.44048247261217777
+        },
+        "simulation_20bp": {
+          "positions": 492,
+          "gross": -0.045358000954822564,
+          "net": -0.6435435954044504,
+          "max_drawdown": -0.6477863220535351
+        }
+      },
+      "prior_champion": {
+        "n": 2205,
+        "brier": 0.24926728828483757,
+        "logloss": 0.691695316571674,
+        "accuracy": 0.5238095238095238,
+        "calibration_bins": [
+          {
+            "bin": 2,
+            "n": 1,
+            "mean_p": 0.2840487222342642,
+            "positive_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 4,
+            "mean_p": 0.3822293604446585,
+            "positive_rate": 0.25
+          },
+          {
+            "bin": 4,
+            "n": 653,
+            "mean_p": 0.4816866124099334,
+            "positive_rate": 0.4609494640122512
+          },
+          {
+            "bin": 5,
+            "n": 1533,
+            "mean_p": 0.5266055204430479,
+            "positive_rate": 0.5159817351598174
+          },
+          {
+            "bin": 6,
+            "n": 13,
+            "mean_p": 0.6314166930414884,
+            "positive_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "n": 1,
+            "mean_p": 0.7089433686158632,
+            "positive_rate": 0.0
+          }
+        ],
+        "simulation_10bp": {
+          "positions": 220,
+          "gross": -0.06020857174768013,
+          "net": -0.2459429316330477,
+          "max_drawdown": -0.3155059060533745
+        },
+        "simulation_20bp": {
+          "positions": 220,
+          "gross": -0.06020857174768013,
+          "net": -0.39510341927646686,
+          "max_drawdown": -0.4093558035216336
+        }
+      }
+    }
+  }
+}

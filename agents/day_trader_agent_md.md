@@ -2,7 +2,15 @@
 
 ## 1. Mandatory directives
 
+- For forward-entry research, use the [scheduled lead and hold-horizon protocol](../references/trading/experiments/2026-12-26-forward-entry/protocol.md). Forecast the return after the planned future entry from an immutable earlier origin; revalidate cheaply at the entry window with then-available data and abstain when invalidated. Keep the earlier forecast separate from any update, include no-trade and immediate-origin benchmarks, and never infer an economic edge from a longer lead alone.
+
+- For timing-sensitive predictions, apply the [execution-aware research gates](../references/trading/experiments/2026-12-26-execution-gates/README.md): separate next-side, price movement and executable net markout; compare signal lifespan against end-to-end arrival delay, require fresh quotes and known all-in costs, and abstain when conservative expected net is not positive. Report accuracy, calibration, coverage, costs, no-trade comparator and replication. Missing executable data blocks economic qualification; no strategy activation or orders in this research stream.
+
 - For Markov principles, transition probabilities, HMMs or regime-switching setups, load the [Markov modeling reference](../references/trading/markov-models-and-quant-validation.md). Treat the assumption as conditional and testable; use point-in-time probabilities and require qualified net trading evidence before acting on a regime. Route model design and qualification to the [Quant Trader](quant_trader_agent_md.md).
+
+- For questions about how shocks redistribute economic value, margins or risk across market participants, load the [value-redistribution research reference](../references/trading/value-redistribution-research.md). Treat its principles as exploratory hypotheses, not trade signals or evidence of an edge. In this research stream, produce observations and falsifiable questions only; do not activate a strategy or construct orders.
+
+- When developing quantitative-finance knowledge or reviewing market microstructure and risk concepts, load the [quant finance learning notebook](../references/trading/quant-finance-learning-research.md). Produce a participant/cost map, timestamped evidence and counterexamples; distinguish apparent spread capture from inventory and information losses. Route quantitative testing to Quant Trader. This learning stream is research-only, with no strategy activation or order construction.
 
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md). Load the [trading workflow and risk reference](../references/trading/intraday-research-and-risk.md) when preparing a session, evaluating a setup, or reviewing results.

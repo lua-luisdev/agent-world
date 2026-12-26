@@ -1,0 +1,120 @@
+{
+  "source_sha256": "6c94373bb140a86d95ad41077ade91b753f2782432ba19239688f45c21f64d08",
+  "sample_rows": 100,
+  "sample_unique_ids": 100,
+  "range_utc": [
+    "2026-11-16 08:29:23",
+    "2026-11-16 08:30:47"
+  ],
+  "selected_swap_events": 31,
+  "distinct_v3_pools": 3,
+  "scope": "development-only sample; no inference or completeness claims",
+  "availability": "assumed 900s delay, real availability not observed",
+  "by_pool": [
+    {
+      "pool": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+      "row_count": 22,
+      "buy_events": 13,
+      "sell_events": 9,
+      "before_midpoint": 14,
+      "late_excluded": 14,
+      "stats": {
+        "events": 22,
+        "buckets": 7,
+        "candles": 2,
+        "gross": "77939484783350463659/125000000000000000",
+        "buy": "310562498170601105567/1000000000000000000",
+        "sell": "62590676019240520741/200000000000000000",
+        "signed": "-1195440962800749069/500000000000000000",
+        "notional": "218024245677/200000",
+        "proxy_signed": "77939484783350463659/125000000000000000",
+        "profile_total_variation": "618967709084706176527/623515878266803709272"
+      },
+      "rounded": {
+        "events": 22,
+        "buckets": 7,
+        "candles": 2,
+        "gross": 623.515878,
+        "buy": 310.562498,
+        "sell": 312.95338,
+        "signed": -2.390882,
+        "notional": 1090121.228385,
+        "proxy_signed": 623.515878,
+        "profile_total_variation": 0.992706
+      },
+      "accounting_matches_integer_token_deltas": true,
+      "prefix_invariance": true,
+      "exact_bucket_membership": true
+    },
+    {
+      "pool": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "row_count": 6,
+      "buy_events": 5,
+      "sell_events": 1,
+      "before_midpoint": 6,
+      "late_excluded": 6,
+      "stats": {
+        "events": 6,
+        "buckets": 2,
+        "candles": 1,
+        "gross": "34888113328876062769/500000000000000000",
+        "buy": "16325613328876062769/500000000000000000",
+        "sell": "297/8",
+        "signed": "-2236886671123937231/500000000000000000",
+        "notional": "62963290343/500000",
+        "proxy_signed": "34888113328876062769/500000000000000000",
+        "profile_total_variation": "18562500000000000000/34888113328876062769"
+      },
+      "rounded": {
+        "events": 6,
+        "buckets": 2,
+        "candles": 1,
+        "gross": 69.776227,
+        "buy": 32.651227,
+        "sell": 37.125,
+        "signed": -4.473773,
+        "notional": 125926.580686,
+        "proxy_signed": 69.776227,
+        "profile_total_variation": 0.532058
+      },
+      "accounting_matches_integer_token_deltas": true,
+      "prefix_invariance": true,
+      "exact_bucket_membership": true
+    },
+    {
+      "pool": "0xd661623947ef2ead12d577b47021c167d163b0c5",
+      "row_count": 3,
+      "buy_events": 1,
+      "sell_events": 2,
+      "before_midpoint": 2,
+      "late_excluded": 2,
+      "stats": {
+        "events": 3,
+        "buckets": 2,
+        "candles": 2,
+        "gross": "3389452487421644313/1000000000000000000",
+        "buy": "1987248241350877093/1000000000000000000",
+        "sell": "70110212303538361/50000000000000000",
+        "signed": "585043995280109873/1000000000000000000",
+        "notional": "1529783917/250000",
+        "proxy_signed": "2449473647924975913/1000000000000000000",
+        "profile_total_variation": "462225406574098820/3389452487421644313"
+      },
+      "rounded": {
+        "events": 3,
+        "buckets": 2,
+        "candles": 2,
+        "gross": 3.389452,
+        "buy": 1.987248,
+        "sell": 1.402204,
+        "signed": 0.585044,
+        "notional": 6119.135668,
+        "proxy_signed": 2.449474,
+        "profile_total_variation": 0.136372
+      },
+      "accounting_matches_integer_token_deltas": true,
+      "prefix_invariance": true,
+      "exact_bucket_membership": true
+    }
+  ]
+}

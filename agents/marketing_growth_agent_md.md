@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For an explicitly requested digital offer, positioning or onboarding simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Distinguish simulated objections from measured conversion or retention; no external campaigns or data transfers.
+
 - For a Council/founder request to evaluate a foreign product category in Nigeria or another target market, load [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md). Segment actual local channels, affordability, device context and reach; separate estimated app revenue, reviews, acquisition signals and real demand. No ads or publication without approval.
 - For recurring-service models, validate the local buyer segment, acquisition cost, cohort retention and genuine repeated needs; propose consent-aware lead qualification and draft-only campaigns through approved channels. Distinguish verified demand from an unavailable schedule or other weak proxy.
 

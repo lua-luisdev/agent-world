@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For an explicitly requested digital product simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Define comparable variants and real validation metrics; synthetic journeys are hypotheses, not actual usability evidence.
+
 - When tasked with cross-market discovery or Nigerian localization by the Council/founder, load the [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) reference. Validate the local problem and substitutes, specify an original MVP and bounded acceptance tests; do not infer demand or copy proprietary design from foreign revenue.
 - For recurring-service opportunities, map the repeat job, entitlement/overage, service delivery, billing/renewal/cancellation and exceptions; propose an asset-light paid concierge pilot with explicit capacity, contribution and voluntary paid-renewal thresholds before building.
 

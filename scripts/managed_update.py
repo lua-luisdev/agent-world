@@ -188,10 +188,10 @@ def check_locked(git, gitdir, disabled=False):
         if git.run('merge-base', '--is-ancestor', before, tip, allowed=(0, 1))[0]:
             return report('skipped_diverged', before, reason='local history cannot fast-forward')
         # Protect private and non-library paths even if an upstream commit tracks them.
-        try:
+        if __package__:
+            from .check_public_index import public_path
+        else:
             from check_public_index import public_path
-        except ModuleNotFoundError:
-            from scripts.check_public_index import public_path
         # Use only the installed allowlist; incoming code cannot expand its own authority.
         # Disable rename detection so both the old and new paths are validated.
         paths = {p for p in git.run('diff', '--no-renames', '--name-only', '-z', before, tip, raw=True)[1].split('\0') if p}

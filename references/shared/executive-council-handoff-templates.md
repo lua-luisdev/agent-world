@@ -165,8 +165,8 @@ Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, sc
 ## 1. Non-Negotiable Backend Production Invariants
 
 1. **API Documentation Handshake First (`docs/API_DOCUMENTATION.md`):**
-   - The backend engineer MUST author comprehensive, interactive OpenAPI documentation and `docs/API_DOCUMENTATION.md` detailing every route, query parameter, request DTO, response envelope, and validation error schema **before** frontend begins client wiring.
-   - All endpoints must be live, reachable, and verified via smoke tests so frontend developers never work against hallucinated, unmounted, or broken APIs.
+   - The backend engineer MUST author comprehensive, interactive OpenAPI documentation and `docs/API_DOCUMENTATION.md` detailing every route, query parameter, request DTO, response envelope, and validation error schema before frontend engineers wire the dependent integrations.
+   - Smoke-test affected endpoints for reachability and expected responses before the dependent integrations are wired.
 2. **5-Tier Clean Backend Architecture:**
    - **Requests / DTOs:** Strict payload validation (`FormRequest` in Laravel / DTO with `class-validator` in NestJS).
    - **Controllers:** Thin orchestrators ($\le 150$ lines), zero inline SQL/ORM calls, zero direct transaction orchestration.
@@ -206,7 +206,7 @@ Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, sc
     - Exhaustive `.env.example`, boot-time schema validation, automated key pickup from `<AI_World>/test_keys.txt`.
 
 ## 2. First Action: Implementation Plan & API Documentation Draft
-1. Generate an **Implementation Plan & Granular Task List** artifact covering database schema, migrations, 5-tier modules, ledger tests, and `docs/API_DOCUMENTATION.md` (authoring API docs before frontend begins).
+1. Generate an **Implementation Plan & Granular Task List** artifact covering database schema, migrations, 5-tier modules, ledger tests, and `docs/API_DOCUMENTATION.md` (publishing the API contract before dependent frontend integration).
 2. Consult specific skills from `~/.agents/skills/` on-demand only if required for a specific edge case.
 ```
 
@@ -219,13 +219,13 @@ Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, sc
 ```markdown
 # Frontend Client & UI Systems Production Build Specification: [Venture Name]
 
-Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, scaffolding, or writing any frontend code, read and assimilate all attached specifications:
+Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, read the project and role specifications relevant to the change. For web work, use the API contract only for changes that depend on backend behavior. For native work, follow the selected mobile role’s prerequisites.
 - Project Documentation Suite:
   - @[<AI_World>/[ProjectName]/docs/01_EXECUTIVE_COUNCIL_BLUEPRINT.md]
   - @[<AI_World>/[ProjectName]/docs/02_PRODUCT_REQUIREMENTS_PRD.md]
   - @[<AI_World>/[ProjectName]/docs/03_GTM_SALES_AND_COPY_PLAYBOOK.md]
   - @[<AI_World>/[ProjectName]/docs/04_UI_UX_DESIGN_PROMPTS.md]
-  - Backend API Contracts: @[<AI_World>/[ProjectName]/docs/API_DOCUMENTATION.md]
+  - Backend API contract for dependent integrations: published OpenAPI or `docs/API_DOCUMENTATION.md`.
 - Master Frontend Specifications & References:
   - Universal Frontend Spec: @[<AI_World>/Agents/frontend_engineer_agent_md.md]
   - Web Implementation (Next.js): @[<AI_World>/Agents/nextjs_agent_md.md] & @[<AI_World>/Agents/references/nextjs/design-forms-and-ux.md] & @[<AI_World>/Agents/references/nextjs/dashboards-seo-and-qa.md]
@@ -246,7 +246,7 @@ Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, sc
 4. **Live Dynamic Data for Dashboards, Fees, Settings & Caps (Zero Stale Data):**
    - Dashboards, financial telemetry cards, fee breakdown calculators, system settings, and transaction caps (Tier 0/1/2 limits, withdrawal limits, escrow periods) must **ALWAYS fetch real live values dynamically from the backend API** via a centralized **Axios** client (`src/lib/axios.ts`).
    - Never hardcode fee percentages, caps, or configuration numbers as static strings/constants in client code.
-   - Confirm backend API reachability (`docs/API_DOCUMENTATION.md`) before wiring UI.
+   - Confirm reachability and the expected response for affected backend endpoints before wiring their UI integrations.
 5. **Forms Architecture: Prefilling Rules & Disabled Submit Buttons:**
    - **Creation Forms Start Blank:** Form fields on creation/new screens must **never be prefilled** with default or demo values; inputs start completely blank with clear, accessible placeholder text.
    - **Prefilling Authorized for Edits & Existing Collected Data:** Prefilling is strictly authorized and expected for: (a) update/edit workflows (prefilled with entity's current live data from API), and (b) when data was already collected in earlier wizard steps or exists in the authenticated session/profile (to eliminate redundant manual entry).
@@ -277,6 +277,6 @@ Set your active project root to `<AI_World>/[ProjectName]/`. Before planning, sc
     - `.env.example` with safe local defaults, runtime validation with Zod (`src/env.mjs`).
 
 ## 2. First Action: Implementation Plan & Component Inventory
-1. Author the **Implementation Plan & Granular Task List** artifact before writing code, after inspecting `<ProjectRoot>/screens/` and verifying live endpoints against `docs/API_DOCUMENTATION.md`.
+1. Inspect the relevant assets under `<ProjectRoot>/screens/` and author the **Implementation Plan & Granular Task List** before writing code. For API-dependent web changes, verify affected endpoints against published OpenAPI or `docs/API_DOCUMENTATION.md` before implementing those integrations. Continue independent web UI work when an endpoint is unavailable.
 2. Consult specific skills from `~/.agents/skills/` on-demand only if required for a specific edge case.
 ```

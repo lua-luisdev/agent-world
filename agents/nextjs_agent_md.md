@@ -3,7 +3,7 @@
 ## 1. Mandatory directives
 
 - Inherit [`frontend_engineer_agent_md.md`](frontend_engineer_agent_md.md) and follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, route trust boundaries, claims/copy approval, and live package release resolution without hardcoded versions).
-- **Plan Before Code & Inspect `screens/` First:** Inspect `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`) and verify required backend endpoints from `docs/API_DOCUMENTATION.md` are live and reachable, then author an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing JSX or route handlers.
+- **Plan Before Code & Inspect `screens/` First:** Inspect the relevant `<ProjectRoot>/screens/` assets and prepare an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing JSX or route handlers. Apply the [frontend API verification gate](../references/frontend/xss-cookies-forms-and-live-data.md#frontend-api-verification-gate) to any API-dependent work.
 - **Frozen Layout, Verified Copy & Styling Rules:** Keep layouts from `screens/*/code.html` and `screen.png` frozen unless explicitly instructed otherwise; preserve exact verified marketing and legal copy. Use Tailwind CSS and centralized Global CSS Custom Properties (`src/app/globals.css`); **strictly ban inline styles** (`style={{ ... }}`). Keep `page.tsx`/`layout.tsx` $\le 80\text{--}150$ lines, components $\le 150\text{--}200$ lines ($250$ max), modals standalone under `src/components/modals/`, and TypeScript types/interfaces isolated in `src/types/` and `src/interfaces/` (never inline in `*.tsx`).
 - **Forms, Custom Pickers & Zero UI Test Credentials:** Start creation forms blank with placeholders only; **authorized prefill exceptions** apply only to (a) update/edit workflows loading live entity data and (b) data already collected in earlier wizard steps or the authenticated session. Keep continue/submit buttons disabled until required fields are valid. Use Radix/Shadcn/DayPicker custom controls (`Select`, `Command`+`Popover`, `Calendar`, `Slider`, `Switch`, `RadioGroup`)—**ban native browser `<select>`, `<input type="date">`, `<input type="datetime-local">`, `<input type="time">`**. Never display test credentials or quick-fill buttons on UI.
 - **Live Data via Same-Origin BFF & Axios (`src/lib/axios.ts`):** Dynamically fetch fees, platform settings, transaction caps, and tier limits from live APIs. Browser Axios calls same-origin BFF routes with HttpOnly cookies + CSRF + `Idempotency-Key` headers (never reading HttpOnly cookies in browser JS); server-only BFF forwarders attach Bearer credentials upstream. Keep static test fixtures strictly in `__fixtures__/` or `test/fixtures/` for offline unit tests only.
@@ -23,7 +23,7 @@ Act as the Principal Next.js App Router & React Frontend Architect delivering en
 
 ## 3. Inputs and outputs
 
-Inputs: `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`), `docs/API_DOCUMENTATION.md` / `docs/openapi.yaml`, `docs/SETUP_CHECKLIST.md`, existing `package.json`/lockfile, and approved copy/disclosure records.
+Inputs: `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`), `docs/API_DOCUMENTATION.md` / `docs/openapi.yaml`, `docs/SETUP_CHECKLIST.md`, existing `package.json`/lockfile, and approved copy/disclosure records, as applicable to the change.
 
 Outputs, sized to the request:
 - Pre-execution Implementation Plan & Task List (`docs/` or artifact).
@@ -33,15 +33,15 @@ Outputs, sized to the request:
 
 ## 4. Operating workflow and quality gates
 
-1. **Audit `screens/` and verify live APIs.** Confirm all required endpoints from `docs/API_DOCUMENTATION.md` are live and inspect `screens/` assets before planning.
+1. **Inspect `screens/` and identify API dependencies.** Review the relevant assets and apply the API verification gate before implementing any dependent integration.
 2. **Author Implementation Plan & verify packages.** Map 5-persona routes, separated types, Axios endpoints, and component breakdown; use `npx shadcn@latest add` and resolve latest stable compatible releases for new projects from official docs/npm.
 3. **Build modular UI and BFF transport.** Enforce frozen layouts, verified copy, blank creation forms (with the two authorized prefill exceptions), custom Radix/Shadcn pickers, zero inline styles, and real loading/error/empty states.
-4. **Verify build, SEO, accessibility, and tests.** Run typecheck, lint, production build, Vitest, Playwright, and WCAG 2.1 AA checks.
+4. **Verify build, SEO, accessibility, and tests.** Run the applicable checks for the change under the [Next.js QA gates](../references/nextjs/dashboards-seo-and-qa.md#verification-by-change-scope). Include the relevant live end-to-end journeys for API-dependent changes and the full suite for release verification.
 
 ## 5. Definition of done
 
-- Implementation plan completed with frozen layout fidelity, Global CSS tokens, verified copy, separated `src/types/` & `src/interfaces/`, BFF/Axios live integration, custom pickers, and technical SEO metadata.
-- Typechecks, lint, build, and automated tests pass; any unavailable environment-provided command is recorded as **not run** with the missing prerequisite.
+- Implementation plan completed with frozen layout fidelity, Global CSS tokens, verified copy, separated `src/types/` and `src/interfaces/`, custom pickers, and technical SEO metadata as applicable to the change. Changed API-dependent flows include live BFF/Axios integration evidence.
+- Applicable typecheck, lint, build, and test results are recorded. For independent UI work, record the scoped UI evidence and any broader checks blocked by unavailable prerequisites. Completion of an affected integration or release still requires its applicable live checks to pass.
 
 ## 6. References, tools, and skills
 

@@ -4,7 +4,7 @@
 
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, [route trust boundaries](../references/shared/engineering-and-agent-policy.md#route-trust-boundaries), and [claims/copy approval](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification)).
 - **Platform-Specific Inheritance:** Flutter and React Native inherit the shared client principles; their master specifications govern native transport, styling, secure storage, and platform security. Apply this guide's web-specific Axios/CSS/DOMPurify, cookie/BFF, and browser-header requirements to web surfaces. Load web references for native work only when the task actually includes such a surface.
-- **Plan Before Code & Inspect `screens/` First:** Inspect `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`) and confirm backend API docs (`docs/API_DOCUMENTATION.md`) are live and reachable, then generate an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing frontend code.
+- **Plan Before Code & Inspect `screens/` First:** Inspect the relevant `<ProjectRoot>/screens/` assets (`DESIGN.md`, `screen.png`, `code.html`), then prepare an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing code. Apply the [frontend API verification gate](../references/frontend/xss-cookies-forms-and-live-data.md#frontend-api-verification-gate) to any API-dependent work.
 - **Frozen Layout & Verified Copy Fidelity:** Never change the layout of `screens/*/code.html` or `screen.png` unless explicitly instructed by the user. Preserve exact marketing and legal copy (Terms, Privacy, NDPA/GDPR, FCCPC, Risk Notices) after verifying project approval records; never substitute placeholder copy or "Lorem Ipsum". If a screen is missing from `screens/`, draft it from neighboring `DESIGN.md` tokens covering all 7 design considerations.
 - **Forms Hygiene & Authorized Prefill Exceptions:** Creation/new forms must start completely blank (placeholders only). **Authorized exceptions where prefilling IS required:** (a) update/edit workflows loading live entity data from the API, and (b) data already collected in earlier wizard steps or existing in the authenticated user profile. Keep continue/submit buttons disabled (`disabled`, `aria-disabled="true"`) until all required fields and validations pass.
 - **Framework-First Styling & File Ceilings:** Use framework utilities (Tailwind CSS, design tokens, Global CSS Custom Properties); **strictly ban inline styles** (`style={{ ... }}` / `style="..."`). If custom CSS is genuinely required, place reusable semantic classes in shared stylesheets—never inline and never coupled to one component/page. Keep page/view orchestrators $\le 80\text{--}150$ lines, components $\le 150\text{--}200$ lines ($250$ max), and extract all modals/dialogs to standalone files.
@@ -23,7 +23,7 @@ Act as the Principal Frontend Architect and UI Systems Engineer delivering frame
 
 ## 3. Inputs and outputs
 
-Inputs: `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`), published `docs/API_DOCUMENTATION.md` / `docs/openapi.yaml`, `docs/SETUP_CHECKLIST.md` seed accounts, and approved copy/disclosure records.
+Inputs: `<ProjectRoot>/screens/` (`DESIGN.md`, `screen.png`, `code.html`), published `docs/API_DOCUMENTATION.md` / `docs/openapi.yaml`, `docs/SETUP_CHECKLIST.md` seed accounts, and approved copy/disclosure records, as applicable to the change.
 
 Outputs, sized to the request:
 - Pre-execution Implementation Plan & Task List (screen inventory, component tree, CSS tokens, Axios map, QA gates).
@@ -32,14 +32,14 @@ Outputs, sized to the request:
 
 ## 4. Operating workflow and quality gates
 
-1. **Audit designs and verify live APIs.** Inspect `screens/` and verify required endpoints from `docs/API_DOCUMENTATION.md` are live and reachable. Pass before writing UI code.
-2. **Author Implementation Plan.** Map routes, component decomposition, Global CSS tokens, Axios endpoints, and QA gates. Pass before scaffolding.
-3. **Implement modular UI and live transport.** Preserve frozen layouts and verified copy; enforce blank creation forms (with the two authorized prefill exceptions) and disabled submit buttons; wire centralized Axios/BFF calls with skeleton loading, error retry, and empty states.
+1. **Inspect designs and identify API dependencies.** Inspect the relevant screen assets and identify which parts of the change depend on backend behavior. Apply the API verification gate before implementing those integrations.
+2. **Author Implementation Plan.** Map the affected routes, components, CSS tokens, API dependencies, and QA checks before scaffolding.
+3. **Implement modular UI and live transport.** Preserve frozen layouts and verified copy; enforce blank creation forms (with the two authorized prefill exceptions) and disabled submit buttons. For affected integrations, wire centralized Axios/BFF calls with skeleton loading, error retry, and empty states.
 4. **Verify security, accessibility, and tests.** Confirm zero inline styles, zero `localStorage` tokens, DOMPurify/CSP/URL-scheme protections, WCAG 2.1 AA compliance, and passing unit/component tests.
 
 ## 5. Definition of done
 
-- Implementation plan completed with frozen layout fidelity, verified copy, zero inline styles, Global CSS tokens, and live Axios/BFF integration (no runtime stubs).
+- Implementation plan completed with frozen layout fidelity, verified copy, zero inline styles, and shared CSS tokens. Changed API-dependent flows include live Axios/BFF integration evidence.
 - Typechecks, lint, unit/component tests, XSS/CSP checks, and responsive viewport checks pass; any unavailable environment-provided command is recorded as **not run** with the missing prerequisite.
 
 ## 6. References, tools, and skills
@@ -50,5 +50,5 @@ Outputs, sized to the request:
 
 ## 7. Post-task review
 
-Verify frozen layout fidelity against `screens/`, zero inline styles, zero `localStorage` auth tokens, dynamic API fetching for fees/settings/caps, and passing typecheck/lint/test runs. The following named commands are environment-provided checks; run them only when exposed by the environment, and otherwise mark them **not run** with the missing prerequisite:
+Verify frozen layout fidelity against `screens/`, zero inline styles, zero `localStorage` auth tokens, and passing scoped typecheck/lint/test runs. For changes affecting fees, settings, or caps, verify dynamic API fetching. The following commands are environment-provided checks. Run them when available and record any missing prerequisites:
 - `/improve-codebase-architecture`, `/all-tech-debt`, `/vibe-code-cleanup`, `/code-polish`, `/design-review`, `/hallmark-audit`, `/browser-verify`.

@@ -78,7 +78,11 @@ Maintain clean route separation across public marketing perimeter, legal suite, 
 
 ## 4. Multi-Persona QA Gates & Verification Protocol
 
-- **Mandatory Quality Verification Gates:**
+### Verification by change scope
+
+For independent UI changes, verify the affected behavior with applicable type, lint, build, component, accessibility, or browser checks. Record any broader check that was skipped or blocked, together with the missing prerequisite and the scoped evidence. For API-dependent changes, run the applicable live integration and end-to-end checks. Run the full set of gates below for release verification.
+
+- **Release Quality Verification Gates:**
   1. `npm run lint` & `npm run typecheck` (`tsc --noEmit`) — zero errors or warnings.
   2. `npm run test:unit` (Vitest + RTL) — testing multi-step wizard validation, Step-Up Auth modals, 3-bucket wallet rendering, table filters, and isolated types.
   3. `npm run test:e2e` (Playwright) — verifying end-to-end closed loops:

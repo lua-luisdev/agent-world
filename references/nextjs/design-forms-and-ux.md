@@ -95,9 +95,8 @@ Split any form with >4–5 inputs into logical step components (`Step1*.tsx`, `S
 
 ## 5. Live Backend Data Fetching via Axios, Zero Mocking & Dynamic Financial Data
 
-### A. API Confirmation Handshake Before UI Work
-- **Verify Before Building:** Before scaffolding and wiring frontend pages and components, the frontend engineer MUST review the backend's published API documentation (`docs/API_DOCUMENTATION.md` or OpenAPI specification) and confirm that all required endpoints are live, reachable, and usable via automated smoke requests (or curl/Axios health checks).
-- **Zero Coding on Unmounted Endpoints:** Never build frontend screens against hallucinated, unmounted, or broken backend endpoints. If an API is missing or returning errors, notify the backend agent immediately to rectify the endpoint and documentation before frontend proceeds.
+### A. API Confirmation for Affected Integrations
+- Apply the shared [frontend API verification gate](../frontend/xss-cookies-forms-and-live-data.md#frontend-api-verification-gate) before implementing UI integrations that depend on backend behavior.
 
 ### B. Strict Prohibition on Runtime Mocking
 - Runtime frontend components, pages, widgets, telemetry cards, and charts must **NEVER mock API calls** or display hardcoded stub arrays/objects.

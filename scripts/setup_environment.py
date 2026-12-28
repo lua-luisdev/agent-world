@@ -126,7 +126,10 @@ def target_directory(target):
 def main():
     import sys
     if len(sys.argv) > 1 and sys.argv[1] == 'update':
-        from managed_update import main as update_main
+        if __package__:
+            from .managed_update import main as update_main
+        else:
+            from managed_update import main as update_main
         raise SystemExit(update_main(sys.argv[2:], ROOT))
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
@@ -154,10 +157,10 @@ def main():
             print('\nBundled skills:\n' + '\n'.join(sorted(p.name for p in (ROOT / 'agents-skills/skills').iterdir() if (p / 'SKILL.md').is_file())))
         elif args.command == 'init':
             if not args.no_update:
-                try:
+                if __package__:
+                    from .managed_update import initialize, should_check_on_init
+                else:
                     from managed_update import initialize, should_check_on_init
-                except ModuleNotFoundError:
-                    from scripts.managed_update import initialize, should_check_on_init
                 if should_check_on_init(ROOT):
                     raise SystemExit(initialize(ROOT, ['--interactive'] if args.interactive else []))
             created = init_profile()

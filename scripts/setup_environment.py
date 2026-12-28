@@ -189,7 +189,8 @@ def main():
         elif args.command == 'prefer':
             init_profile()
             data = read_preferences()
-            if args.agent not in agents() or args.agent not in data.get('enabled_agents', []):
+            enabled = data.get('enabled_agents', [])
+            if args.agent not in agents() or (enabled and args.agent not in enabled):
                 raise ValueError('Preferred agent must be known and enabled; run select first')
             data['preferred_agents'][args.domain] = args.agent
             write_preferences(data)

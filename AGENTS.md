@@ -10,7 +10,6 @@ On developer initialization in a target repository, apply the [project instructi
 | :--- | :--- | :--- |
 | **Venture Ideation, 7-Seat Stress-Testing & Blueprinting** | [`executive_council_agent_md.md`](agents/executive_council_agent_md.md) | `references/shared/executive-council-handoff-templates.md`, `references/shared/multi-persona-suites-and-workflows.md` |
 | **PRDs, 2-Gate Roadmaps, Sprint Plans & DoD Audits** | [`product_project_manager_agent_md.md`](agents/product_project_manager_agent_md.md) | `references/shared/operating-modes-and-privacy.md`, `references/shared/admin-settings-and-tickets.md` |
-| **Product State Machines, User Interaction Coverage, Permissions & Invariants** | [Product/PM](agents/product_project_manager_agent_md.md), [Design](agents/ui_ux_designer_agent_md.md), [Backend](agents/backend_engineer_agent_md.md), [Frontend](agents/frontend_engineer_agent_md.md), [QA](agents/qa_test_engineer_agent_md.md) | [product invariant verification](references/shared/product-invariant-verification.md) |
 | **System Architecture, Double-Entry Ledgers & APIs** | [`backend_engineer_agent_md.md`](agents/backend_engineer_agent_md.md) | `references/backend/concurrency-idempotency-and-optimization.md`, `references/backend/stateless-auth-api-docs-and-security.md` |
 | **PHP / Laravel API, Sanctum, Horizon & Octane** | [`laravel_agent_md.md`](agents/laravel_agent_md.md) | `references/laravel/architecture-ledger-and-repos.md`, `references/laravel/ops-queues-and-qa.md` |
 | **Node.js / NestJS, TypeScript, Prisma & BullMQ** | [`nestjs_agent_md.md`](agents/nestjs_agent_md.md) | `references/nestjs/architecture-ledger-and-prisma.md`, `references/nestjs/ops-queues-and-qa.md` |
@@ -37,6 +36,14 @@ On developer initialization in a target repository, apply the [project instructi
 | **Scheduled Virtual Football, SportyBet Round History, Pattern Tests & Paper Tickets** | [`scheduled_virtuals_agent_md.md`](agents/scheduled_virtuals_agent_md.md) | `references/forecasting/forecast-validation-and-paper-evaluation.md` |
 | **Prediction Markets, Event Contracts, Resolution Rules & Event Forecasts** | [`prediction_market_agent_md.md`](agents/prediction_market_agent_md.md) | `references/forecasting/forecast-validation-and-paper-evaluation.md` |
 | **Agent/Skill Creation, Meta-Auditing & Anti-Slop Governance** | [`agent_creator_reviewer_agent_md.md`](agents/agent_creator_reviewer_agent_md.md) | `references/shared/engineering-and-agent-policy.md` |
+
+### Collaborative workflow routing
+
+Use these cross-role workflows alongside the primary-role routes above; the primary table remains the canonical one-entry-per-role inventory.
+
+| Workflow / Trigger | Collaborating specifications | Shared workflow reference |
+| :--- | :--- | :--- |
+| **Product State Machines, User Interaction Coverage, Permissions & Invariants** | [Product/PM](agents/product_project_manager_agent_md.md), [Design](agents/ui_ux_designer_agent_md.md), [Backend](agents/backend_engineer_agent_md.md), [Frontend](agents/frontend_engineer_agent_md.md), [QA](agents/qa_test_engineer_agent_md.md) | [product invariant verification](references/shared/product-invariant-verification.md) |
 
 ## Task-based skill references
 

@@ -213,6 +213,29 @@ class ManagedUpdateTests(unittest.TestCase):
         self.assertIn('Private profile ready', output)
         self.assertEqual((self.repo / 'profile/preferences.json').read_text(), 'private-custom-value')
 
+    def test_package_module_update_entrypoint_uses_installed_allowlist(self):
+        tip = self.advance()
+        command = [sys.executable, '-m', 'scripts.setup_environment', 'update']
+        status = subprocess.run([*command, 'status'], cwd=self.repo,
+                                capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(status.stdout)['status'], 'enabled')
+        updated = subprocess.run([*command, 'check'], cwd=self.repo,
+                                 capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(updated.stdout)['status'], 'updated')
+        self.assertEqual(self.head(), tip)
+
+    def test_init_skips_lock_and_json_when_updates_disabled(self):
+        self.advance()
+        self.run_cli('update', 'disable')
+        with session_lock(Git(self.repo).verify_root()):
+            r = subprocess.run(
+                [sys.executable, str(self.repo / 'scripts/setup_environment.py'), 'init'],
+                capture_output=True, text=True, check=False,
+            )
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertTrue(r.stdout.startswith('Private profile ready'), r.stdout)
+        self.assertEqual(self.head(), self.base_sha)
+
     @unittest.skipIf(os.name == 'nt', 'POSIX executable fixture')
     def test_launch_starts_host_after_update_and_holds_lock(self):
         tip = self.advance()
@@ -233,6 +256,9 @@ class ManagedUpdateTests(unittest.TestCase):
         self.assertEqual(result['status'], 'updated')
         self.assertEqual(self.head(), tip)
         self.assertIn('HOST:--example,value', output)
+        result, output = self.run_cli('update', 'launch', 'codex', '--', '--flag', 'ok', env=env)
+        self.assertEqual(result['status'], 'up_to_date')
+        self.assertIn('HOST:--flag,ok', output)
         result, output = self.run_cli('update', 'launch', 'codex', env=env)
         self.assertEqual(result['status'], 'up_to_date')
         self.assertIn('HOST:', output)

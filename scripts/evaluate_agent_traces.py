@@ -277,6 +277,8 @@ def main(argv=None):
     parser.add_argument('--fixtures', type=Path, default=ROOT / 'templates/evaluation/synthetic-fixtures.json')
     parser.add_argument('--runs', type=Path, default=ROOT / 'templates/evaluation/synthetic-runs.json')
     parser.add_argument('--compare-to', type=Path, help='Candidate run pack, matched against --runs baseline')
+    parser.add_argument('--verbose-errors', action='store_true',
+                        help='Include exception detail on validation error (for local synthetic debugging only)')
     args = parser.parse_args(argv)
     try:
         pack, runs = [json.loads(path.read_text()) for path in (args.fixtures, args.runs)]
@@ -287,8 +289,11 @@ def main(argv=None):
             result = evaluate(pack, runs)
             passed = result['gate_pass']
     except (KeyError, ValueError, OSError, TypeError) as exc:
-        # Do not print trace content or paths with user secrets.
-        print(json.dumps({'error': type(exc).__name__, 'message': 'Invalid or incomparable evaluation data; inspect local schema and fixtures.'}))
+        # Do not print trace content or paths with user secrets by default.
+        payload = {'error': type(exc).__name__, 'message': 'Invalid or incomparable evaluation data; inspect local schema and fixtures.'}
+        if args.verbose_errors:
+            payload['detail'] = str(exc)
+        print(json.dumps(payload))
         return 2
     print(json.dumps(result, indent=2, ensure_ascii=False))
     return 0 if passed else 1

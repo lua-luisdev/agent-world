@@ -171,6 +171,25 @@ def paired_round_interval(pairs):
     return {"round_blocks": len(blocks), "interval_95": [values[50], values[1949]]}
 
 
+def indicative_paper_returns(tickets):
+    """Unit-stake scenario returns, excluding void adjustments and unresolved tickets."""
+    net = Decimal(0)
+    scored = 0
+    excluded = Counter()
+    for legs, price, _ in tickets:
+        status = ticket_status(legs)
+        if status == "win":
+            net += price - ONE
+        elif status == "loss":
+            net -= ONE
+        else:
+            excluded[status] += 1
+            continue
+        scored += 1
+    return {"settled_full_win_or_loss": scored, "excluded": dict(excluded),
+            "net_units": str(net), "roi": float(net / scored) if scored else None}
+
+
 def evaluate(decisions, minimum_odds, max_legs, minimum_probability, *,
              minimum_ticket_probability=Decimal(0), max_quote_skew_seconds=None):
     resolved = [row for rows in decisions for row in rows if row.get("settlement") in {"win", "loss"}]
@@ -211,6 +230,8 @@ def evaluate(decisions, minimum_odds, max_legs, minimum_probability, *,
                     "matched_mean_independence_probability": (
                         float(sum(p for p, _ in matched_scores) / n) if n else None),
                     "matched_independence_scores": scores(matched_scores),
+                    "indicative_paper_returns": indicative_paper_returns(selected),
+                    "matched_indicative_paper_returns": indicative_paper_returns(tickets[i] for i, _, _ in comparable),
                 }
             result["ticket_policies"].append(summary)
     return result

@@ -12,7 +12,13 @@ from zoneinfo import ZoneInfo
 from replay_scheduled_virtuals import paired_round_interval, scores
 
 
-MARKETS = {"over-1.5": lambda total: total >= 2, "under-4.5": lambda total: total <= 4}
+MARKETS = {
+    "over-1.5": lambda total: total >= 2,
+    "over-2.5": lambda total: total >= 3,
+    "under-3.5": lambda total: total <= 3,
+    "under-4.5": lambda total: total <= 4,
+}
+EXPLORATORY_MARKETS = {"over-2.5", "under-3.5"}
 WARMUP_ROUNDS = 5
 MIN_EVALUATION_ROUNDS = 20
 PRIOR_WEIGHT = 20
@@ -140,7 +146,13 @@ def main():
         report = {"source": sample["source"], "observed_at": sample["observed_at"],
                   "rounds": len(rounds), "warmup": WARMUP_ROUNDS, "embargo_rounds": 1,
                   "evaluation_rounds": len(rounds) - WARMUP_ROUNDS,
-                  "markets": {name: review_market(rounds, outcome) for name, outcome in MARKETS.items()}}
+                  "markets": {name: review_market(rounds, outcome) for name, outcome in MARKETS.items()},
+                  "exploratory_markets": sorted(EXPLORATORY_MARKETS)}
+        # These lines were added after historical captures existed. They cannot be
+        # promoted using this historical review, even if the marginal test passes.
+        for name in EXPLORATORY_MARKETS:
+            for model in report["markets"][name]["models"].values():
+                model["eligible_for_forward_validation"] = False
     except (IndexError, KeyError, OSError, TypeError, ValueError) as exc:
         parser.error(str(exc))
     print(json.dumps(report, indent=2))

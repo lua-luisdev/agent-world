@@ -177,6 +177,8 @@ The workspace routes the [forecast journal](agents-skills/skills/forecast-journa
 
 Use [Scheduled Virtuals Research](agents/scheduled_virtuals_agent_md.md) for SportyBet's scheduled simulated leagues. It tests patterns in completed virtual rounds against league baselines and records forward paper entries.
 
+The [SportyBet SQLite journal](references/forecasting/sportybet-sqlite-journal.md) tracks forecasts, ticket legs, wagers, and settlement history locally.
+
 ## Git and privacy checks
 
 The root `.gitignore` is an allowlist for reusable source. Keep local reviews and implementation notes in `docs/` and personal context in `profile/`. The documentation audit checks the maintained public source.

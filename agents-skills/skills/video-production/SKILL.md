@@ -19,6 +19,8 @@ Reflect back confirmed decisions and remaining assumptions. Stop once essentials
 - For story/script adaptation, storyboards, shot design, generated scenes, or brand/character continuity, read [story and direction](references/story-and-direction.md).
 - For narration/dialogue, music, captions/localization, editing, multi-service jobs, export variants, QA, or revisions, read [production and delivery](references/production-and-delivery.md).
 
+- For code-rendered video in a Remotion project, read [Remotion workflow](references/remotion-workflow.md).
+
 ## Frame the job and capabilities
 
 Reuse the user's subject/sources, audience, goal, language, channel, brand, duration/aspect preferences, output location, and accepted cost constraints. Infer reversible defaults and ask only consequential missing decisions. Discover available connected tools and installed editors/renderers before choosing providers. A skill or model name does not establish installed tooling, entitlement, or authorization.

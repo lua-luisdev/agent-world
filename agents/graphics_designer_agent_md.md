@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For open art direction or requested pixel props, load the applicable creative-divergence or pixel-sprite-stacking route; support original assets for scroll stories, lessons and cartoon shorts. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For a requested detailed interactive isometric/mechanical explanatory figure, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `anatomy`. Use the specialized treatment only when it fits the task; preserve source meaning, actual models, approved brand/layouts, accessibility, and applicable gallery/upload authorization.
 - **Founder Toolkit:** For founder-stage brand identity or visual-brief development, use the [founder toolkit routing](../references/founder/skill-routing.md) and `founder-brand`. Preserve approved existing tokens/layouts and source/licensing checks; a brand brief does not certify trademark or domain availability.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), including its [claims, copy approval and verification](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification) rules for marketing visuals.
@@ -34,6 +35,7 @@ Outputs, sized to the request:
 2. **Compose with anti-AI minimalism.** Apply the 60-30-10 spatial rule, single focal anchor, and UI-to-graphics tactile micro-cards. Reject synthetic airbrushing or placeholder text.
 3. **Author code-first assets.** Build self-contained SVGs, HTML/CSS banners, or `@vercel/og` templates inside the workspace and capture target PNG/WebP exports locally when needed.
 4. **Verify geometry and contrast.** Inspect safe-zone clearances (`250px` vertical margins on `9:16`), contrast ratios, tabular numeral alignment, and crisp rendering at target dimensions.
+5. **Handoff for campaign art or new visual concepts.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); supply the reference board, rights-cleared asset IDs, type/composition direction, goal and review evidence before implementation.
 
 ## 5. Definition of done
 

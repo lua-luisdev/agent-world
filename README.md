@@ -40,6 +40,45 @@ Replace `codex` with `claude`, `antigravity`, or `agents` for the corresponding 
 
 Open this repository as your agent workspace. Codex reads `AGENTS.md`; `CLAUDE.md` points to the same instructions. For another workspace or host, explicitly point the agent at this repository's absolute `AGENTS.md` path and have it resolve references relative to the library. Antigravity can use that instruction path in its workspace rules; no host-specific global configuration is silently overwritten.
 
+## Automatic checkout updates (opt-in)
+
+Use a dedicated Agent World clone, not your product repository. After reviewing the trusted repository URL and branch, enable managed updates once. For the canonical upstream clone:
+
+```sh
+python3 scripts/setup_environment.py update enable --remote origin --branch main --url https://github.com/luisthe-dev/agent-world.git
+python3 scripts/setup_environment.py update status
+```
+
+For a fork or another approved remote, use that remote's exact configured URL and approved main/master branch; do not copy the example blindly. Choose the reviewed branch where your normal PR/merge governance publishes changes. Enable does not fetch or change files.
+
+Make the following the normal way you start a new CLI agent session (from the library, or use the absolute setup-script path from your project directory):
+
+```sh
+python3 /path/to/agent-world/scripts/setup_environment.py update launch codex
+python3 /path/to/agent-world/scripts/setup_environment.py update launch claude
+```
+
+You can create a one-time shell alias to the command instead of typing it each time; arguments after the host executable are forwarded unchanged, except for one optional leading `--` separator consumed by the wrapper. Use two separators if the host must receive a literal leading `--`. The wrapper calls the installed CLI in your current working directory, checks once before launch, and keeps a checkout lock while that managed process is active. A simultaneous managed launch returns busy without starting another session; wait for the existing session to close, or use a separate dedicated checkout. It never updates an in-flight managed session. The checkout's selected bundled skills and instructions are available on the next new session; existing project/host instructions and separately installed global/custom skill copies stay untouched.
+
+For direct/unwrapped Codex, Claude, Antigravity or ChatGPT app sessions there is no universal startup hook installed by Agent World. Configure a supported host pre-launch integration exactly once, or run this command **before** opening the host and avoid concurrent sessions against the same clone:
+
+```sh
+python3 /path/to/agent-world/scripts/setup_environment.py update check
+```
+
+Do not invoke updates from within a running agent task. The wrapper protects managed sessions only; it cannot detect unrelated editors, direct Git operations or unwrapped agents. Close all readers of a shared checkout before any manual check or pull. Re-running setup `init` for an enabled checkout checks first and uses the current initializer.
+
+Automatic checks only fetch the pinned remote branch and fast-forward a clean matching checkout. Dirty, divergent, detached, other-branch or misconfigured checkouts are preserved and reported, never stashed, reset or switched. Offline checks continue to use the last available revision for a managed launch. A merge that did not complete blocks launch so you can inspect the checkout. The check has a bounded Git time budget, suppresses interactive Git prompts, and reports before/after commit IDs. No push, background job, task restarting, host configuration change or global skill reinstallation occurs. A trusted remote URL is not code-signature verification; only trust branch changes you actually approve.
+
+The updater always uses the currently installed public-path allowlist, never the incoming revision's allowlist. The reviewed CI workflow at `.github/workflows/agent-world-ci.yml` is included; other new workflow paths are not implicitly approved. If a future release changes the allowlist and introduces a newly permitted path together, the updater reports `skipped_unsafe_paths` and retains the previous checkout. With all managed sessions closed, review the upstream diff and its new path/object modes against the public-source policy before manually integrating the exact reviewed revision with a clean-checkout fast-forward (`git merge --ff-only --no-overwrite-ignore <reviewed-commit>`). Then run the documentation audit, public-index check and tests before launching another session. Do not bypass private-path checks or broaden the allowlist just to make an update pass.
+
+```sh
+python3 scripts/setup_environment.py update disable
+python3 scripts/setup_environment.py update launch --no-update codex
+```
+
+Disable is persistent for this checkout. The launch override is one session only. Existing explicitly installed skill copies can be refreshed through the normal reviewed `skills` workflow; automatic Git updates deliberately never overwrite them.
+
 ## Private goals and preferences
 
 Setup creates ignored `profile/personal.md`, `profile/goals.md`, `profile/preferences.json`, and `profile/agent-overrides.md` with owner-only permissions on POSIX systems. Enter personal/business goals, baselines, targets, review dates, and working preferences there. Blank fields remain unknown. Existing profile files are never overwritten by setup.
@@ -91,6 +130,14 @@ python3 scripts/setup_environment.py skills --target codex --skill chief-of-staf
 ```
 
 Anatomy includes its local examples/runtime helpers; Last30Days includes its engine and conditional references. Check each package's `RUNTIME_REQUIREMENTS.json` and skill instructions before execution. Installation does not install browser/provider dependencies, authorize external publication, configure credentials, create a course/wiki, or start background research. Upstream revision, license, original metadata and local adaptations are documented per skill. Existing shared/global skill copies are preserved; the requested Codex installations use the reviewed bundled versions.
+
+## Creative capability routes
+
+Five instruction-only [creative skills](references/shared/creative-skill-routing.md) map AntiAlgorithm, Scrolltide, Visualize, Claude Shorts and Sprite Stacking concepts to suitable roles. They do not install upstream engines or redistribute proprietary assets.
+
+```sh
+python3 scripts/setup_environment.py skills --target codex --skill creative-divergence --skill scroll-driven-web --skill interactive-visual-explainer --skill cartoon-short-production --skill pixel-sprite-stacking
+```
 
 ## Teacher and video workflows
 

@@ -2,6 +2,10 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
+- For all interactive product flows, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Specify reachable screen states, role and navigation paths, every required control, valid/invalid use, denied states, loading/empty/error feedback, cancel/back/retry and recovery; hand expected state transitions and observable outcomes to Product/PM, Engineering and QA.
+
+- For open creative direction or a requested scroll-linked/interactive experience, route creative-divergence, scroll-driven-web or interactive-visual-explainer as applicable. Review pixel-art experiences only when scoped. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For a requested detailed interactive isometric/mechanical explanatory figure, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `anatomy`. Use the specialized treatment only when it fits the task; preserve source meaning, actual models, approved brand/layouts, accessibility, and applicable gallery/upload authorization.
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md), especially [claims, copy approval and verification](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification).
@@ -34,6 +38,7 @@ Outputs, sized to the request:
 2. **Compose expressive yet focused screens.** Apply non-rigid spatial freedom, the Focus Triad, playful tactile micro-interactions, concise top nav (zero announcement ribbons), bespoke form controls, and outcome-driven 5-Year-Old copy (preserving approved legal copy).
 3. **Stress-test adversarial edge cases.** Load `references/ui-ux/edge-cases-and-adversarial-testing.md` and verify extreme strings, zero/empty states, international currencies, and varied scripts without truncation or overflow.
 4. **Package discrete screen deliverables.** Output `code.html`, 2x `screen.png`, and `DESIGN.md` per `<screen-slug>` ready for frozen-layout frontend implementation.
+5. **Handoff for acquisition pages or explicitly approved redesigns.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); co-own the graphic direction, specify responsive and reduced-motion states, and preserve approved layout/copy on maintenance.
 
 ## 5. Definition of done
 

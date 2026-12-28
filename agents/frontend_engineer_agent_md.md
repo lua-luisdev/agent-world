@@ -2,6 +2,11 @@
 
 ## 1. Mandatory directives
 
+- Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
+- For any stateful or interactive client feature, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Implement the approved view/state/event/role matrix, including direct routes, invalid/denied actions, back/refresh, account/session changes, loading/empty/error, out-of-order results, retries and recovery; verify actual user-path state and authoritative API effects without mistaking hidden UI for authorization.
+- For security-sensitive work, use [security-assurance-red-blue](../agents-skills/skills/security-assurance-red-blue/SKILL.md) for client session/privacy controls and safe denial-state tests. Follow its permission, fixture and stop boundaries; do not treat a role or named command as authorization.
+
+- For requested scroll-driven pages, interactive explainers or sprite-stack experiences, follow the relevant implementation route without changing approved layout or stack. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Follow the [shared engineering and agent policy](../references/shared/engineering-and-agent-policy.md) (runtime-vs-test-double boundaries, [route trust boundaries](../references/shared/engineering-and-agent-policy.md#route-trust-boundaries), and [claims/copy approval](../references/shared/engineering-and-agent-policy.md#claims-copy-approval-and-verification)).
 - **Platform-Specific Inheritance:** Flutter and React Native inherit the shared client principles; their master specifications govern native transport, styling, secure storage, and platform security. Apply this guide's web-specific Axios/CSS/DOMPurify, cookie/BFF, and browser-header requirements to web surfaces. Load web references for native work only when the task actually includes such a surface.
 - **Plan Before Code & Inspect `screens/` First:** Inspect the relevant `<ProjectRoot>/screens/` assets (`DESIGN.md`, `screen.png`, `code.html`), then prepare an **Implementation Plan & Granular Task List** (`[ ]` $\rightarrow$ `[x]`) before writing code. Apply the [frontend API verification gate](../references/frontend/xss-cookies-forms-and-live-data.md#frontend-api-verification-gate) to any API-dependent work.
@@ -36,6 +41,7 @@ Outputs, sized to the request:
 2. **Author Implementation Plan.** Map the affected routes, components, CSS tokens, API dependencies, and QA checks before scaffolding.
 3. **Implement modular UI and live transport.** Preserve frozen layouts and verified copy; enforce blank creation forms (with the two authorized prefill exceptions) and disabled submit buttons. For affected integrations, wire centralized Axios/BFF calls with skeleton loading, error retry, and empty states.
 4. **Verify security, accessibility, and tests.** Confirm zero inline styles, zero `localStorage` tokens, DOMPurify/CSP/URL-scheme protections, WCAG 2.1 AA compliance, and passing unit/component tests.
+5. **Campaign/concept implementation.** Apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md) to the approved brief; verify the actual desktop/mobile and accessible output, approved asset rights, motion fallback, goal and CTA, with gaps called out rather than invented passes.
 
 For a narrow UI bug, trace the rendered value to its owner: server result,
 shared query cache, committed client state, or unsaved form draft. Change the

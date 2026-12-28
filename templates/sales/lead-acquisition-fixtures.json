@@ -1,0 +1,53 @@
+[
+  {
+    "fixture": "strong private lead",
+    "synthetic": true,
+    "lead": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "evidence": [{"id": "E1", "source": "https://example.invalid/studio-bookings", "observed_at": "2026-01-12", "observation": "Booking form requests a phone call for available slots.", "status": "verified"}],
+      "specific_friction_evidence_id": "E1",
+      "delivery_fit": true,
+      "buyer_route": true,
+      "demo_adds_value": true,
+      "within_concept_budget": true
+    },
+    "expected": "internal_concept"
+  },
+  {
+    "fixture": "weak private lead",
+    "synthetic": true,
+    "lead": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "evidence": [{"id": "E2", "source": "https://example.invalid/studio", "observed_at": "2026-01-12", "observation": "Website palette looks dated; demand for changes is inferred.", "status": "inferred"}],
+      "specific_friction_evidence_id": "E2",
+      "delivery_fit": null,
+      "buyer_route": null,
+      "demo_adds_value": true,
+      "within_concept_budget": true
+    },
+    "expected": "hold_research"
+  },
+  {
+    "fixture": "public tender",
+    "synthetic": true,
+    "lead": {
+      "kind": "procurement",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "evidence": [{"id": "E3", "source": "https://example.invalid/procurement/notice", "observed_at": "2026-01-12", "observation": "Issuer published a formal notice with eligibility and deadline.", "status": "verified"}],
+      "official_notice_evidence_id": "E3",
+      "deadline_at": "2026-02-01T17:00:00+01:00",
+      "checked_at": "2026-01-12T12:00:00+01:00",
+      "open_status": true,
+      "mandatory_requirements_met": true
+    },
+    "expected": "formal_process_review"
+  }
+]

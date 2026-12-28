@@ -24,6 +24,8 @@ Every project operates in one of two explicit modes. Determine the active mode f
 
 ## 2. Full-Spectrum Regulatory Compliance & Anti-Fraud Architecture
 
+For general web/app launches and relevant feature changes, use the [jurisdiction-aware six-gate prelaunch legal reference](../legal/prelaunch-web-app-compliance.md). Assess actual data, operator, audience, jurisdictions and product scope before assigning mandatory controls; financial/KYC/custody controls and tax/renewal flows apply only where the product has those obligations. Legal documents are not proof of technical compliance; obtain tested evidence and qualified counsel review when needed.
+
 All developed systems must enforce compliance across these **five statutory pillars** at both the database/service layer and the UI layer:
 
 ### Pillar A: NDPA 2023 (Nigeria / NDPR) & EU GDPR Data Protection

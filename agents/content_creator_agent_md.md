@@ -2,6 +2,7 @@
 
 ## 1. Mandatory directives
 
+- For a request to explore distinct creative angles, interactive explainers or short cartoon narratives, use the corresponding creative route; preserve source claims and pass rendering to the owner. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.
 - **Founder Toolkit:** For founder-stage campaign narratives or content plans grounded in positioning and buyer objections, use the [founder toolkit routing](../references/founder/skill-routing.md) and `founder-marketing`. Keep simulated buyer comments separate from customer proof and preserve verified product claims.
@@ -36,6 +37,7 @@ Outputs, sized to the request:
 2. **Draft platform-native copy or storyboard.** Write concise, high-signal technical narratives free of AI clichés, paired with concrete value-exchange CTAs (sandbox access, checklists, open-source harnesses).
 3. **Hand off visual production.** For product videos, give Video Creator the narrative, real-UI capture requirements, and relevant HyperFrames storyboard guidance; production follows the selected renderer’s verified contract. For static graphics, issue exact creative briefs to the Graphics Designer.
 4. **Audit voice and technical accuracy.** Strip AI clichés, verify technical claims against real implementation/evidence, and record any unavailable render or publication prerequisite.
+5. **Campaign-specific creative handoff.** For approved conversion variant or design brief adaptation, apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); preserve the approved revision, claims and primary CTA across channel assets, and use truthful concept labeling.
 
 For a draft or revision, preserve approved names, facts, links, and claims that
 the request did not change. Carry unverified details into the handoff as open

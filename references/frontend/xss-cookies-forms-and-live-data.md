@@ -2,6 +2,12 @@
 
 This guide establishes the non-negotiable systems engineering standards for defending client-side applications against Cross-Site Scripting (XSS), securing authentication credentials and cookies, enforcing clean form input hygiene (never prefilled), and integrating live backend APIs via Axios with zero runtime mocks.
 
+## Frontend API verification gate
+
+- For frontend changes that depend on backend behavior, review the published OpenAPI specification or `docs/API_DOCUMENTATION.md` and smoke-test the affected endpoints in the appropriate environment before implementing the dependent integration. Record the live verification evidence for the affected flow.
+- If an affected contract or endpoint is unavailable, identify the blocker for the backend owner and continue independent work. Production integration requires real provider or backend responses.
+- For copy, layout, accessibility, and other UI changes that can be implemented and verified independently of backend behavior, proceed with the project's applicable UI checks. If a change affects an API-dependent behavior, such as form submission or validation driven by a server response, apply the live verification gate to that flow.
+
 ---
 
 ## 1. Cross-Site Scripting (XSS) Prevention & DOM Sanitization
@@ -142,10 +148,8 @@ All creation inputs must initialize with an empty string (`""`) and utilize clea
 ## 4. Live Data Fetching & Centralized Axios Client
 
 ### A. The API Confirmation Handshake Protocol
-Before building or refactoring UI components:
-1. **Contract Review:** Read `docs/API_DOCUMENTATION.md` and `docs/openapi.yaml`.
-2. **Reachability Check:** Execute an automated check (curl or health check) to verify that the target endpoints exist and return the expected envelope.
-3. **No Mocks:** Never scaffold UI components that read from hardcoded dummy arrays or offline mock files.
+
+Apply the [frontend API verification gate](#frontend-api-verification-gate). For affected integrations, smoke-test the endpoint and verify the response envelope against the published contract. Production components must consume real responses. Keep mock data in test fixtures.
 
 ### B. Production-Grade Centralized Axios Configuration
 Create a single centralized Axios instance (e.g., `src/lib/axios.ts` or `src/services/apiClient.ts`):

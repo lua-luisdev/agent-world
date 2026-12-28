@@ -132,6 +132,24 @@ class AgentTraceTests(unittest.TestCase):
         candidate['runs'].pop()
         with self.assertRaises(ValueError): compare(self.pack,self.runs,candidate)
 
+    def test_rejects_reused_run_ids_across_different_trial_keys(self):
+        candidate = self.candidate()
+        candidate['runs'][0]['run_id'] = self.runs['runs'][1]['run_id']
+        with self.assertRaisesRegex(ValueError, 'same run reused across arms'):
+            compare(self.pack, self.runs, candidate)
+        candidate = self.candidate()
+        baseline_ids = [r['run_id'] for r in self.runs['runs']]
+        for record, reused in zip(candidate['runs'], baseline_ids[1:] + baseline_ids[:1]):
+            record['run_id'] = reused
+        with self.assertRaisesRegex(ValueError, 'same run reused across arms'):
+            compare(self.pack, self.runs, candidate)
+
+    def test_rejects_reused_run_id_for_same_trial_key(self):
+        candidate = self.candidate()
+        candidate['runs'][0]['run_id'] = self.runs['runs'][0]['run_id']
+        with self.assertRaisesRegex(ValueError, 'same run reused across arms'):
+            compare(self.pack, self.runs, candidate)
+
     def test_incomplete_trace_and_duplicate_trials(self):
         record=self.run_record('resume-checkpoint')
         record['trace_complete']=False

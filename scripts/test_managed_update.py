@@ -167,6 +167,37 @@ class ManagedUpdateTests(unittest.TestCase):
         self.assertEqual(check(self.repo)['status'], 'skipped_unsafe_paths')
         self.assertEqual((self.repo / 'profile/preferences.json').read_text(), 'private-custom-value')
 
+    def test_reviewed_ci_workflow_is_allowed(self):
+        tip = self.advance('.github/workflows/agent-world-ci.yml', 'name: reviewed CI\n')
+        self.assertEqual(check(self.repo)['status'], 'updated')
+        self.assertEqual(self.head(), tip)
+
+    def test_incoming_allowlist_cannot_authorize_its_own_new_paths(self):
+        allowlist = self.writer / 'scripts/check_public_index.py'
+        with allowlist.open('a') as f:
+            f.write("\nPUBLIC_FILES.add('.github/workflows/unreviewed.yml')\n")
+        self.advance('.github/workflows/unreviewed.yml', 'name: unreviewed CI\n', force_add=True)
+        result = check(self.repo)
+        self.assertEqual(result['status'], 'skipped_unsafe_paths')
+        self.assertIn('review the allowlist', result['reason'])
+        self.assertEqual(self.head(), self.base_sha)
+        self.assertFalse((self.repo / '.github/workflows/unreviewed.yml').exists())
+        self.assertEqual((self.repo / 'scripts/check_public_index.py').read_bytes(),
+                         (ROOT / 'scripts/check_public_index.py').read_bytes())
+
+    def test_rename_from_unmanaged_path_refused(self):
+        # Model an older checkout with a tracked unmanaged file without touching private data.
+        tip = self.advance('.github/private.txt', 'fixture only\n', force_add=True)
+        self.git(self.repo, 'pull', '--ff-only', 'origin', 'main')
+        self.assertEqual(self.head(), tip)
+        (self.writer / 'scripts/renamed-note.txt').parent.mkdir(exist_ok=True)
+        self.git(self.writer, 'mv', '.github/private.txt', 'scripts/renamed-note.txt')
+        self.commit(self.writer)
+        self.git(self.writer, 'push', 'origin', 'main')
+        self.assertEqual(check(self.repo)['status'], 'skipped_unsafe_paths')
+        self.assertEqual(self.head(), tip)
+        self.assertTrue((self.repo / '.github/private.txt').exists())
+
     def test_ignored_custom_collision_refused(self):
         (self.repo / 'scripts/local-note.txt').write_text('local note')
         self.advance('scripts/local-note.txt', 'upstream note', force_add=True)

@@ -29,6 +29,15 @@ Outputs include a versioned empirical forecast, a pattern test with a baseline a
 4. **Qualify the ticket separately.** Maximize the defensible all-win probability subject to the requested payout and leg limits. Compare shorter alternatives. Record the exact candidate pool and pick one leg per fixture. Use the [Scheduled Virtuals probability and replay protocol](../references/forecasting/scheduled-virtuals-probability-and-replay.md) for price checks, dependence scenarios, and pass or paper-test decisions. An odds target does not supply missing evidence.
 5. **Reconcile.** Match the official result and the selected market by product, season, round and fixture. Append the actual score, settlement, forecast error and selection or price discrepancies. Score resolved leg outcomes and count full ticket wins separately from adjusted settlements, voids and pending results. Preserve overlapping ticket membership for evaluation.
 
+If a pattern was chosen after inspecting outcomes, label the observed result
+exploratory. Do not promote it using a score on selected fixtures versus a
+baseline scored on all fixtures, or use prices first captured after kickoff
+in a pregame replay. Freeze the rule on earlier complete rounds. On untouched
+later rounds, compare both forecasts on the same opportunities, then report
+the selected subset with its coverage separately. When there is no untouched
+sample, freeze the rule now and start a paper-only prospective check. Report
+**no promotion** until the comparison and contamination checks pass.
+
 ## 5. Definition of done
 
 - Each historical result and proposed paper entry maps to a traceable simulation league, round and fixture. The record distinguishes train, holdout and forward observations.

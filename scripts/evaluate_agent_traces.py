@@ -243,6 +243,8 @@ def compare(pack, baseline, candidate):
     b_runs = {(r['case_id'], r['trial']): r for r in baseline['runs']}
     c_runs = {(r['case_id'], r['trial']): r for r in candidate['runs']}
     require(b_runs.keys() == c_runs.keys(), 'unmatched case/trial keys; do not drop failures')
+    require({r['run_id'] for r in b_runs.values()}.isdisjoint(
+        r['run_id'] for r in c_runs.values()), 'same run reused across arms')
     require(not b['cases_missing'] and not c['cases_missing'], 'comparison omits required cases')
     b_scores = {(r['case_id'], r['trial']): r for r in b['results']}
     c_scores = {(r['case_id'], r['trial']): r for r in c['results']}
@@ -250,7 +252,6 @@ def compare(pack, baseline, candidate):
     for key, before in b_runs.items():
         after = c_runs[key]
         require(all(before[k] == after[k] for k in META_MATCH), f'uncontrolled comparison: {key[0]} trial {key[1]}')
-        require(before['run_id'] != after['run_id'], 'same run reused across arms')
         require(before['trace_complete'] and after['trace_complete'], 'incomplete trace comparison')
         if b_scores[key]['pass'] and not c_scores[key]['pass']:
             regressions.append(key)

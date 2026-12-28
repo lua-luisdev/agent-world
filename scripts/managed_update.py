@@ -189,9 +189,12 @@ def check_locked(git, gitdir, disabled=False):
             return report('skipped_diverged', before, reason='local history cannot fast-forward')
         # Protect private and non-library paths even if an upstream commit tracks them.
         from check_public_index import public_path
-        paths = git.run('diff', '--name-only', '-z', before, tip, raw=True)[1].split('\0')
+        # Use only the installed allowlist; incoming code cannot expand its own authority.
+        # Disable rename detection so both the old and new paths are validated.
+        paths = git.run('diff', '--no-renames', '--name-only', '-z', before, tip, raw=True)[1].split('\0')
         if any(not public_path(path) for path in paths if path):
-            return report('skipped_unsafe_paths', before, reason='incoming changes touch private/unmanaged paths')
+            return report('skipped_unsafe_paths', before,
+                          reason='incoming changes touch private/unmanaged paths; review the allowlist and update manually')
         # Changed files must remain ordinary source files (no new symlinks/gitlinks).
         for entry in git.run('ls-tree', '-r', '-z', tip, raw=True)[1].split('\0'):
             if not entry:

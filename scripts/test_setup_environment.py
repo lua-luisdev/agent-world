@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -58,6 +60,38 @@ class SetupTests(unittest.TestCase):
         prefs.write_text(json.dumps(data))
         select_agents(['example'], self.root)
         self.assertEqual(json.loads(prefs.read_text())['preferred_agents'], {})
+
+    def test_prefer_accepts_a_known_role_in_a_fresh_profile(self):
+        result = self.run_prefer('example')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        data = json.loads((self.root / 'profile/preferences.json').read_text())
+        self.assertEqual(data['enabled_agents'], [])
+        self.assertEqual(data['preferred_agents'], {'planning': 'example'})
+
+    def test_prefer_rejects_an_unknown_role_in_a_fresh_profile(self):
+        result = self.run_prefer('unknown')
+        self.assertEqual(result.returncode, 1)
+        self.assertIn('must be known and enabled', result.stderr)
+        data = json.loads((self.root / 'profile/preferences.json').read_text())
+        self.assertEqual(data['preferred_agents'], {})
+
+    def test_prefer_rejects_a_role_excluded_by_selection(self):
+        (self.root / 'agents/other_agent_md.md').write_text('# Other')
+        select_agents(['other'], self.root)
+        prefs = self.root / 'profile/preferences.json'
+        before = prefs.read_bytes()
+        result = self.run_prefer('example')
+        self.assertEqual(result.returncode, 1)
+        self.assertIn('must be known and enabled', result.stderr)
+        self.assertEqual(prefs.read_bytes(), before)
+
+    def run_prefer(self, agent):
+        scripts = self.root / 'scripts'
+        scripts.mkdir(exist_ok=True)
+        script = shutil.copyfile(ROOT / 'scripts/setup_environment.py', scripts / 'setup_environment.py')
+        return subprocess.run(
+            [sys.executable, script, 'prefer', 'planning', agent], capture_output=True, text=True,
+        )
 
     def test_dry_run_has_no_destination_effect(self):
         self.assertEqual(install_skills(['example-skill'], self.destination, self.root, dry_run=True), ['example-skill'])

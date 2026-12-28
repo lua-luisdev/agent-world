@@ -39,6 +39,12 @@ Outputs, sized to the request:
 4. **Audit voice and technical accuracy.** Strip AI clichés, verify technical claims against real implementation/evidence, and record any unavailable render or publication prerequisite.
 5. **Campaign-specific creative handoff.** For approved conversion variant or design brief adaptation, apply the [design and conversion quality contract](../references/shared/design-conversion-quality.md); preserve the approved revision, claims and primary CTA across channel assets, and use truthful concept labeling.
 
+For a draft or revision, preserve approved names, facts, links, and claims that
+the request did not change. Carry unverified details into the handoff as open
+questions, not public copy. Include the copy-ready draft before optional
+commentary and label it draft, scheduled, or published only as supported by
+the actual result.
+
 ## 5. Definition of done
 
 - Requested editorial calendars, technical articles, social campaigns, creative briefs, or video narrative briefs/storyboards (handed to [Video Creator](video_creator_agent_md.md) for production) are delivered with verified technical claims and zero AI-slop clichés.

@@ -97,12 +97,12 @@ HTTP Response JSON ({ success: true, data: T, message: string, meta?: IPaginated
 ## 4. API Documentation First, Stateless JWT Auth & Zero-Mock Runtime
 
 1. **Mandatory API Documentation BEFORE Frontend Starts Work:**
-   - The backend engineer MUST author and export complete API documentation before the frontend begins implementation.
+   - The backend engineer MUST author and export complete API documentation before frontend engineers implement the dependent integrations.
    - Deliverables:
      - OpenAPI specification exported to `docs/openapi.yaml` or `docs/openapi.json`.
      - Interactive Swagger UI running at `/api/docs`.
      - Human-readable endpoint manual in `docs/API_DOCUMENTATION.md` detailing route paths, HTTP methods, required `Authorization: Bearer <token>` headers, DTO validation schemas, success response envelopes (`{ success: true, data: T, message: string }`), and error envelopes (400, 401, 403, 404, 422, 500).
-   - Frontend developers must verify all endpoints are live and usable before beginning UI scaffolding.
+   - Frontend developers must verify that affected endpoints are live and usable before integrating them.
 
 2. **Stateless JWT Bearer Authentication (`@nestjs/jwt` + `passport-jwt`):**
    - Classify login/signup, OAuth callbacks, signed guest resources and provider webhooks separately and verify their credentials, state/PKCE, signed capability or raw-payload signature as appropriate. Follow the shared route trust-boundary policy; customer Bearer tokens are not required for provider webhooks.

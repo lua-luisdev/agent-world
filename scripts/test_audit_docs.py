@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-"""Focused unit tests for the 7-section heading validator in scripts/audit_docs.py."""
+"""Regression tests for master specification structure and routing."""
+from pathlib import Path
+import tempfile
 import unittest
-from audit_docs import EXPECTED_SEVEN_SECTIONS, validate_seven_section_headings
+from unittest.mock import patch
+
+from audit_docs import EXPECTED_SEVEN_SECTIONS, run_audit, validate_seven_section_headings
 
 
 def build_valid_doc(extra_body: str = '') -> str:
@@ -46,6 +50,93 @@ class TestSevenSectionValidator(unittest.TestCase):
     def test_ignores_headings_inside_tilde_fences(self):
         fenced = '~~~markdown\n## Another Fake Heading\n## 7. Post-task review\n~~~\n'
         self.assertEqual(validate_seven_section_headings(build_valid_doc(fenced)), [])
+
+
+class TestRoleTables(unittest.TestCase):
+    target = 'agents/sample_agent_md.md'
+    link = f'[sample]({target})'
+    row = f'| Sample | {link} | Reference |\n'
+    headings = {
+        'AGENTS.md': '## 1. Domain-to-Agent Auto-Routing Matrix',
+        'PROJECT_INDEX.md': '## Master specifications',
+    }
+    headers = {
+        'AGENTS.md': '| Task Domain / Trigger | Primary Master Specification(s) | Progressive-Disclosure References |',
+        'PROJECT_INDEX.md': '| Area | Specification | Primary references |',
+    }
+
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        (self.root / 'agents').mkdir()
+        (self.root / self.target).write_text(
+            build_valid_doc('**Owns:** scope. **Collaborates on:** work. **Escalates:** conflicts.'),
+        )
+        override = patch('audit_docs.ROOT', self.root)
+        override.start()
+        self.addCleanup(override.stop)
+        for name in self.headings:
+            self.write_table(name, self.row)
+
+    def write_table(self, name, rows):
+        (self.root / name).write_text(
+            f'{self.headings[name]}\n\n{self.headers[name]}\n'
+            f'| --- | --- | --- |\n{rows}\n## Other links\n\nSee {self.link}.\n',
+        )
+
+    def test_accepts_one_entry_per_table(self):
+        self.assertEqual(run_audit(), [])
+
+    def test_requires_entries_in_the_specification_column(self):
+        for name in self.headings:
+            with self.subTest(document=name):
+                self.write_table(name, f'| {self.link} | No role | {self.link} |\n')
+                self.assertEqual(run_audit(), [f'{name}: missing role table entry: {self.target}'])
+                self.write_table(name, self.row)
+
+    def test_rejects_duplicate_entries(self):
+        for name in self.headings:
+            with self.subTest(document=name):
+                self.write_table(name, self.row * 2)
+                self.assertEqual(run_audit(), [f'{name}: duplicate role table entry (2x): {self.target}'])
+                self.write_table(name, self.row)
+
+    def test_ignores_entries_in_fenced_examples(self):
+        self.write_table('AGENTS.md', f'```markdown\n{self.row}```\n')
+        self.assertEqual(run_audit(), [f'AGENTS.md: missing role table entry: {self.target}'])
+
+    def test_ignores_a_detached_row_in_the_routing_section(self):
+        self.write_table('AGENTS.md', f'\nExample below the table.\n\n{self.row}')
+        self.assertEqual(run_audit(), [f'AGENTS.md: missing role table entry: {self.target}'])
+
+    def test_unrelated_tables_cannot_supply_or_duplicate_role_entries(self):
+        unrelated = f'\n| Example case | Example Markdown | Note |\n| --- | --- | --- |\n{self.row}'
+        for name in self.headings:
+            with self.subTest(document=name):
+                self.write_table(name, unrelated)
+                self.assertEqual(run_audit(), [f'{name}: missing role table entry: {self.target}'])
+                self.write_table(name, self.row + unrelated)
+                self.assertEqual(run_audit(), [])
+
+    def test_fence_terminates_the_designated_table(self):
+        for name in self.headings:
+            with self.subTest(document=name):
+                self.write_table(name, f'~~~markdown\nexample\n~~~\n{self.row}')
+                self.assertEqual(run_audit(), [f'{name}: missing role table entry: {self.target}'])
+                self.write_table(name, self.row)
+
+    def test_inline_code_cannot_supply_role_entry(self):
+        for name in self.headings:
+            with self.subTest(document=name):
+                self.write_table(name, f'| Sample | ``[`sample`]({self.target})`` | Reference |\n')
+                self.assertEqual(run_audit(), [f'{name}: missing role table entry: {self.target}'])
+                self.write_table(name, self.row)
+
+    def test_escaped_pipe_stays_inside_its_cell(self):
+        for name in self.headings:
+            self.write_table(name, f'| Sample \\| Example | [`sample`]({self.target}) | Reference |\n')
+        self.assertEqual(run_audit(), [])
 
 
 if __name__ == '__main__':

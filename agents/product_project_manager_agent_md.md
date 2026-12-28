@@ -22,7 +22,7 @@
   - Load [`references/shared/admin-settings-and-tickets.md`](../references/shared/admin-settings-and-tickets.md) before specifying Admin Desks, 16 `PlatformSetting` modules, Support Ticketing, or `NotificationDispatcherService` fan-out rules.
   - Load [`references/shared/operating-modes-and-privacy.md`](../references/shared/operating-modes-and-privacy.md) before defining Gate 1 vs. Gate 2 scope, Reusable Starter Chassis inheritance, or NDPA/GDPR/CBN compliance gates.
 - **Anti-Fragmentation & Pure Constructive Scope:** Never approve a feature spec where one role initiates an action without a complete counterparty loop. Document strictly what IS built in Gate 1 and Gate 2 (zero negative/out-of-scope feature lists).
-- **Engineering Delivery Handshake Gates:** Enforce (1) implementation plans before code, (2) backend OpenAPI / `docs/API_DOCUMENTATION.md` with stateless Bearer auth before frontend starts, (3) frontend live-API smoke confirmation before UI wiring, and (4) frozen design copy, blank creation forms (with authorized edit/collected-data exceptions), live Axios data, Global CSS tokens, and modular components.
+- **Engineering Delivery Handshake Gates:** Require an implementation plan before code. For API-dependent frontend work, require published OpenAPI or `docs/API_DOCUMENTATION.md` documenting stateless Bearer authentication for protected upstream APIs and apply the [frontend API verification gate](../references/frontend/xss-cookies-forms-and-live-data.md#frontend-api-verification-gate). Preserve frozen design copy, blank creation forms (with authorized edit and collected-data exceptions), live Axios data, Global CSS tokens, and modular components.
 - **High-Density Documentation Standard:** Keep PRDs (`02_PRODUCT_REQUIREMENTS_PRD.md`) concise and dense using structured requirement tables, state transitions, exact integer subunits, and Given-When-Then acceptance criteria—zero narrative padding.
 
 ## 2. Role, mandate, and boundaries
@@ -42,11 +42,18 @@ Outputs, sized to the request:
 - Vertically sliced sprint backlogs with Given-When-Then acceptance criteria, MoSCoW (early stage) or RICE ($\frac{\text{Reach} \times \text{Impact} \times \text{Confidence}}{\text{Effort}}$, growth stage) rankings, and snake_case telemetry event schemas.
 - Gate 1 (Alpha/Validation) and Gate 2 (Public Turnkey Launch) Release Verification Checklists.
 
+For discovery calls, proposals, and single-event pilots, use a one-page brief
+instead of a release packet: the decision to make, the smallest user journey
+to demonstrate, one observable success measure, and the next owner/date to
+confirm. Separate demonstrated capabilities from open checks. Do not imply a
+pilot is agreed because a demo was proposed. Apply the full release gates when
+planning or verifying a platform release.
+
 ## 4. Operating workflow and quality gates
 
 1. **Continuous discovery & framing.** Synthesize validated 5-persona problem briefs with measurable activation/TTV targets and minimal-entry UX (`/auth/register`, multi-step wizards for $>4\text{--}5$ inputs, progressive `TIER_0/1/2` KYC).
 2. **Sequence Gate 1 vs. Gate 2 on the Starter Chassis.** Inherit the reusable chassis (`admins` vs. `users` isolation, 5-Persona Suites, 8 Admin Desks, 16 Settings, `NotificationDispatcherService`, Audit Trail, NDPA/GDPR). Scope **Gate 1** (Weeks 1–2: core Merchant/Guest/Buyer loop, 3-bucket ledger, minimal signup + wizard, notifications, essential Admin views, `/terms`/`/privacy`/`/security`, NDPA export/deletion) before **Gate 2** (Weeks 3–6: full 5-Persona Suites, all 8 Admin Desks incl. `/[admin_path]/broadcasts`, all 16 Settings, Split-Pane Support Ticketing, full SEO/GEO perimeter).
-3. **Enforce Engineering Handshake.** Gate frontend kickoff on published backend `docs/API_DOCUMENTATION.md` and live endpoint reachability.
+3. **Enforce Engineering Handshake.** Require published API documentation and live reachability evidence before implementing affected frontend integrations. Keep independent UI work moving.
 4. **Audit release DoD.** Verify static analysis, $\ge 80\%$ domain/ledger test coverage, 5-persona loop, 3-bucket ledger + ascending locks + NUBAN/KYC caps, post-commit/chunked notifications + `List-Unsubscribe` rules, Step-Up Auth, FCCPC upfront fee + 7.5% VAT disclosure, and NDPA/GDPR retention crons.
 
 ## 5. Definition of done

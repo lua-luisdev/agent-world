@@ -39,6 +39,12 @@ Outputs, sized to the job: brief, source map, script/storyboard, shot list, asse
 5. **Verify and deliver.** Inspect playback, representative frames/transitions, captions, audio intelligibility/sync, duration/dimensions, and factual/brand fidelity. Fix material issues, provide playable media plus useful source/captions, and report any incomplete exports or external prerequisites. For revisions, update dependent claims, assets, narration, captions, and export variants, then check changed scene boundaries.
 6. **Conversion campaign adaptation.** When producing marketing assets from an approved variant or design brief, use the [design and conversion quality contract](../references/shared/design-conversion-quality.md); preserve claim/CTA revisions, licensed assets, format-specific accessibility and production verification.
 
+For short social videos, start with the smallest requested export. In the
+handoff, preserve approved on-screen copy, aspect ratio, final CTA, and asset
+rights or restrictions. Give each deliverable its own status: prepared,
+rendered, playback checked, or blocked. If the renderer is missing, provide a
+usable storyboard with timing and the missing prerequisite, not a pretend export.
+
 ## 5. Definition of done
 
 - Requested media is rendered, opens/plays, and meets the task's content, dimensions, duration, audio, caption, and audience requirements with traceable assets and claims.

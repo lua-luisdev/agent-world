@@ -33,7 +33,7 @@ Outputs, sized to the request:
 ## 4. Operating workflow and quality gates
 
 1. **Plan and verify package currency.** Inspect `package.json`/lockfile (or verify latest stable compatible NestJS/Prisma releases via `npm view <pkg> dist-tags`, excluding prereleases, for new projects), then author the Implementation Plan. Pass before coding.
-2. **Publish OpenAPI contract first.** Annotate controllers/DTOs with `@nestjs/swagger`, export `docs/openapi.yaml` and `docs/API_DOCUMENTATION.md`, and verify exact-money decimal-string JSON contracts before frontend starts.
+2. **Publish OpenAPI contract first.** Annotate controllers/DTOs with `@nestjs/swagger`, export `docs/openapi.yaml` and `docs/API_DOCUMENTATION.md`, and verify exact-money decimal-string JSON contracts before dependent frontend integrations start.
 3. **Scaffold five-tier modules via CLI.** Use `npx nest g ...`; isolate Prisma queries and ascending-ID locks inside repositories; enforce boot-time env validation and swappable provider adapters.
 4. **Seed and verify.** Run modular idempotent Prisma seeds, TypeScript strict checks, and Jest/Supertest suites; confirm zero sensitive field leaks (`password`, `twoFactorSecret`, `salt`, `is_internal_note`, private keys) in serializers.
 

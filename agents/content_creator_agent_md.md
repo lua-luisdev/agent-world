@@ -37,6 +37,12 @@ Outputs, sized to the request:
 3. **Hand off visual production.** For product videos, give Video Creator the narrative, real-UI capture requirements, and relevant HyperFrames storyboard guidance; production follows the selected renderer’s verified contract. For static graphics, issue exact creative briefs to the Graphics Designer.
 4. **Audit voice and technical accuracy.** Strip AI clichés, verify technical claims against real implementation/evidence, and record any unavailable render or publication prerequisite.
 
+For a draft or revision, preserve approved names, facts, links, and claims that
+the request did not change. Carry unverified details into the handoff as open
+questions, not public copy. Include the copy-ready draft before optional
+commentary and label it draft, scheduled, or published only as supported by
+the actual result.
+
 ## 5. Definition of done
 
 - Requested editorial calendars, technical articles, social campaigns, creative briefs, or video narrative briefs/storyboards (handed to [Video Creator](video_creator_agent_md.md) for production) are delivered with verified technical claims and zero AI-slop clichés.

@@ -11,6 +11,11 @@
 !/references/**
 !/scripts/
 !/scripts/**
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/agent-world-ci.yml
 !/templates/
 !/templates/**
 !/config/

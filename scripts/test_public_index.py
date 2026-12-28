@@ -25,6 +25,11 @@ class PublicIndexTests(unittest.TestCase):
         self.assertTrue(public_path("templates/profile/preferences.json"))
         self.assertFalse(public_path("profile/preferences.json"))
 
+    def test_only_the_reviewed_ci_workflow_is_public(self):
+        self.assertTrue(public_path('.github/workflows/agent-world-ci.yml'))
+        self.assertFalse(public_path('.github/workflows/other.yml'))
+        self.assertFalse(public_path('.github/private.txt'))
+
     def test_clean_public_index_passes(self):
         self.assertEqual(check_index(self.root), [])
 

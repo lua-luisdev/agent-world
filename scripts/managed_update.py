@@ -188,11 +188,14 @@ def check_locked(git, gitdir, disabled=False):
         if git.run('merge-base', '--is-ancestor', before, tip, allowed=(0, 1))[0]:
             return report('skipped_diverged', before, reason='local history cannot fast-forward')
         # Protect private and non-library paths even if an upstream commit tracks them.
-        from check_public_index import public_path
+        try:
+            from check_public_index import public_path
+        except ModuleNotFoundError:
+            from scripts.check_public_index import public_path
         # Use only the installed allowlist; incoming code cannot expand its own authority.
         # Disable rename detection so both the old and new paths are validated.
-        paths = git.run('diff', '--no-renames', '--name-only', '-z', before, tip, raw=True)[1].split('\0')
-        if any(not public_path(path) for path in paths if path):
+        paths = {p for p in git.run('diff', '--no-renames', '--name-only', '-z', before, tip, raw=True)[1].split('\0') if p}
+        if any(not public_path(path) for path in paths):
             return report('skipped_unsafe_paths', before,
                           reason='incoming changes touch private/unmanaged paths; review the allowlist and update manually')
         # Changed files must remain ordinary source files (no new symlinks/gitlinks).
@@ -229,6 +232,21 @@ def check(root=ROOT, disabled=False, seconds=30):
         return report('busy', reason=str(exc))
     except (UpdateError, OSError) as exc:
         return report('unavailable', reason=str(exc) if isinstance(exc, UpdateError) else 'local IO failed')
+
+
+def should_check_on_init(root=ROOT):
+    """Return True only when managed updates are enabled or config requires validation."""
+    gitdir = Path(root) / '.git'
+    path = gitdir / CONFIG
+    if not path.exists() and not path.is_symlink():
+        return False
+    if gitdir.is_symlink() or not gitdir.is_dir():
+        return True
+    try:
+        config = read_config(gitdir)
+    except UpdateError:
+        return True
+    return bool(config and config['enabled'])
 
 
 def initialize(root, argv):
@@ -289,7 +307,8 @@ def main(argv=None, root=ROOT):
                     # Session lock remains held until the child exits. Never run a shell.
                     # Launch in caller's current project; do not write project settings.
                     try:
-                        return subprocess.run([args.host, *args.host_args]).returncode
+                        host_args = args.host_args[1:] if args.host_args[:1] == ['--'] else args.host_args
+                        return subprocess.run([args.host, *host_args]).returncode
                     except OSError:
                         print('Managed host executable unavailable.', file=sys.stderr)
                         return 1

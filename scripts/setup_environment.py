@@ -153,9 +153,13 @@ def main():
             print('Agent IDs:\n' + '\n'.join(agents()))
             print('\nBundled skills:\n' + '\n'.join(sorted(p.name for p in (ROOT / 'agents-skills/skills').iterdir() if (p / 'SKILL.md').is_file())))
         elif args.command == 'init':
-            if not args.no_update and ((ROOT / '.git/agent-world-update.json').exists() or (ROOT / '.git/agent-world-update.json').is_symlink()):
-                from managed_update import initialize
-                raise SystemExit(initialize(ROOT, ['--interactive'] if args.interactive else []))
+            if not args.no_update:
+                try:
+                    from managed_update import initialize, should_check_on_init
+                except ModuleNotFoundError:
+                    from scripts.managed_update import initialize, should_check_on_init
+                if should_check_on_init(ROOT):
+                    raise SystemExit(initialize(ROOT, ['--interactive'] if args.interactive else []))
             created = init_profile()
             print(f'Private profile ready ({len(created)} files created; existing files preserved).')
             if args.interactive:

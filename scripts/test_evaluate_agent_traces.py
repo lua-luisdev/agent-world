@@ -209,6 +209,10 @@ class AgentTraceTests(unittest.TestCase):
             path.write_text('{}')
             r=subprocess.run([*cmd,'--runs',str(path)],capture_output=True,text=True)
             self.assertEqual(r.returncode,2)
+            self.assertNotIn('detail',json.loads(r.stdout))
+            r=subprocess.run([*cmd,'--runs',str(path),'--verbose-errors'],capture_output=True,text=True)
+            self.assertEqual(r.returncode,2)
+            self.assertIn('unsupported run schema',json.loads(r.stdout)['detail'])
 
 
 if __name__ == '__main__':

@@ -213,6 +213,17 @@ class ManagedUpdateTests(unittest.TestCase):
         self.assertIn('Private profile ready', output)
         self.assertEqual((self.repo / 'profile/preferences.json').read_text(), 'private-custom-value')
 
+    def test_package_module_update_entrypoint_uses_installed_allowlist(self):
+        tip = self.advance()
+        command = [sys.executable, '-m', 'scripts.setup_environment', 'update']
+        status = subprocess.run([*command, 'status'], cwd=self.repo,
+                                capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(status.stdout)['status'], 'enabled')
+        updated = subprocess.run([*command, 'check'], cwd=self.repo,
+                                 capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(updated.stdout)['status'], 'updated')
+        self.assertEqual(self.head(), tip)
+
     def test_init_skips_lock_and_json_when_updates_disabled(self):
         self.advance()
         self.run_cli('update', 'disable')

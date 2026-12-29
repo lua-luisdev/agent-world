@@ -1,0 +1,157 @@
+{
+  "hashes": {
+    "benchmark.py": "dda0d9bc5632c7e3d3cc45333300c3754c972d61cb0257b8fde15c79689f297b",
+    "protocol.md": "f66457791613cd0f7261ea6eef806cd723afd66c5bc0cba4cdbab3737ba69ca3",
+    "download.py": "5c7e58be56e82786c786da8297496b0c022a3672f14a54bcf09a8294ca683fb4"
+  },
+  "cutoffs": {
+    "simple": 0.4207056652382391,
+    "rich": 0.5600679910199429
+  },
+  "dev_manifest": [
+    {
+      "asset": "BTCUSDT",
+      "month": "2021-12",
+      "rows": 8928,
+      "invalid_closes": 1,
+      "missing": 1,
+      "sha256": "17c2731a870d09d0ea1345b9af40234fae47c947ff373499799169cdfda3b41c"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-01",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "be1f2f943b365b9b00c1be4cbcb7c631990318baf36e7a4d8410ea9dc7bc1cda"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-02",
+      "rows": 8064,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "3cdb10f37876bb53487a5f68bdb00f87a2fa0dba0706133264bfcb5170d35cdd"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-03",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "e980799352cf0447752d97a20704ffdcce18544525743a4d3ec9dc076cc25765"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-04",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "a738199ee22e198fd9e51a7ecbcbd656c11603a530750ba26efa4c13d891ecd6"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-05",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "9e342e114551ef3598fb1bf9d385878861878b9c9c42714eca82e867a9feda81"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-06",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "5d4ef9d9fd134a239daebe1cd9261da7379991503d3093a0848d85c6172c9ab0"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-07",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f55cca50df856fdf179a2193e1bcf4507bc27a296042486e023814c3b21c62c7"
+    },
+    {
+      "asset": "BTCUSDT",
+      "month": "2022-08",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "d65ea001b11191e31f6637f5893155273fcd02da3b269b9296007fbc1d49513e"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2021-12",
+      "rows": 8928,
+      "invalid_closes": 1,
+      "missing": 1,
+      "sha256": "db0dd70c525f0eb5a2d644ae82a06a106fee0d917e29465c79138ef6488fda00"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-01",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f13baa436610014997db575fd3ae55a37020befd3b5e53ca8dac90f4981ee475"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-02",
+      "rows": 8064,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f1371857dfb25448ad06ba35b4223a6344d56fde3036961fd497e215bed74294"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-03",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "d9ce96e52990ca65357b56577ab044ff9b3667ec8880e21a18ae4cb0452ec394"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-04",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "89bef0dddc196eed5daf8fa10f76911a73c3b193cc34be50e69dcf00dd2a0164"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-05",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "631ca856c4b909bc9c45a033a3f6eba7231fcad80239af8c184503484e1e6f10"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-06",
+      "rows": 8640,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "b4a00669269b1b9d7dae3f0290c9520969878e59c81d11e45e6290dd22a228a5"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-07",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "fb26b59b4e170622098e74e5978251798cb53b34478221a1df97e078a15b284f"
+    },
+    {
+      "asset": "ETHUSDT",
+      "month": "2022-08",
+      "rows": 8928,
+      "invalid_closes": 0,
+      "missing": 0,
+      "sha256": "f46bbed97b65e2336f58d54459fbfddfcff4711991186f3b0f9de3aea33b1e8e"
+    }
+  ]
+}

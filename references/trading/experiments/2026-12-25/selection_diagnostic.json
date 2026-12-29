@@ -1,0 +1,39 @@
+{
+  "method": "paired daily equal-weight Brier loss improvement; circular moving-block centered max across 10 model-asset contrasts; retrospective; White-inspired, not exact published stationary bootstrap",
+  "forecast_csv_sha256": "bcf68a0495980171799ad4a0f36d13f6bb811a48d815e1e6dccd90c452d92457",
+  "days": 183,
+  "comparisons": {
+    "BTCUSDT_markov": 0.0002561307808211646,
+    "BTCUSDT_momentum": 0.00014392641576193178,
+    "BTCUSDT_mean_reversion": -1.5870455278340593e-05,
+    "BTCUSDT_residual": -4.1489372133846276e-05,
+    "BTCUSDT_combined": 0.00021381867459020277,
+    "ETHUSDT_markov": 0.00048561998918649954,
+    "ETHUSDT_momentum": 0.0003828382277684835,
+    "ETHUSDT_mean_reversion": 0.0002462741530969125,
+    "ETHUSDT_residual": 7.872525003430785e-05,
+    "ETHUSDT_combined": 0.0005767995420577597
+  },
+  "observed_max": 0.0005767995420577597,
+  "best_descriptive": "ETHUSDT_combined",
+  "bootstrap": [
+    {
+      "block_days": 1,
+      "replicates": 5000,
+      "p_global_add_one": 0.03079384123175365,
+      "null_max_95th_percentile": 0.0005223413112947624
+    },
+    {
+      "block_days": 7,
+      "replicates": 5000,
+      "p_global_add_one": 0.026194761047790442,
+      "null_max_95th_percentile": 0.0005180792554990199
+    },
+    {
+      "block_days": 14,
+      "replicates": 5000,
+      "p_global_add_one": 0.017196560687862426,
+      "null_max_95th_percentile": 0.00048774524693221826
+    }
+  ]
+}

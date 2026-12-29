@@ -1,0 +1,22 @@
+{
+  "selected": "rich_logistic",
+  "ranking": {
+    "rich_logistic": 0.25130766329706156,
+    "regime_logistic": 0.2542416289438829,
+    "boosted": 0.2619363602302087,
+    "blend": 0.2544050266161368
+  },
+  "algo_sha256": "3c8d47d551c6817a24bf91a7ac0e7425b1a015d196de5e3c6d006eafcd6eedd5",
+  "protocol_sha256": "f989f8ccafd51acca67bbeabf0c630cb5c727453ecf171d9a86f611c3136a336",
+  "dev_source_months": [
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08"
+  ]
+}

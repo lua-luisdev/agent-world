@@ -1,0 +1,133 @@
+{
+  "revision": "bd39d99988d8f8248898bb6bba36ea839bf63e36",
+  "periods": {
+    "train": [
+      {
+        "date": "2026-01-01",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-01.parquet",
+        "bytes": 6374236,
+        "sha256": "99c99ce276621ed0cca042bd03c2a4b4c1da9200ded7497871c7ceadc2538a60"
+      },
+      {
+        "date": "2026-01-02",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-02.parquet",
+        "bytes": 6171346,
+        "sha256": "60cc5a368beee483cfb04a981fad977f436e1a23d0633637fde3dfb4af2d09fe"
+      },
+      {
+        "date": "2026-01-03",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-03.parquet",
+        "bytes": 6503176,
+        "sha256": "0c1fbddc783e35197fd3ced9c3a92925aa7774e9b92848ef3c0b41a3164167e7"
+      },
+      {
+        "date": "2026-01-04",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-04.parquet",
+        "bytes": 6663224,
+        "sha256": "fcd1b2ad0077b5712da87db8b961dbb01f458e540a8d7441b4d721325924f617"
+      },
+      {
+        "date": "2026-01-05",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-05.parquet",
+        "bytes": 6435244,
+        "sha256": "f2c10156760d7ed580eb51c0a9cf28994a8bda611eceeb974042c843562460f9"
+      },
+      {
+        "date": "2026-01-06",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-06.parquet",
+        "bytes": 6569165,
+        "sha256": "d561890dafb5c68ce31cd9872b00dee50c10ea512ed1b9016faee5a2fe767c96"
+      },
+      {
+        "date": "2026-01-07",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-07.parquet",
+        "bytes": 6266899,
+        "sha256": "cb7876c3ed33a3cda9c176bd07e35793c5eacc9ec8cad16ee7c1885a36d27701"
+      }
+    ],
+    "dev": [
+      {
+        "date": "2026-01-08",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-08.parquet",
+        "bytes": 7256347,
+        "sha256": "2dec6829e26d59009c4cea36d481a054d0cb28fc64e8494cba9dc71ef304711c"
+      },
+      {
+        "date": "2026-01-09",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-09.parquet",
+        "bytes": 7047386,
+        "sha256": "ebb4bb562d3e389b33a096044778bf5118a20fd3cffa7255c208c76d11bd8d4b"
+      },
+      {
+        "date": "2026-01-10",
+        "path": "orderbooks_spot/orderbooks_spot_2026-01-10.parquet",
+        "bytes": 6374919,
+        "sha256": "4ceb818f44ffc790aaf61d9f5c9f5ed0ba373811c13540107095a3fb962f871f"
+      }
+    ],
+    "test_a": [
+      {
+        "date": "2026-02-01",
+        "path": "orderbooks_spot/orderbooks_spot_2026-02-01.parquet",
+        "bytes": 7058301,
+        "sha256": "7cf60accbf31e48a05cac78d9a31d2926489214a7be0874f7190148feabb7862"
+      },
+      {
+        "date": "2026-02-02",
+        "path": "orderbooks_spot/orderbooks_spot_2026-02-02.parquet",
+        "bytes": 7144423,
+        "sha256": "356c8b828b3b0cae7f2f32a70ce251710401b535f53147e05abfaf8cc2941ffe"
+      },
+      {
+        "date": "2026-02-03",
+        "path": "orderbooks_spot/orderbooks_spot_2026-02-03.parquet",
+        "bytes": 7243073,
+        "sha256": "568b670849c20278f744f1a6f0b23fe6d2086f8328a31df746f1c91c67476700"
+      },
+      {
+        "date": "2026-02-04",
+        "path": "orderbooks_spot/orderbooks_spot_2026-02-04.parquet",
+        "bytes": 6920796,
+        "sha256": "cb34b8622306fb573185c1b80701bbc726c4a3e8eea5e261971e3d072cd2b852"
+      },
+      {
+        "date": "2026-02-05",
+        "path": "orderbooks_spot/orderbooks_spot_2026-02-05.parquet",
+        "bytes": 7472614,
+        "sha256": "ba37604324036c2400f3dc78d624fd6608d8ffedecef4551d1e83a7d09e0dba4"
+      }
+    ],
+    "test_b": [
+      {
+        "date": "2026-04-01",
+        "path": "orderbooks_spot/orderbooks_spot_2026-04-01.parquet",
+        "bytes": 7658103,
+        "sha256": "f79e3b383f2797e7e6b0c93ab1a33299d9f3dde516c8f7340e6034c9e69a0bcb"
+      },
+      {
+        "date": "2026-04-02",
+        "path": "orderbooks_spot/orderbooks_spot_2026-04-02.parquet",
+        "bytes": 7501244,
+        "sha256": "ace0019dc2fabd4011d43c98bb50636cb99a0cc8e1d411d5b0aa3d00f280da00"
+      },
+      {
+        "date": "2026-04-03",
+        "path": "orderbooks_spot/orderbooks_spot_2026-04-03.parquet",
+        "bytes": 7428544,
+        "sha256": "97025edefff33d881f3b392fac974b77b0c99ec129fcb2306aaa39d4a6a5f4cf"
+      },
+      {
+        "date": "2026-04-04",
+        "path": "orderbooks_spot/orderbooks_spot_2026-04-04.parquet",
+        "bytes": 6850429,
+        "sha256": "9e501062647cef6579b543b9e5725e260ff06c3f990a0e1d7e0b552db497eb94"
+      },
+      {
+        "date": "2026-04-05",
+        "path": "orderbooks_spot/orderbooks_spot_2026-04-05.parquet",
+        "bytes": 7439679,
+        "sha256": "b968fe5252bdb382f7e38bf3bf34d4d1acd8bad2633439ce1f9e5efa134ac2d3"
+      }
+    ]
+  }
+}

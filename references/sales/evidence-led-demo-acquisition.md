@@ -4,6 +4,8 @@ Use this playbook when the user requests business-prospect discovery, qualificat
 
 ## 1. Evidence before production
 
+For forward-plan public signals and incoming assessment or educational campaign leads, additionally use [forward-plan signals and assessment-led growth](forward-plan-and-assessment-growth.md). Verify the plan remains relevant and ahead; acquisition economics and contact consent are independent evidence gates.
+
 Define the venture, offer, ICP, budget, effort ceiling, channel and review owner. Work from authorized public business sources or user-supplied records. Capture an evidence ID, source URL/reference, observed date, precise observation, source access permission, and whether the observation was verified or inferred. Separate an observed manual booking form from the hypothesis that the business wants replacement software. Treat missing or conflicting evidence as unknown; test alternatives and keep a counterexample. Record the work performed, not an assumed live scrape. Avoid private personal contacts, credentials, restricted sources, claims of consent based on public listings, or collecting information beyond the task.
 
 Screen a small cohort first (e.g. ten prospects, at most three concepts; configurable by the owner). Deduplicate by organization and check suppression, prior active relationship, evidence freshness, credible opportunity, delivery fit, and a legitimate decision-maker route. If the pain, frequency/effort, budget owner, or current solution is unknown, mark discovery questions before promising ROI. Prefer an inexpensive audit or qualified question over a demo when it would provide equal value. The opportunity cost of a concept includes research, design, hosting, model spend, and QA.

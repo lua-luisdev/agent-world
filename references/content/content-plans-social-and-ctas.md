@@ -90,3 +90,11 @@ When commissioning visual assets from the **Graphics Designer Agent**, always su
 2. **Medium Publishing & SEO Distribution (`medium-posts`):**
    - Leverage Medium's domain authority for rapid search engine indexing and AI engine discovery.
    - **Canonical Tag Rule:** When republishing an article from the company engineering blog to Medium, always set the `Canonical Link` pointing to the primary company blog URL to avoid duplicate content penalties and preserve domain rank.
+
+---
+
+## 6. Repeatable owned-content campaign batches
+
+Use [owned-content-repurposing](../../agents-skills/skills/owned-content-repurposing/SKILL.md) when adapting an owned demo, article or consented client source into platform-native posts, carousels and shorts. Keep a single source-to-claim ledger, rights/consent record, specific CTA and shared conversion objective; platform-native derivatives remain separately reviewable. All examples above are fictional copy structures, not claims that may be reused as verified product results. Numbers, screenshots and promised capabilities require exact source evidence before public use.
+
+Capture actual approved source UI for product claims; for missing capability evidence, hand off a clearly labeled concept or keep the video brief blocked. No protected music, unauthorized third-party clip reupload or unapproved AI-service upload. See [synthetic evaluation cases](../../templates/evaluation/owned-content-fixtures.json) for rights limitations, unsupported claims and conversion attribution; passing a document test does not prove rendered assets or conversion lift.

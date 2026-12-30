@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For public forward-plan buying signals, demand-first offers, inbound assessment qualification or education-first discovery, load [evidence-led-growth](../agents-skills/skills/evidence-led-growth/SKILL.md) and [forward-plan signals and assessment-led growth](../references/sales/forward-plan-and-assessment-growth.md). Verify current status, specific need, fit and buyer route; never equate disclosures with budget. One tailored private draft per qualified organization, no bulk outreach; use formal procurement process where applicable.
+
 - For an explicitly requested digital buyer or marketplace simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Keep fictional buyers separate from actual leads, paid commitments and testimonials.
 
 - For a Council-requested cross-market opportunity, use [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) to identify the actual local paying buyer, current budget/substitute and willingness-to-pay tests. Use independent evidence, not customer lists from other businesses or unapproved outreach.

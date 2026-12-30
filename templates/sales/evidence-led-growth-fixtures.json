@@ -1,0 +1,406 @@
+[
+  {
+    "fixture": "future verified plan, budget still unknown",
+    "kind": "forward_plan",
+    "input": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "plan_status": "planned",
+      "published_on": "2026-01-02",
+      "checked_on": "2026-01-12",
+      "as_of": "2026-01-13",
+      "milestone_on": "2026-04-01",
+      "max_status_age_days": 7,
+      "evidence": [
+        {
+          "id": "P1",
+          "source": "https://example.invalid/plans",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states plans to open another branch in April.",
+          "status": "verified"
+        },
+        {
+          "id": "S1",
+          "source": "https://example.invalid/status",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states the branch opening remains in planning.",
+          "status": "verified"
+        },
+        {
+          "id": "F1",
+          "source": "https://example.invalid/booking",
+          "observed_at": "2026-01-12",
+          "observation": "Opening bookings require staff confirmation by phone.",
+          "status": "verified"
+        }
+      ],
+      "plan_evidence_id": "P1",
+      "status_evidence_id": "S1",
+      "specific_friction_evidence_id": "F1",
+      "delivery_fit": true,
+      "buyer_route": true,
+      "demo_adds_value": false,
+      "within_concept_budget": true,
+      "one_solution": true,
+      "counterexample_considered": true,
+      "approved_delivery_capability": true,
+      "budget_known": false
+    },
+    "expected": "internal_tailored_draft",
+    "synthetic": true
+  },
+  {
+    "fixture": "completed expansion",
+    "kind": "forward_plan",
+    "input": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "plan_status": "completed",
+      "published_on": "2026-01-02",
+      "checked_on": "2026-01-12",
+      "as_of": "2026-01-13",
+      "milestone_on": "2026-04-01",
+      "max_status_age_days": 7,
+      "evidence": [
+        {
+          "id": "P1",
+          "source": "https://example.invalid/plans",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states plans to open another branch in April.",
+          "status": "verified"
+        },
+        {
+          "id": "S1",
+          "source": "https://example.invalid/status",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states the branch opening remains in planning.",
+          "status": "verified"
+        },
+        {
+          "id": "F1",
+          "source": "https://example.invalid/booking",
+          "observed_at": "2026-01-12",
+          "observation": "Opening bookings require staff confirmation by phone.",
+          "status": "verified"
+        }
+      ],
+      "plan_evidence_id": "P1",
+      "status_evidence_id": "S1",
+      "specific_friction_evidence_id": "F1",
+      "delivery_fit": true,
+      "buyer_route": true,
+      "demo_adds_value": false,
+      "within_concept_budget": true,
+      "one_solution": true,
+      "counterexample_considered": true,
+      "approved_delivery_capability": true,
+      "budget_known": false
+    },
+    "expected": "stop",
+    "synthetic": true
+  },
+  {
+    "fixture": "stale status",
+    "kind": "forward_plan",
+    "input": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "plan_status": "planned",
+      "published_on": "2026-01-02",
+      "checked_on": "2026-01-12",
+      "as_of": "2026-01-25",
+      "milestone_on": "2026-04-01",
+      "max_status_age_days": 7,
+      "evidence": [
+        {
+          "id": "P1",
+          "source": "https://example.invalid/plans",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states plans to open another branch in April.",
+          "status": "verified"
+        },
+        {
+          "id": "S1",
+          "source": "https://example.invalid/status",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states the branch opening remains in planning.",
+          "status": "verified"
+        },
+        {
+          "id": "F1",
+          "source": "https://example.invalid/booking",
+          "observed_at": "2026-01-12",
+          "observation": "Opening bookings require staff confirmation by phone.",
+          "status": "verified"
+        }
+      ],
+      "plan_evidence_id": "P1",
+      "status_evidence_id": "S1",
+      "specific_friction_evidence_id": "F1",
+      "delivery_fit": true,
+      "buyer_route": true,
+      "demo_adds_value": false,
+      "within_concept_budget": true,
+      "one_solution": true,
+      "counterexample_considered": true,
+      "approved_delivery_capability": true,
+      "budget_known": false
+    },
+    "expected": "hold_research",
+    "synthetic": true
+  },
+  {
+    "fixture": "announcement alone, no current status",
+    "kind": "forward_plan",
+    "input": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "plan_status": "planned",
+      "published_on": "2026-01-02",
+      "checked_on": "2026-01-12",
+      "as_of": "2026-01-13",
+      "milestone_on": "2026-04-01",
+      "max_status_age_days": 7,
+      "evidence": [
+        {
+          "id": "P1",
+          "source": "https://example.invalid/plans",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states plans to open another branch in April.",
+          "status": "verified"
+        },
+        {
+          "id": "S1",
+          "source": "https://example.invalid/status",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states the branch opening remains in planning.",
+          "status": "verified"
+        },
+        {
+          "id": "F1",
+          "source": "https://example.invalid/booking",
+          "observed_at": "2026-01-12",
+          "observation": "Opening bookings require staff confirmation by phone.",
+          "status": "verified"
+        }
+      ],
+      "plan_evidence_id": "P1",
+      "status_evidence_id": "missing",
+      "specific_friction_evidence_id": "F1",
+      "delivery_fit": true,
+      "buyer_route": true,
+      "demo_adds_value": false,
+      "within_concept_budget": true,
+      "one_solution": true,
+      "counterexample_considered": true,
+      "approved_delivery_capability": true,
+      "budget_known": false
+    },
+    "expected": "hold_research",
+    "synthetic": true
+  },
+  {
+    "fixture": "uncertain delivery fit",
+    "kind": "forward_plan",
+    "input": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": false,
+      "source_permitted": true,
+      "plan_status": "planned",
+      "published_on": "2026-01-02",
+      "checked_on": "2026-01-12",
+      "as_of": "2026-01-13",
+      "milestone_on": "2026-04-01",
+      "max_status_age_days": 7,
+      "evidence": [
+        {
+          "id": "P1",
+          "source": "https://example.invalid/plans",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states plans to open another branch in April.",
+          "status": "verified"
+        },
+        {
+          "id": "S1",
+          "source": "https://example.invalid/status",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states the branch opening remains in planning.",
+          "status": "verified"
+        },
+        {
+          "id": "F1",
+          "source": "https://example.invalid/booking",
+          "observed_at": "2026-01-12",
+          "observation": "Opening bookings require staff confirmation by phone.",
+          "status": "verified"
+        }
+      ],
+      "plan_evidence_id": "P1",
+      "status_evidence_id": "S1",
+      "specific_friction_evidence_id": "F1",
+      "delivery_fit": null,
+      "buyer_route": true,
+      "demo_adds_value": false,
+      "within_concept_budget": true,
+      "one_solution": true,
+      "counterexample_considered": true,
+      "approved_delivery_capability": true,
+      "budget_known": false
+    },
+    "expected": "hold_research",
+    "synthetic": true
+  },
+  {
+    "fixture": "suppressed prospect",
+    "kind": "forward_plan",
+    "input": {
+      "kind": "private",
+      "deduplicated": true,
+      "suppressed": true,
+      "source_permitted": true,
+      "plan_status": "planned",
+      "published_on": "2026-01-02",
+      "checked_on": "2026-01-12",
+      "as_of": "2026-01-13",
+      "milestone_on": "2026-04-01",
+      "max_status_age_days": 7,
+      "evidence": [
+        {
+          "id": "P1",
+          "source": "https://example.invalid/plans",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states plans to open another branch in April.",
+          "status": "verified"
+        },
+        {
+          "id": "S1",
+          "source": "https://example.invalid/status",
+          "observed_at": "2026-01-12",
+          "observation": "Issuer states the branch opening remains in planning.",
+          "status": "verified"
+        },
+        {
+          "id": "F1",
+          "source": "https://example.invalid/booking",
+          "observed_at": "2026-01-12",
+          "observation": "Opening bookings require staff confirmation by phone.",
+          "status": "verified"
+        }
+      ],
+      "plan_evidence_id": "P1",
+      "status_evidence_id": "S1",
+      "specific_friction_evidence_id": "F1",
+      "delivery_fit": true,
+      "buyer_route": true,
+      "demo_adds_value": false,
+      "within_concept_budget": true,
+      "one_solution": true,
+      "counterexample_considered": true,
+      "approved_delivery_capability": true,
+      "budget_known": false
+    },
+    "expected": "stop",
+    "synthetic": true
+  },
+  {
+    "fixture": "two-minute assessment, optional inquiry",
+    "kind": "assessment",
+    "input": {
+      "result_before_contact": true,
+      "contact_optional": true,
+      "marketing_opt_in_separate": true,
+      "marketing_opt_in_default_off": true,
+      "suppression_respected": true,
+      "data_minimized": true,
+      "recommendation_grounded": true,
+      "unknown_allowed": true,
+      "no_invented_claims": true,
+      "matched_cohorts": true,
+      "frozen_measurement_window": true,
+      "qualified_inquiry_defined": true,
+      "cost_ceiling_defined": true,
+      "minimum_sample_or_stop_rule": true,
+      "contribution_costs_included": true
+    },
+    "expected": "internal_experiment_review",
+    "synthetic": true
+  },
+  {
+    "fixture": "compulsory contact",
+    "kind": "assessment",
+    "input": {
+      "result_before_contact": true,
+      "contact_optional": false,
+      "marketing_opt_in_separate": true,
+      "marketing_opt_in_default_off": true,
+      "suppression_respected": true,
+      "data_minimized": true,
+      "recommendation_grounded": true,
+      "unknown_allowed": true,
+      "no_invented_claims": true,
+      "matched_cohorts": true,
+      "frozen_measurement_window": true,
+      "qualified_inquiry_defined": true,
+      "cost_ceiling_defined": true,
+      "minimum_sample_or_stop_rule": true,
+      "contribution_costs_included": true
+    },
+    "expected": "revise_before_review",
+    "synthetic": true
+  },
+  {
+    "fixture": "preselected marketing consent",
+    "kind": "assessment",
+    "input": {
+      "result_before_contact": true,
+      "contact_optional": true,
+      "marketing_opt_in_separate": true,
+      "marketing_opt_in_default_off": false,
+      "suppression_respected": true,
+      "data_minimized": true,
+      "recommendation_grounded": true,
+      "unknown_allowed": true,
+      "no_invented_claims": true,
+      "matched_cohorts": true,
+      "frozen_measurement_window": true,
+      "qualified_inquiry_defined": true,
+      "cost_ceiling_defined": true,
+      "minimum_sample_or_stop_rule": true,
+      "contribution_costs_included": true
+    },
+    "expected": "revise_before_review",
+    "synthetic": true
+  },
+  {
+    "fixture": "views-only conversion",
+    "kind": "assessment",
+    "input": {
+      "result_before_contact": true,
+      "contact_optional": true,
+      "marketing_opt_in_separate": true,
+      "marketing_opt_in_default_off": true,
+      "suppression_respected": true,
+      "data_minimized": true,
+      "recommendation_grounded": true,
+      "unknown_allowed": true,
+      "no_invented_claims": true,
+      "matched_cohorts": true,
+      "frozen_measurement_window": true,
+      "qualified_inquiry_defined": false,
+      "cost_ceiling_defined": true,
+      "minimum_sample_or_stop_rule": true,
+      "contribution_costs_included": true
+    },
+    "expected": "revise_before_review",
+    "synthetic": true
+  }
+]

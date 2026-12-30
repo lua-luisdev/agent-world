@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For scoped microinteraction or state-transition polish, load the [stateful UI motion skill](../agents-skills/skills/stateful-ui-motion/SKILL.md). Select relevant patterns, preserve approved design and authoritative outcomes, provide reduced-motion and accessible alternatives, and verify actual target entry points.
+
 - For open art direction or requested pixel props, load the applicable creative-divergence or pixel-sprite-stacking route; support original assets for scroll stories, lessons and cartoon shorts. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - For a requested detailed interactive isometric/mechanical explanatory figure, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `anatomy`. Use the specialized treatment only when it fits the task; preserve source meaning, actual models, approved brand/layouts, accessibility, and applicable gallery/upload authorization.
 - **Founder Toolkit:** For founder-stage brand identity or visual-brief development, use the [founder toolkit routing](../references/founder/skill-routing.md) and `founder-brand`. Preserve approved existing tokens/layouts and source/licensing checks; a brand brief does not certify trademark or domain availability.

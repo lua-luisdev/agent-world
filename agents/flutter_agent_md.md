@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For scoped microinteraction or state-transition polish, load the [stateful UI motion skill](../agents-skills/skills/stateful-ui-motion/SKILL.md). Select relevant patterns, preserve approved design and authoritative outcomes, provide reduced-motion and accessible alternatives, and verify actual target entry points.
+
 - Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - Follow the [product invariant verification contract](../references/shared/product-invariant-verification.md) for navigation, lifecycle and state/action coverage, including unauthorized direct links, back/resume, account changes, offline retry, duplicate/late responses, and recovery on actual supported native surfaces.
 - For mobile release prep, monetization/auth or store-policy-sensitive work, load the [App Store and Play release-readiness matrix](../references/mobile/app-store-and-play-release-readiness.md). Resolve actual store, region, features and current build/console requirements before implementation; produce device and policy evidence for QA/PM, never submit implicitly.

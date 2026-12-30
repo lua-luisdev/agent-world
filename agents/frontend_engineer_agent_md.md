@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For scoped microinteraction or state-transition polish, load the [stateful UI motion skill](../agents-skills/skills/stateful-ui-motion/SKILL.md). Select relevant patterns, preserve approved design and authoritative outcomes, provide reduced-motion and accessible alternatives, and verify actual target entry points.
+
 - Select relevant [interaction polish and resilience cases](../references/shared/interaction-polish-and-resilience.md) for the approved product and supported platforms. Validate failure recovery, accessibility and authoritative effects; optional visual/interaction refinements are not mandatory features.
 - For any stateful or interactive client feature, load the [product invariant verification contract](../references/shared/product-invariant-verification.md). Implement the approved view/state/event/role matrix, including direct routes, invalid/denied actions, back/refresh, account/session changes, loading/empty/error, out-of-order results, retries and recovery; verify actual user-path state and authoritative API effects without mistaking hidden UI for authorization.
 - For security-sensitive work, use [security-assurance-red-blue](../agents-skills/skills/security-assurance-red-blue/SKILL.md) for client session/privacy controls and safe denial-state tests. Follow its permission, fixture and stop boundaries; do not treat a role or named command as authorization.

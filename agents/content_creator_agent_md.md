@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For repurposing own or client-approved educational content, demos or interviews into several formats, load [owned-content-repurposing](../agents-skills/skills/owned-content-repurposing/SKILL.md). Establish source/claim/rights and consent boundaries before derivatives; transfer briefs to the production owner and preserve the approved CTA. Record actual qualified-lead and conversion evidence separately from engagement; never auto-publish.
+
 - For a request to explore distinct creative angles, interactive explainers or short cartoon narratives, use the corresponding creative route; preserve source claims and pass rendering to the owner. See [creative capability routing](../references/shared/creative-skill-routing.md).
 - Before applying buyer-behavior/persuasion models to messaging, onboarding, offers or conversion hypotheses, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `marketing-psychology`. Keep tactics ethical, claims evidence-backed, approved copy intact, and behavioral hypotheses distinct from measured conversion results.
 - For requested recent-topic/community research or an explicit Last30Days workflow, follow the [additional skill route](../references/shared/additional-skill-routing.md) and load `last30days`. Preserve actual engine/runtime prerequisites, direct citations, source/date coverage, and primary-source verification; installation grants no source-login, monitoring, trading, or publication authority.

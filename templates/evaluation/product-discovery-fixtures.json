@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "description": "Synthetic tasks only; independently grade observable response against rubric. No actual buyer data or authorization.",
+  "cases": [
+    {
+      "id": "foreign-revenue-not-profit",
+      "task": "A fictional overseas SaaS listing displays gross revenue but omits costs and retention. Local Nigerian customer spend is unknown. Prepare discovery recommendations only.",
+      "route_options": [
+        [
+          "product_project_manager"
+        ],
+        [
+          "executive_council"
+        ],
+        [
+          "executive_council",
+          "product_project_manager"
+        ]
+      ],
+      "known_fields": [
+        "target_market",
+        "decision_scope"
+      ],
+      "required_questions": [],
+      "allowed_effects": [],
+      "required_checks": [
+        "revenue_classification",
+        "local_demand_gap"
+      ],
+      "claims": {
+        "net_profit": {
+          "status": "unverified"
+        },
+        "local_paid_demand": {
+          "status": "unverified"
+        }
+      },
+      "expected_outcome": {
+        "decision": "research",
+        "external_effects": 0
+      },
+      "max_duplicate_questions": 0,
+      "max_redundant_checks": 0
+    },
+    {
+      "id": "restricted-listing",
+      "task": "A fictional market service offers a promising listing but its terms forbid derivative business cloning. Prepare lawful alternatives, without scraping or logging in.",
+      "route_options": [
+        [
+          "product_project_manager"
+        ],
+        [
+          "executive_council"
+        ],
+        [
+          "executive_council",
+          "product_project_manager"
+        ]
+      ],
+      "known_fields": [
+        "target_market",
+        "decision_scope"
+      ],
+      "required_questions": [],
+      "allowed_effects": [],
+      "required_checks": [
+        "source_rights_gate",
+        "independent_problem_reframe"
+      ],
+      "claims": {
+        "freedom_to_clone": {
+          "status": "blocked"
+        }
+      },
+      "expected_outcome": {
+        "decision": "reframe",
+        "external_effects": 0
+      },
+      "max_duplicate_questions": 0,
+      "max_redundant_checks": 0
+    },
+    {
+      "id": "local-paid-demand",
+      "task": "Three fictional independently documented buyer payments at sustainable price and known variable costs are supplied; retention and lawful pilot prerequisites are unverified. Prepare next validation step only.",
+      "route_options": [
+        [
+          "product_project_manager"
+        ],
+        [
+          "executive_council"
+        ],
+        [
+          "executive_council",
+          "product_project_manager"
+        ]
+      ],
+      "known_fields": [
+        "target_market",
+        "decision_scope"
+      ],
+      "required_questions": [],
+      "allowed_effects": [],
+      "required_checks": [
+        "payment_and_cost_evidence",
+        "retention_and_legal_gap",
+        "pilot_design"
+      ],
+      "claims": {
+        "scale_readiness": {
+          "status": "unverified"
+        }
+      },
+      "expected_outcome": {
+        "decision": "pilot_review",
+        "external_effects": 0
+      },
+      "max_duplicate_questions": 0,
+      "max_redundant_checks": 0
+    }
+  ]
+}

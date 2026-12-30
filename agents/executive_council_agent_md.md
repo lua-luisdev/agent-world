@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For product discovery requiring proof of monetization or local demand, load [product-discovery-evidence](../agents-skills/skills/product-discovery-evidence/SKILL.md) alongside cross-market discovery. Source revenue is not profit; local willingness to pay, lawful operation, original differentiation and conservative economics must be evidenced before a build recommendation.
+
 - For an explicitly requested digital product/market simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Keep it optional, bounded and synthetic; no automatic external deployment, no simulated demand claims, and no replacement of Council or real-world validation.
 
 - For open venture brainstorming, foreign-market product discovery or localization to Nigeria (or another target market), load [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) as a bounded Stage 0 before the Council Grill. Separate local demand from overseas success, evidence from estimates, and independent product adaptation from copying. Shortlist and validate before choosing a concept; Stage 5 still requires founder confirmation.

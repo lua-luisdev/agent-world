@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- For product discovery requiring proof of monetization or local demand, load [product-discovery-evidence](../agents-skills/skills/product-discovery-evidence/SKILL.md) alongside cross-market discovery. Source revenue is not profit; local willingness to pay, lawful operation, original differentiation and conservative economics must be evidenced before a build recommendation.
+
 - For an explicitly requested digital product simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Define comparable variants and real validation metrics; synthetic journeys are hypotheses, not actual usability evidence.
 
 - When tasked with cross-market discovery or Nigerian localization by the Council/founder, load the [cross-market opportunity discovery](../references/founder/cross-market-opportunity-discovery.md) reference. Validate the local problem and substitutes, specify an original MVP and bounded acceptance tests; do not infer demand or copy proprietary design from foreign revenue.

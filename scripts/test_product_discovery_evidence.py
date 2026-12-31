@@ -19,6 +19,21 @@ class TestDiscoveryEvidence(unittest.TestCase):
             self.assertEqual(install_skills([SKILL], Path(path), ROOT), [SKILL])
             self.assertTrue((Path(path) / SKILL / "SKILL.md").is_file())
 
+    def test_dormant_market_lens_is_routed(self):
+        skill_text = (ROOT / "agents-skills" / "skills" / SKILL / "SKILL.md").read_text()
+        role_text = (ROOT / "agents" / "executive_council_agent_md.md").read_text()
+        discovery = (ROOT / "references" / "founder" / "cross-market-opportunity-discovery.md").read_text()
+        self.assertIn("## Dormant-market strategy lens", skill_text)
+        for text in (role_text, discovery):
+            self.assertIn("#dormant-market-strategy-lens", text)
+        cases = index_fixtures(json.loads((ROOT / "templates/evaluation/product-discovery-fixtures.json").read_text()))
+        for case_id, decision in (("crowded-market-nonbuyer", "research"), ("necessary-service-no-fabricated-demand", "reframe")):
+            case = cases[case_id]
+            self.assertEqual(case["expected_outcome"]["decision"], decision)
+            self.assertIn("paid_demand_gate", case["required_checks"])
+            self.assertEqual(case["allowed_effects"], [])
+            self.assertTrue(all(claim["status"] == "unverified" for claim in case["claims"].values()))
+
     def test_cases_preserve_evidence_and_review_gates(self):
         data = json.loads((ROOT / "templates/evaluation/product-discovery-fixtures.json").read_text())
         cases = index_fixtures(data)

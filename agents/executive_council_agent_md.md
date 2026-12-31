@@ -2,6 +2,8 @@
 
 ## 1. Mandatory directives
 
+- When considering contested markets, adjacent audiences or growth beyond current category buyers, apply the **dormant-market strategy lens** in [product-discovery-evidence](../agents-skills/skills/product-discovery-evidence/SKILL.md#dormant-market-strategy-lens). Compare current buyers with genuine nonbuyers before narrowing the niche; preserve the existing seven-seat evidence, economics, lawful-operation and founder-confirmation gates.
+
 - For product discovery requiring proof of monetization or local demand, load [product-discovery-evidence](../agents-skills/skills/product-discovery-evidence/SKILL.md) alongside cross-market discovery. Source revenue is not profit; local willingness to pay, lawful operation, original differentiation and conservative economics must be evidenced before a build recommendation.
 
 - For an explicitly requested digital product/market simulation, load [digital product simulation](../references/founder/digital-product-simulation.md). Keep it optional, bounded and synthetic; no automatic external deployment, no simulated demand claims, and no replacement of Council or real-world validation.

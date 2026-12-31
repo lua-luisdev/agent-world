@@ -34,6 +34,24 @@ Identify buyer/decision maker and what they do today. Compare Nigerian or other 
 
 Record an original, specifically scoped problem/solution and a buyer journey. Where the evidence is absent, leave fields unknown and recommend research; do not silently impute them. One source-market metric cannot establish a local thesis.
 
+## Dormant-market strategy lens
+
+Source: [Alex M H Smith, strategy video](https://www.youtube.com/watch?v=yktv-F9RzM0&t=1053s) (reviewed 2026-12-31 via [transcript](https://www.usetranscribe.io/yt/yktv-F9RzM0/create-demand-strategy)). The speaker distinguishes people actively comparing category products from people who could benefit but have never considered buying. Treat his examples and growth claims as illustrations, not verified causation, forecasts, or proof of local demand. A crowded market is not itself a reason to abandon an opportunity; neither is an empty niche proof of opportunity.
+
+Use these five independently phrased prompts to develop a hypothesis, rather than invent a market size:
+
+1. Define the outcome the category enables without naming a product or feature.
+2. Find a plausible nonbuyer segment that values that outcome, including why its members currently choose substitutes or do nothing.
+3. Design a concrete change in the offer, delivery or product that makes the outcome apparent and measurable; a slogan alone is insufficient.
+4. Identify a channel already trusted by that segment; verify access, economics and partner incentives instead of assuming nobody else uses it.
+5. For discretionary purchases, assess whether positive self-expression matters. For necessary services, use tangible utility, convenience, risk prevention or reliability instead. Never manufacture insecurity, urgency, financial need or misleading savings claims.
+
+Compare at least one conventional opportunity with one nonbuyer hypothesis (and defer/no-build). Record audience, current substitute and competing uses of money/time, evidence for benefit and barriers, distinct product or delivery choice, what competitors could copy, accessible channel, explicit trade-offs, price and downside. Existing buyers can still be valuable. If the segment has no plausible problem or benefit, or adoption costs erase value, discard/reframe instead of labeling it latent demand. Do not equate a large nonbuyer population with addressable demand.
+
+Translate the hypothesis into a practical test. Compare a conventional offer with the new audience/offer on comparable time and budget, track qualified new category users, adoption, actual paid conversion at sustainable price, repeat use/renewal, incremental contribution and acquisition effort. Define the decision criteria before measurement; survey curiosity or a high click rate alone cannot pass. Voluntary customer research and proposed pilots remain subject to the authorization and evidence rules below.
+
+For Executive Council Stage 0–4, CPO checks actual value and product trade-offs; CTO tests delivery feasibility; CLO/DPO checks consumer welfare, rights and lawful operation; CMO checks channel access and retention; CRO checks genuine budget and buyer intent; Copywriter tests truthful value articulation; CFO evaluates incremental contribution and cash exposure. Explicitly retain disconfirming evidence. Use the existing Council verdict and founder confirmation, never automatic build or outreach.
+
 ## 4. Economics and test gate
 
 Model price, collected revenue, refunds, attributable payment/fulfillment/support/AI costs, fixed costs, founder time, working capital, and retention separately. Give conservative/base/upside assumptions in the local currency with evidence and uncertainty; calculate positive contribution and feasible break-even before recommending scale. Unknown costs are not zero.

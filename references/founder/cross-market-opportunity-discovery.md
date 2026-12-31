@@ -17,6 +17,10 @@ For a founder/product discovery brief comparing proven monetization, load [produ
 
 The skill complements this Stage 0, not a new Council or a default automated collector. Complete the existing comparison card and ranking gates below. See the [synthetic evaluation pack](../../templates/evaluation/product-discovery-fixtures.json) for blocked-source, unknown-profit and local-paid-demand counterexamples; no real external actions or performance results are represented.
 
+## Adjacent demand beyond current buyers
+
+When reviewing a competitive category, include the [dormant-market strategy lens](../../agents-skills/skills/product-discovery-evidence/SKILL.md#dormant-market-strategy-lens) before narrowing the shortlist. Compare a conventional segment and a reachable nonbuyer segment that can genuinely benefit; map current substitutes, concrete offer changes, distribution and adoption barriers. This is a hypothesis exercise, not an assertion that nonbuyers will pay. Evaluate both with the same evidence, affordability, contribution, rights and validation gates. Use the existing Council handoff.
+
 ## Stage 0 — discovery before the Council Grill
 
 1. **Frame the search:** Choose target customer/problem sectors, existing venture vs new business, budget, capacity, revenue time horizon and explicit geographic scope. Use known founder goals, not a fixed personal profile. If unspecified, state bounded assumptions and avoid asking low-value questions. Prefer adjacent services/features that reuse assets or distribution before creating a new venture; also consider service/software hybrids and doing nothing.

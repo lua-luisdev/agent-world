@@ -20,6 +20,7 @@ Reflect back confirmed decisions and remaining assumptions. Stop once essentials
 - For narration/dialogue, music, captions/localization, editing, multi-service jobs, export variants, QA, or revisions, read [production and delivery](references/production-and-delivery.md).
 
 - For code-rendered video in a Remotion project, read [Remotion workflow](references/remotion-workflow.md).
+- For high-energy educational motion graphics, progressively revealed examples, animated diagrams, and cue-synchronized captions, read [kinetic explainer workflow](references/kinetic-explainer.md).
 
 ## Frame the job and capabilities
 

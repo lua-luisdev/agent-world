@@ -13,6 +13,8 @@ Preserve explicit invocation: use this skill for a user-requested ongoing teachi
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
 
+For an unfamiliar industry within the ongoing mission, use the [rapid industry-learning sprint](../source-grounded-explainer/references/industry-learning-sprint.md) if the sibling source-grounded-explainer skill is available. In a standalone teach installation, do not require that sibling: time-box an orientation, define the sector and jurisdiction, map its value chain and business models, use dated official local sources, and check understanding through actual teach-back and a transfer question. Record observed learning and unresolved questions; a short orientation is not mastery and is not grounds to rewrite the agreed mission.
+
 ## Teaching Workspace
 
 Treat the current directory as a teaching workspace. Workspace paths (`./lessons/` and the rest) resolve from the directory `/teach` was run in; only the `*-FORMAT.md` links resolve from this skill's folder. The state of their learning is captured in this directory in several files:

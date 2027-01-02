@@ -16,6 +16,7 @@ For learner comprehension, ask one targeted teach-back, worked step, prediction,
 ## Load advanced guidance only for the active mode
 
 - For lessons, tutoring, practice, study plans, assessment, or adaptation, read [learning design](references/learning-design.md). Align objectives with activities, adapt to actual learner responses, and assess only observed evidence.
+- For a rapid industry orientation, sector-learning sprint, or learning before a domain-specific interview or product decision, read [industry-learning sprint](references/industry-learning-sprint.md). Scope the sector and jurisdiction, then ground the brief and practice in evidence; do not imply subject-matter expertise from elapsed time.
 - For long/multiple/conflicting sources, multimodal extraction, repository explanations, or change summaries, read [source synthesis](references/source-synthesis.md). Preserve version/coverage, contradictions, and consequential qualifiers during compression.
 
 ## Inspect the actual source

@@ -4,13 +4,15 @@ Load for narration/dialogue, sound, timeline assembly, captions/localization, mu
 
 ## Narration and sound
 
-For synthesized narration, prefer installed VoiceStudio and follow the [VoiceStudio and original visuals workflow](voicestudio-and-original-visuals.md). Audition and listen to a representative passage before full synthesis; verify natural cadence and pronunciation. Report an unavailable backend/voice/model precisely and agree on an appropriate fallback when needed. Keep mechanical system speech as a labeled scratch track unless accepted for final delivery.
+For synthesized narration, prefer a suitable, already installed VoiceStudio and follow the [VoiceStudio and original visuals workflow](voicestudio-and-original-visuals.md). Audition and listen to a representative passage before full synthesis; verify natural cadence and pronunciation. Report an unavailable backend/voice/model precisely and agree on an appropriate fallback when needed. Keep mechanical system speech as a labeled scratch track unless accepted for final delivery.
+
+For a portable workflow, use the [lightweight video route](lightweight-video-workflow.md) for optional Edge TTS or Whisper, human-checked phrase cues, and CLI assembly; do not install a heavy speech or editing stack just to follow this reference.
 
 Choose user recording, a licensed stock voice, or an available authorized synthesis service based on the brief. Record speaker/voice identity, language/accent, pronunciation, pace, intended emotion, and consistent settings. For long narration, split at meaningful sentences/sections while preserving context and stable speaker settings; check joins and pronunciation before mixing.
 
 Measure actual audio duration before locking the timeline. Remove accidental silences or clipping, balance speech intelligibility against music/effects, and inspect the final mix at a normal listening level. Set loudness/peak/export targets from the destination's current requirements and the task brief rather than imposing a universal numeric target. Do not claim a professional loudness measurement without a tool result.
 
-Use music/effects to support the story and preserve speech clarity. Record their provenance and permitted usage; generation does not automatically establish a license. Voice cloning, an identifiable speaker/likeness, or a testimonial requires the applicable permission; do not invent consent or endorsements.
+Use music/effects to support the story and preserve speech clarity. When available, use the host's Sound generation capability by default for original music unless the task establishes another authorized method; never fetch or reconstruct protected music, including recognizable melodies or instrumental passages. Record their provenance and permitted usage; generation does not automatically establish a license. Voice cloning, an identifiable speaker/likeness, or a testimonial requires the applicable permission; do not invent consent or endorsements.
 
 ## Editing and timing
 

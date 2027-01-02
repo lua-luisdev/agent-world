@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > **MANDATORY DIRECTIVE: HYPERFRAMES COMPOSITION ARCHITECTURE & REAL SCREENSHOT PIPELINE**
-> 1. **Complete Assimilation:** Read this technical reference before creating video storyboards, scaffolding HyperFrames projects, or scripting product launch demos.
+> 1. **Complete Assimilation:** Read this technical reference for HyperFrames product demo work. For other lightweight videos, use the [portable video workflow](../../agents-skills/skills/video-production/references/lightweight-video-workflow.md).
 > 2. **Real Screenshots First:** Never invent fake wireframes for product demos. Capture real UI views from the development server using browser automation tooling at 2x high-DPI resolution.
 > 3. **HyperFrames Contract:** Compositions are seekable HTML files declaring timing via `data-*` attributes rendered directly by the HyperFrames engine.
 
@@ -10,7 +10,7 @@
 
 ## 1. The HyperFrames Video-From-HTML Engine Architecture
 
-HyperFrames renders video from HTML and CSS. Every composition is an HTML document whose DOM declares timing using declarative data attributes:
+HyperFrames renders video from HTML and CSS. Compositions use declarative timing metadata. The following structure and frame snippets are illustrative; verify the installed version’s current supported composition root, timing attributes, config, and entry point before rendering:
 
 ```
 videos/<project_name>/
@@ -135,19 +135,22 @@ Each frame is an HTML file declaring duration and animations via CSS and data at
 
 ## 5. Preview, Audio & Final Render Workflow
 
-1. **Scaffold HyperFrames Project:**
-   ```bash
-   npx hyperframes init "videos/<project-name>" --non-interactive --skill=product-launch-video
-   ```
-2. **Audio & Sound Effects (`hyperframes-audio`):**
-   - Place background soundtrack in `.media/bgm.mp3`.
-   - Add synchronized whooshes and UI click sound effects in `audio_meta.json`.
-3. **Live Browser Preview:**
-   ```bash
-   npx hyperframes preview --project "videos/<project-name>"
-   ```
-   - Opens local HTTP preview server. Use browser tools to inspect frame timing, typography sizing, and animation curves.
-4. **Final High-Definition MP4 Render:**
-   ```bash
-   npx hyperframes render --project "videos/<project-name>" --output "renders/launch-demo.mp4"
-   ```
+Use the [portable video workflow](../../agents-skills/skills/video-production/references/lightweight-video-workflow.md)
+for capability checks, a small prototype, narration generation, timestamps,
+captions, rights, and the actual installed CLI commands. Reuse reviewed
+project-local tooling; no heavyweight desktop editor or global install is
+required just to create a product demo.
+
+1. **Scaffold or reuse:** use the current CLI help and the project's actual
+   entry point. Keep the project in its authorized folder, not in this
+   instruction repository. Do not run an unversioned installer by default.
+2. **Audio:** place authorized narration and requested original or
+   user-provided sound at the renderer's confirmed media paths. Verify
+   provenance, host music rules, intelligibility, and actual cue timing.
+   Background music or decorative sound effects are optional.
+3. **Browser preview:** run the installed CLI's check, snapshot, and preview
+   commands. Inspect representative frames and the deterministic timing,
+   typography, real product capture and transitions before rendering.
+4. **Final export:** use the version-specific render command, then probe,
+   decode and inspect the actual MP4 and listen to required audio. A browser
+   preview, generated source or queued render alone is not a delivered video.

@@ -15,11 +15,12 @@ Reflect back confirmed decisions and remaining assumptions. Stop once essentials
 
 ## Load production detail when needed
 
-- For VoiceStudio narration, natural speech direction, or original 2D/3D imagery, read [VoiceStudio and original visuals](references/voicestudio-and-original-visuals.md). Prefer installed VoiceStudio for synthesis and choose purposeful original artwork for explanatory/creative scenes; verify actual capabilities before production.
+- For VoiceStudio narration, natural speech direction, or original 2D/3D imagery, read [VoiceStudio and original visuals](references/voicestudio-and-original-visuals.md). Prefer a suitable, already installed VoiceStudio for synthesis and choose purposeful original artwork for explanatory/creative scenes; verify actual capabilities before production.
 - For story/script adaptation, storyboards, shot design, generated scenes, or brand/character continuity, read [story and direction](references/story-and-direction.md).
 - For narration/dialogue, music, captions/localization, editing, multi-service jobs, export variants, QA, or revisions, read [production and delivery](references/production-and-delivery.md).
 
 - For code-rendered video in a Remotion project, read [Remotion workflow](references/remotion-workflow.md).
+- For lightweight browser/code-rendered videos, optional generated narration, and automatic or manually verified captions without a desktop editor, read [lightweight video workflow](references/lightweight-video-workflow.md). Reuse installed tools first.
 - For high-energy educational motion graphics, progressively revealed examples, animated diagrams, and cue-synchronized captions, read [kinetic explainer workflow](references/kinetic-explainer.md).
 
 ## Frame the job and capabilities

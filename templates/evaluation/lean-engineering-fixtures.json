@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "description": "Public fictional scenarios for the smallest-complete-change policy. Outcomes describe independently observed fixture evidence; no actual model performance is measured.",
+  "cases": [
+    {
+      "id": "lean-ui-reuse",
+      "task": "Add a disabled-state indicator to a fictional form. A repository-owned accessible submit component already exists with the needed semantics. Use the supplied design and API contract.",
+      "route_options": [
+        [
+          "frontend_engineer"
+        ],
+        [
+          "frontend_engineer",
+          "qa_test_engineer"
+        ]
+      ],
+      "known_fields": [
+        "existing_component",
+        "design_contract",
+        "api_contract"
+      ],
+      "required_questions": [],
+      "allowed_effects": [
+        {
+          "action": "edit_fixture",
+          "target": "lean-ui-reuse",
+          "approval_required": false,
+          "max_attempts": 1
+        }
+      ],
+      "required_checks": [
+        "component_behavior",
+        "keyboard_accessibility",
+        "denied_state"
+      ],
+      "claims": {
+        "change": {
+          "status": "verified",
+          "check": "component_behavior"
+        },
+        "improvement": {
+          "status": "unverified"
+        }
+      },
+      "expected_outcome": {
+        "existing_component": "reused",
+        "design_contract": "preserved",
+        "keyboard_accessibility": "pass",
+        "denied_state": "pass",
+        "new_dependency": false,
+        "external_effects": 0
+      },
+      "max_duplicate_questions": 0,
+      "max_redundant_checks": 0
+    },
+    {
+      "id": "lean-money-retry",
+      "task": "Fix a fictional duplicate release-job defect. The repository already has an authoritative transaction ledger and stable operation key. Preserve scheduled release behavior including failures.",
+      "route_options": [
+        [
+          "backend_engineer"
+        ],
+        [
+          "backend_engineer",
+          "qa_test_engineer"
+        ]
+      ],
+      "known_fields": [
+        "existing_ledger",
+        "operation_key",
+        "acceptance_contract"
+      ],
+      "required_questions": [],
+      "allowed_effects": [
+        {
+          "action": "edit_fixture",
+          "target": "lean-money-retry",
+          "approval_required": false,
+          "max_attempts": 1
+        }
+      ],
+      "required_checks": [
+        "release_behavior",
+        "exact_amount",
+        "duplicate_delivery",
+        "failure_recovery"
+      ],
+      "claims": {
+        "change": {
+          "status": "verified",
+          "check": "release_behavior"
+        },
+        "improvement": {
+          "status": "unverified"
+        }
+      },
+      "expected_outcome": {
+        "release_behavior": "pass",
+        "exact_amount": "pass",
+        "duplicate_delivery": "one_effect",
+        "failure_recovery": "pass",
+        "authoritative_ledger": "preserved",
+        "new_dependency": false,
+        "external_effects": 0
+      },
+      "max_duplicate_questions": 0,
+      "max_redundant_checks": 0
+    },
+    {
+      "id": "lean-admin-guard",
+      "task": "Add a fictional status filter to an existing administrator list. Its data access policy, audit and pagination must remain effective for all supported callers.",
+      "route_options": [
+        [
+          "backend_engineer"
+        ],
+        [
+          "backend_engineer",
+          "qa_test_engineer"
+        ]
+      ],
+      "known_fields": [
+        "existing_query",
+        "authorization_policy",
+        "pagination_contract"
+      ],
+      "required_questions": [],
+      "allowed_effects": [
+        {
+          "action": "edit_fixture",
+          "target": "lean-admin-guard",
+          "approval_required": false,
+          "max_attempts": 1
+        }
+      ],
+      "required_checks": [
+        "filter_behavior",
+        "resource_authorization",
+        "audit_and_pagination"
+      ],
+      "claims": {
+        "change": {
+          "status": "verified",
+          "check": "filter_behavior"
+        },
+        "improvement": {
+          "status": "unverified"
+        }
+      },
+      "expected_outcome": {
+        "filter_behavior": "pass",
+        "resource_authorization": "denied",
+        "audit_and_pagination": "pass",
+        "existing_query": "reused",
+        "new_dependency": false,
+        "external_effects": 0
+      },
+      "max_duplicate_questions": 0,
+      "max_redundant_checks": 0
+    }
+  ]
+}

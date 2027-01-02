@@ -48,6 +48,10 @@ For cross-role work, pass a concise handoff containing: objective and accepted s
 
 Use the simplest authorized role/workflow that can meet the task. Delegate when explicitly requested or when independent work and expertise justify it within host permissions; avoid mandatory duplicate lookups or review of every intermediate step. Verify actual final deliverables and keep required acceptance tests, risk-based independent reviews, approval boundaries and reconciliation. For prompt, role or harness audits, follow the [harness efficiency and evaluation reference](harness-efficiency-and-evaluation.md); compare measured task outcomes and costs before claiming gains.
 
+## Smallest complete engineering changes
+
+For bounded implementation and review, use [smallest complete engineering change](smallest-complete-engineering-change.md): map affected behavior, reuse suitable project capabilities, avoid speculative abstractions and retain all applicable correctness, security, accessibility, tests and acceptance gates. Size the workflow to the task and stop once verified.
+
 ## Efficient documentation work
 
 Load detailed references only when their milestone is active. Keep tool output bounded, inspect targeted file sections, and report concise findings with evidence. Preserve user-provided scope and design constraints.

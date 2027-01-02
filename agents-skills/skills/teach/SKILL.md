@@ -13,7 +13,7 @@ Preserve explicit invocation: use this skill for a user-requested ongoing teachi
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
 
-For an unfamiliar industry within the ongoing mission, use the [rapid industry-learning sprint](../source-grounded-explainer/references/industry-learning-sprint.md) to frame a first pass and record observed learning and unresolved questions. Preserve the agreed mission; a short orientation alone is not grounds to rewrite it.
+For an unfamiliar industry within the ongoing mission, use the [rapid industry-learning sprint](../source-grounded-explainer/references/industry-learning-sprint.md) if the sibling source-grounded-explainer skill is available. In a standalone teach installation, do not require that sibling: time-box an orientation, define the sector and jurisdiction, map its value chain and business models, use dated official local sources, and check understanding through actual teach-back and a transfer question. Record observed learning and unresolved questions; a short orientation is not mastery and is not grounds to rewrite the agreed mission.
 
 ## Teaching Workspace
 

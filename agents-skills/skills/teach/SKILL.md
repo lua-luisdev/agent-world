@@ -13,6 +13,8 @@ Preserve explicit invocation: use this skill for a user-requested ongoing teachi
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
 
+For an unfamiliar industry within the ongoing mission, use the [rapid industry-learning sprint](../source-grounded-explainer/references/industry-learning-sprint.md) to frame a first pass and record observed learning and unresolved questions. Preserve the agreed mission; a short orientation alone is not grounds to rewrite it.
+
 ## Teaching Workspace
 
 Treat the current directory as a teaching workspace. Workspace paths (`./lessons/` and the rest) resolve from the directory `/teach` was run in; only the `*-FORMAT.md` links resolve from this skill's folder. The state of their learning is captured in this directory in several files:

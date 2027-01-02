@@ -15,6 +15,8 @@ Use only fields needed for this job. Filled briefs, assets, private sources, and
 - Main question, learning outcome, user task, or story premise:
 - Narrative beats and important qualifications:
 - Visual language, continuity references, audio/voice direction:
+- Optional [style catalog](../../agents-skills/skills/video-production/references/style-catalog.md): primary ID, scene-specific exceptions, style revision and approved variation/invariants:
+- Actual prototype/render evidence and reusable style constraints:
 - Visual medium by scene: 2D illustration/diagram, 3D-style image, editable 3D/animation, generated clip, or real capture:
 - VoiceStudio/backend readiness, selected voice/engine, pronunciation and conversational delivery notes:
 - Representative voice audition/style frame and executed listening/visual checks:

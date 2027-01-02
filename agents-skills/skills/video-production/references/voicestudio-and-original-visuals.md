@@ -4,7 +4,7 @@ Load for VoiceStudio narration, natural speech direction, or original 2D/3D visu
 
 ## VoiceStudio route
 
-Prefer installed VoiceStudio for synthesized narration unless the user selects another voice/tool or the brief calls for recorded speech. Discover `voicestudio` on PATH and inspect its current `--help`, `speak --help`, and `status --json` before use. Installation alone does not establish a running backend, usable voice, downloaded model, or suitable audio quality.
+Prefer a suitable, already installed VoiceStudio for synthesized narration unless the user selects another voice/tool or the brief calls for recorded speech. Discover `voicestudio` on PATH and inspect its current `--help`, `speak --help`, and `status --json` before use. For a no-heavy-editor workflow, see the [lightweight video workflow](lightweight-video-workflow.md) for alternative narration adapters; do not install a heavyweight backend just to satisfy this default. Installation alone does not establish a running backend, usable voice, downloaded model, or suitable audio quality.
 
 On Linux, if AppImage mounting fails because FUSE is unavailable, the supported fallback is `voicestudio --appimage-extract-and-run --help`. Insert `--appimage-extract-and-run` before subsequent commands when needed. Extraction consumes temporary disk space; reuse an existing working backend rather than repeatedly extracting or starting competing instances. Keep host paths and selected private voice IDs in local configuration, outside public instructions.
 

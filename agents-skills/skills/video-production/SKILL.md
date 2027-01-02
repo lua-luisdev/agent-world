@@ -23,6 +23,8 @@ Reflect back confirmed decisions and remaining assumptions. Stop once essentials
 - For lightweight browser/code-rendered videos, optional generated narration, and automatic or manually verified captions without a desktop editor, read [lightweight video workflow](references/lightweight-video-workflow.md). Reuse installed tools first.
 - For high-energy educational motion graphics, progressively revealed examples, animated diagrams, and cue-synchronized captions, read [kinetic explainer workflow](references/kinetic-explainer.md).
 
+- For choosing a reusable code-rendered style, style comparisons or Lemo-Opuscar-inspired direction, read [original style catalog](references/style-catalog.md). Use an original treatment and the existing renderer; no external installation is implied.
+
 ## Frame the job and capabilities
 
 Reuse the user's subject/sources, audience, goal, language, channel, brand, duration/aspect preferences, output location, and accepted cost constraints. Infer reversible defaults and ask only consequential missing decisions. Discover available connected tools and installed editors/renderers before choosing providers. A skill or model name does not establish installed tooling, entitlement, or authorization.

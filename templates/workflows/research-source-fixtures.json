@@ -1,0 +1,401 @@
+[
+  {
+    "fixture": "public primary candidate",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "primary_review_candidate"
+  },
+  {
+    "fixture": "secondary claim",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "secondary",
+      "conflict": false
+    },
+    "expected": "context_only"
+  },
+  {
+    "fixture": "caption only",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "caption",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "context_only"
+  },
+  {
+    "fixture": "partial user input",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "authorized",
+      "method": "user_supplied",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "partial",
+      "source_type": "user_excerpt",
+      "conflict": false
+    },
+    "expected": "context_only"
+  },
+  {
+    "fixture": "disputed primary",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": true
+    },
+    "expected": "context_only"
+  },
+  {
+    "fixture": "missing conflict review",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": null
+    },
+    "expected": "context_only"
+  },
+  {
+    "fixture": "unreviewed",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": false,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "hold"
+  },
+  {
+    "fixture": "observation missing",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "unavailable",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "missing_evidence"
+  },
+  {
+    "fixture": "denied",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "blocked",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "stop_access"
+  },
+  {
+    "fixture": "login wall",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "login_required",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "stop_access"
+  },
+  {
+    "fixture": "method not approved",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "unreviewed_client",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "hold"
+  },
+  {
+    "fixture": "scope too broad",
+    "synthetic": true,
+    "source": {
+      "scope": "continuous",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "hold"
+  },
+  {
+    "fixture": "private unrelated",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "restricted",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "stop_access"
+  },
+  {
+    "fixture": "authorized connector",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "authorized",
+      "method": "approved_connector",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "primary_review_candidate"
+  },
+  {
+    "fixture": "source unknown",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "unclear",
+      "conflict": false
+    },
+    "expected": "hold"
+  },
+  {
+    "fixture": "missing date timezone",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "hold"
+  },
+  {
+    "fixture": "after cutoff",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-03T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "out_of_window"
+  },
+  {
+    "fixture": "no locator",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "2027-01-02T13:00:00+00:00",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "hold"
+  },
+  {
+    "fixture": "bad cutoff",
+    "synthetic": true,
+    "source": {
+      "scope": "read_only",
+      "access_reviewed": true,
+      "access": "public",
+      "method": "public_web",
+      "retrieval": "observed",
+      "title": "Synthetic agency notice",
+      "reference": "https://example.invalid/notice",
+      "publisher": "Fictional agency",
+      "observation": "Synthetic notice text",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "window_end": "unknown",
+      "coverage": "full",
+      "source_type": "primary",
+      "conflict": false
+    },
+    "expected": "hold"
+  }
+]

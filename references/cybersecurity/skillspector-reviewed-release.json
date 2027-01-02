@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/NVIDIA/SkillSpector",
+  "release": "https://github.com/NVIDIA/SkillSpector/releases/tag/v2.14.0",
+  "version": "2.14.0",
+  "source_commit": "507556b02a3025923859f9e6bc3b539d46ef8c4e",
+  "source_commit_verification": "GitHub reports verified=true, reason=valid",
+  "wheel": "https://github.com/NVIDIA/SkillSpector/releases/download/v2.14.0/skillspector-2.14.0-py3-none-any.whl",
+  "wheel_sha256": "c3e5b68d1094562676cfaf2b12c15935cac06f7b9e9916498cec6b61419109af",
+  "checked_at": "2027-01-02",
+  "status": "provenance reference only; scanner binary and dependencies not installed or audited"
+}
